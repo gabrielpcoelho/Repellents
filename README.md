@@ -7,7 +7,7 @@ Projeto para curadoria, análise exploratória e comparação de descritores mol
 ```text
 Repellent_ML/
 ├── env/
-│   └── rdkit.yml
+│   └── environment.yml
 ├── Input_Dataset/
 │   ├── curated_data/
 │   ├── data_summary/
