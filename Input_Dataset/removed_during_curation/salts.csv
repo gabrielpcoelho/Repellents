@@ -1,0 +1,2 @@
+Molecule Name,Activity,InChI-Key,PUBCHEM_CID,Molecular Formula,Smiles,ID,SMILES,ROMol,SMILES_no_stereo,SMILES_no_salts,Stand_smiles,SMILES_salts_removed_1
+Span 80 (Sorbitan monooleate),Inactive,,NOT_FOUND,CNPS,N*=PS,Span 80 (Sorbitan monooleate),N*=PS,<rdkit.Chem.rdchem.Mol object at 0x76b309adeab0>,N*=PS,N*=PS,N*=PS,N*=PS
