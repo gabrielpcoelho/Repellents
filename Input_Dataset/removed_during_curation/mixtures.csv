@@ -1,2 +1,0 @@
-Molecule Name,Activity,InChI-Key,PUBCHEM_CID,Molecular Formula,Smiles,ID,SMILES,ROMol,SMILES_no_stereo,SMILES_no_salts
-Glycerol acetone,Inactive,CQBPOPVKDNHISM-UHFFFAOYSA-N,21932873,C3H6O.C3H8O3,CC(C)=O.OCC(CO)O,Glycerol acetone,CC(C)=O.OCC(O)CO,<rdkit.Chem.rdchem.Mol object at 0x76b309a83df0>,CC(C)=O.OCC(O)CO,CC(C)=O.OCC(O)CO

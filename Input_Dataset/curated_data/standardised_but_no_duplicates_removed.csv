@@ -1,367 +1,753 @@
-IDNUMBER,Chemical_Name,CAS,PriceCoeff,MW,Description,FSP3,clogP,TPSA,Acceptor,Donor,RotBonds,HAC,Collection,Reference_compound,Similarity,ID,ROMol,Activity,SMILES
-F6482-2348,"1,3-dimethyl-N-(octahydro-1,4-benzodioxin-6-yl)-1H-pyrazole-5-carboxamide",1902907-39-4,1.50,279.33,oil,0.71,-0.61,65.38,4,1,2,20,Advanced,CHEMBL2381620,0.8400,F6482-2348,<rdkit.Chem.rdchem.Mol object at 0x76b309b245f0>,0,Cc1cc(C(=O)NC2CCC3OCCOC3C2)n(C)n1
-F3395-1848,1-[2-(pyridin-3-yl)piperidin-1-yl]ethan-1-one,,1.00,204.27,oil,0.50,0.04,33.20,2,1,2,15,General,PRI37682,0.8100,F3395-1848,<rdkit.Chem.rdchem.Mol object at 0x76b309b25620>,0,CC(=O)N1CCCCC1c1cccnc1
-F6546-1184,7-[(pyridin-3-yl)methyl]-7-azabicyclo[2.2.1]heptane,445387-35-9,1.50,188.26,oil,0.58,1.42,16.13,1,2,2,14,Advanced,CHEMBL9732,0.8060,F6546-1184,<rdkit.Chem.rdchem.Mol object at 0x76b309b276f0>,0,c1cncc(CN2C3CCC2CC3)c1
-F2644-0496,"8-amino-1,3-dimethyl-7-(3-methylbutyl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",1370596-54-5,1.00,265.31,solid,0.58,1.68,84.46,3,2,3,19,General,CHEMBL113,0.8180,F2644-0496,<rdkit.Chem.rdchem.Mol object at 0x76b309b254d0>,0,CC(C)CCn1c(=N)[nH]c2c1c(=O)n(C)c(=O)n2C
-F2163-0215,"5,6,7,8-tetrahydroquinolin-4-amine",14807-39-7,1.00,148.21,solid,0.44,1.89,38.91,1,2,0,11,General,CHEMBL95,0.8250,F2163-0215,<rdkit.Chem.rdchem.Mol object at 0x76b309b24270>,0,Nc1ccnc2c1CCCC2
-F6617-2271,"2-[3-(propan-2-yl)-1,2,4-oxadiazol-5-yl]pyridine",2379949-36-5,1.50,189.21,liquid,0.30,1.60,51.81,4,1,2,14,Advanced,CHEMBL2268705,0.8930,F6617-2271,<rdkit.Chem.rdchem.Mol object at 0x76b309b253f0>,0,CC(C)c1noc(-c2ccccn2)n1
-F6617-2272,"4-[3-(propan-2-yl)-1,2,4-oxadiazol-5-yl]pyridine",2310099-38-6,1.00,189.21,solid,0.30,1.39,51.81,4,1,2,14,General,CHEMBL2272947,0.8870,F6617-2272,<rdkit.Chem.rdchem.Mol object at 0x76b309b247b0>,0,CC(C)c1noc(-c2ccncc2)n1
-F6561-4597,1-{3-methylidene-8-azabicyclo[3.2.1]octan-8-yl}pent-4-en-1-one,2320574-48-7,1.00,205.30,liquid,0.62,1.43,20.31,1,0,4,15,General,CHEMBL2272437,0.8130,F6561-4597,<rdkit.Chem.rdchem.Mol object at 0x76b309b268f0>,0,C=CCCC(=O)N1C2CCC1CC(=C)C2
-F6617-2251,"2-(3-cyclopropyl-1,2,4-oxadiazol-5-yl)pyridine",2309708-27-6,1.50,187.20,solid,0.30,1.11,51.81,4,1,2,14,Advanced,CHEMBL2268705,0.8300,F6617-2251,<rdkit.Chem.rdchem.Mol object at 0x76b309b26ab0>,0,c1ccc(-c2nc(C3CC3)no2)nc1
-F6617-2260,"3-(3-cyclopropyl-1,2,4-oxadiazol-5-yl)pyridine",2380169-40-2,1.50,187.20,oil,0.30,0.90,51.81,4,1,2,14,Advanced,CHEMBL2268707,0.8310,F6617-2260,<rdkit.Chem.rdchem.Mol object at 0x76b309b275a0>,0,c1cncc(-c2nc(C3CC3)no2)c1
-F6619-8932,4-(phenoxymethyl)oxane,62635-44-3,1.50,192.26,solid,0.50,2.31,18.46,2,0,3,14,Advanced,CHEMBL2252607,0.8000,F6619-8932,<rdkit.Chem.rdchem.Mol object at 0x76b309b27d10>,0,c1ccc(OCC2CCOCC2)cc1
-F6617-2252,"4-(3-cyclopropyl-1,2,4-oxadiazol-5-yl)pyridine",22926-76-7,1.50,187.20,solid,0.30,0.90,51.81,4,1,2,14,Advanced,CHEMBL2272947,0.8170,F6617-2252,<rdkit.Chem.rdchem.Mol object at 0x76b309b24c80>,0,c1cc(-c2nc(C3CC3)no2)ccn1
-F6617-2213,"2-methyl-5-(3-methyl-1,2,4-oxadiazol-5-yl)pyridine",1860966-01-3,1.00,175.19,solid,0.22,0.96,51.81,4,1,1,13,General,CHEMBL2268707,0.9320,F6617-2213,<rdkit.Chem.rdchem.Mol object at 0x76b309b27c30>,0,Cc1ccc(-c2nc(C)no2)cn1
-F8889-4371,4-(cyclohexyloxy)phenol,42873-96-1,1.00,192.25,solid,0.50,3.61,29.46,2,1,2,14,General,CHEMBL2252607,0.8110,F8889-4371,<rdkit.Chem.rdchem.Mol object at 0x76b309b27990>,0,Oc1ccc(OC2CCCCC2)cc1
-F6473-3523,"1-[1-(4-methylthiophene-2-carbonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795445-94-1,1.50,278.33,solid,0.46,0.53,85.93,3,0,3,19,Advanced,,,F6473-3523,<rdkit.Chem.rdchem.Mol object at 0x76b309b27840>,0,Cc1csc(C(=O)N2CC(N3C(=O)CCC3=O)C2)c1
-F3371-0262,"1,3,7-trimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",58-08-2,1.50,194.19,solid,0.38,-0.04,58.44,3,1,0,14,Advanced,CHEMBL113,1.0000,F3371-0262,<rdkit.Chem.rdchem.Mol object at 0x76b309b25f50>,0,Cn1c(=O)c2c(ncn2C)n(C)c1=O
-F6617-5673,"2-chloro-5-(3-methyl-1,2,4-oxadiazol-5-yl)pyridine",959240-62-1,1.50,195.61,solid,0.12,1.21,51.81,4,1,1,13,Advanced,CHEMBL2268707,0.8680,F6617-5673,<rdkit.Chem.rdchem.Mol object at 0x76b309b26960>,0,Cc1noc(-c2ccc(Cl)nc2)n1
-F1900-3879,"2-methyl-2H,4H,5H,6H,7H-pyrazolo[3,4-d]pyrimidine-4,6-dione",10505-25-6,1.00,166.14,solid,0.17,-0.82,76.02,3,2,0,12,General,PRI4721,0.8470,F1900-3879,<rdkit.Chem.rdchem.Mol object at 0x76b309b26b90>,0,Cn1cc2c(O)nc(=O)nc-2[nH]1
-F6822-6691,N-cyclopentyl-4-(trifluoromethyl)pyridine-3-carboxamide,,1.50,258.24,solid,0.50,1.36,41.99,2,2,2,18,Advanced,PRI3265,0.8270,F6822-6691,<rdkit.Chem.rdchem.Mol object at 0x76b309b269d0>,0,O=C(NC1CCCC1)c1cnccc1C(F)(F)F
-F6822-6716,1-methyl-4-[4-(trifluoromethyl)pyridine-3-carbonyl]piperazine,,1.50,273.26,oil,0.50,1.18,36.44,2,2,2,19,Advanced,PRI3265,0.8480,F6822-6716,<rdkit.Chem.rdchem.Mol object at 0x76b309b24cf0>,0,CN1CCN(C(=O)c2cnccc2C(F)(F)F)CC1
-F1905-0470,1-(2-hydroxyethyl)piperidin-2-one,3445-12-3,1.50,143.18,oil,0.86,-0.26,40.54,2,1,2,10,Advanced,PRI1862,0.9090,F1905-0470,<rdkit.Chem.rdchem.Mol object at 0x76b309b27140>,0,O=C1CCCCN1CCO
-F6617-2225,"3-fluoro-5-(3-methyl-1,2,4-oxadiazol-5-yl)pyridine",1864357-27-6,1.50,179.15,solid,0.12,0.64,51.81,4,1,1,13,Advanced,CHEMBL2268707,0.8450,F6617-2225,<rdkit.Chem.rdchem.Mol object at 0x76b309b26ce0>,0,Cc1noc(-c2cncc(F)c2)n1
-F1906-0442,4-phenoxybutan-1-amine,16728-66-8,1.00,165.24,liquid,0.40,1.76,60.38,1,1,5,12,General,CHEMBL2252616,0.8030,F1906-0442,<rdkit.Chem.rdchem.Mol object at 0x76b309b26a40>,0,NCCCCOc1ccccc1
-F6617-2496,"4-(5-methyl-1,2,4-oxadiazol-3-yl)pyridine",10350-70-6,1.50,161.16,solid,0.12,0.46,51.81,4,1,1,12,Advanced,CHEMBL2272947,0.8160,F6617-2496,<rdkit.Chem.rdchem.Mol object at 0x76b309b24b30>,0,Cc1nc(-c2ccncc2)no1
-F6525-0009,"N-({2-methyl-2H,4H,5H,6H-cyclopenta[c]pyrazol-3-yl}methyl)-2-(trifluoromethyl)benzamide",2034289-34-2,1.50,323.31,solid,0.38,1.52,46.92,2,1,3,23,Advanced,CHEMBL2289356,0.8450,F6525-0009,<rdkit.Chem.rdchem.Mol object at 0x76b309b26dc0>,0,Cn1nc2c(c1CNC(=O)c1ccccc1C(F)(F)F)CCC2
-F0915-1528,"8-amino-1,3,7-trimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",37789-28-9,1.50,209.21,solid,0.38,-0.31,84.46,3,2,0,15,Advanced,CHEMBL113,0.9050,F0915-1528,<rdkit.Chem.rdchem.Mol object at 0x76b309b24a50>,0,Cn1c(=O)c2c([nH]c(=N)n2C)n(C)c1=O
-F6617-3584,"3-[3-(pyridin-3-yl)-1,2,4-oxadiazol-5-yl]propanoic acid",876716-11-9,1.00,219.20,solid,0.20,-0.28,89.11,6,1,4,16,General,CHEMBL4744771,0.8270,F6617-3584,<rdkit.Chem.rdchem.Mol object at 0x76b309b26500>,0,O=C(O)CCc1nc(-c2cccnc2)no1
-F0907-6685,"1,3,7-trimethyl-8-(methylsulfanyl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",6287-54-3,1.50,240.28,solid,0.44,1.10,83.74,3,1,1,16,Advanced,CHEMBL113,0.8560,F0907-6685,<rdkit.Chem.rdchem.Mol object at 0x76b309b24190>,0,CSc1nc2c(c(=O)n(C)c(=O)n2C)n1C
-F8880-8338,N-[1-(pyridin-3-yl)ethyl]cyclopropanamine,183609-12-3,1.50,162.24,liquid,0.50,0.91,24.92,1,2,3,12,Advanced,PRI37682,0.8050,F8880-8338,<rdkit.Chem.rdchem.Mol object at 0x76b309b27220>,0,CC(NC1CC1)c1cccnc1
-F0634-0003,"7-ethyl-1,3-dimethyl-8-[(piperidin-1-yl)methyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",876709-55-6,1.50,305.38,solid,0.67,1.52,28.42,3,2,3,22,Advanced,CHEMBL113,0.8030,F0634-0003,<rdkit.Chem.rdchem.Mol object at 0x76b309b24eb0>,0,CCn1c(CN2CCCCC2)nc2c1c(=O)n(C)c(=O)n2C
-F2158-0913,3-(piperidin-2-yl)pyridine,13078-04-1,1.50,162.23,liquid,0.50,0.99,24.92,1,2,1,12,Advanced,PRI37682,1.0000,F2158-0913,<rdkit.Chem.rdchem.Mol object at 0x76b309b24ba0>,0,c1cncc(C2CCCCN2)c1
-F0799-0101,"1,3,7-trimethyl-8-(4-methylpiperazin-1-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",96294-94-9,1.00,292.34,solid,0.62,0.52,64.92,4,3,1,21,General,CHEMBL113,0.8300,F0799-0101,<rdkit.Chem.rdchem.Mol object at 0x76b309b24f90>,0,CN1CCN(c2nc3c(c(=O)n(C)c(=O)n3C)n2C)CC1
-F6511-9314,"2-[1-(3-bromophenyl)-1H-1,2,3-triazol-4-yl]ethan-1-ol",1249588-05-3,1.00,268.11,solid,0.20,1.68,50.94,3,1,3,15,General,CHEMBL237695,0.8280,F6511-9314,<rdkit.Chem.rdchem.Mol object at 0x76b309b244a0>,0,OCCc1cn(-c2cccc(Br)c2)nn1
-F6511-9321,"2-[1-(4-bromophenyl)-1H-1,2,3-triazol-4-yl]ethan-1-ol",1247700-74-8,1.00,268.11,solid,0.20,1.68,50.94,3,1,3,15,General,CHEMBL237695,0.8490,F6511-9321,<rdkit.Chem.rdchem.Mol object at 0x76b309b24ac0>,0,OCCc1cn(-c2ccc(Br)cc2)nn1
-F0918-4252,"1,3,7-trimethyl-8-(piperazin-1-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",50693-74-8,1.00,278.31,solid,0.58,-0.06,73.71,4,3,1,20,General,CHEMBL113,0.8270,F0918-4252,<rdkit.Chem.rdchem.Mol object at 0x76b309b249e0>,0,Cn1c(=O)c2c(nc(N3CCNCC3)n2C)n(C)c1=O
-F6481-0809,"1-{2-[7-(2-chlorophenyl)-1,4-thiazepan-4-yl]-2-oxoethyl}pyrrolidine-2,5-dione",1797185-75-1,1.50,366.86,oil,0.47,2.23,82.99,3,0,4,24,Advanced,,,F6481-0809,<rdkit.Chem.rdchem.Mol object at 0x76b309b24430>,0,O=C(CN1C(=O)CCC1=O)N1CCSC(c2ccccc2Cl)CC1
-F6525-0231,"3,5-dimethyl-N-({2-methyl-2H,4H,5H,6H-cyclopenta[c]pyrazol-3-yl}methyl)benzamide",2034602-79-2,1.50,283.37,solid,0.41,2.50,46.92,2,1,3,21,Advanced,CHEMBL2269988,0.8320,F6525-0231,<rdkit.Chem.rdchem.Mol object at 0x76b309b25070>,0,Cc1cc(C)cc(C(=O)NCc2c3c(nn2C)CCC3)c1
-F3259-0263,"1,3-dimethyl-7-(2-methylpropyl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",90162-60-0,1.00,236.27,solid,0.55,1.42,58.44,3,1,2,17,General,CHEMBL113,0.9100,F3259-0263,<rdkit.Chem.rdchem.Mol object at 0x76b309b24e40>,0,CC(C)Cn1cnc2c1c(=O)n(C)c(=O)n2C
-F6511-9308,"2-{1-[2-chloro-5-(trifluoromethyl)phenyl]-1H-1,2,3-triazol-4-yl}ethan-1-ol",2176069-19-3,1.00,291.65,oil,0.27,2.60,50.94,3,1,3,19,General,CHEMBL437189,0.8110,F6511-9308,<rdkit.Chem.rdchem.Mol object at 0x76b309b24c10>,0,OCCc1cn(-c2cc(C(F)(F)F)ccc2Cl)nn1
-F6572-1379,"2-[1-(2-chlorophenyl)-1H-1,2,3-triazol-4-yl]ethan-1-ol",1006917-18-5,1.50,223.66,oil,0.20,1.53,50.94,3,1,3,15,Advanced,CHEMBL236432,0.8450,F6572-1379,<rdkit.Chem.rdchem.Mol object at 0x76b309b251c0>,0,OCCc1cn(-c2ccccc2Cl)nn1
-F3259-0259,"7-ethyl-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",23043-88-1,1.00,208.22,solid,0.44,0.49,58.44,3,1,1,15,General,CHEMBL113,0.9490,F3259-0259,<rdkit.Chem.rdchem.Mol object at 0x76b309b265e0>,0,CCn1cnc2c1c(=O)n(C)c(=O)n2C
-F0799-0051,"8-(dimethylamino)-1,3-dimethyl-7-(prop-2-en-1-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",377064-38-5,1.00,263.30,solid,0.42,1.44,61.68,3,2,3,19,General,CHEMBL113,0.8030,F0799-0051,<rdkit.Chem.rdchem.Mol object at 0x76b309b26f10>,0,C=CCn1c(N(C)C)nc2c1c(=O)n(C)c(=O)n2C
-F6525-0151,"2-(3-methoxyphenyl)-N-({2-methyl-2H,4H,5H,6H-cyclopenta[c]pyrazol-3-yl}methyl)acetamide",2034453-36-4,1.50,299.37,solid,0.41,1.31,56.15,3,1,5,22,Advanced,CHEMBL2269988,0.8090,F6525-0151,<rdkit.Chem.rdchem.Mol object at 0x76b309b25fc0>,0,COc1cccc(CC(=O)NCc2c3c(nn2C)CCC3)c1
-F8889-6491,4-(ethoxycarbonyl)benzoic acid,713-57-5,1.00,194.18,solid,0.20,2.56,63.60,4,0,4,14,General,PRI1598,0.8460,F8889-6491,<rdkit.Chem.rdchem.Mol object at 0x76b309b261f0>,0,CCOC(=O)c1ccc(C(=O)O)cc1
-F0001-2175,oxane-3-carboxylic acid,873397-34-3,1.00,130.14,liquid,0.83,0.09,46.53,3,0,1,9,General,CHEMBL2228306,0.8310,F0001-2175,<rdkit.Chem.rdchem.Mol object at 0x76b309b26260>,0,O=C(O)C1CCCOC1
-F8883-3578,1-(tert-butoxy)propan-2-ol,57018-52-7,1.00,132.20,liquid,1.00,0.80,29.46,2,1,2,9,General,PRI2837,0.8410,F8883-3578,<rdkit.Chem.rdchem.Mol object at 0x76b309b26030>,0,CC(O)COC(C)(C)C
-F3259-0309,"8-amino-1,3-dimethyl-7-(2-methylprop-2-en-1-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",902047-64-7,1.00,249.27,solid,0.36,0.86,84.46,3,2,2,18,General,CHEMBL113,0.8030,F3259-0309,<rdkit.Chem.rdchem.Mol object at 0x76b309b26110>,0,C=C(C)Cn1c(=N)[nH]c2c1c(=O)n(C)c(=O)n2C
-F3259-0270,"7-[(2E)-but-2-en-1-yl]-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",1556019-89-6,1.00,234.25,solid,0.36,1.26,58.44,3,1,2,17,General,CHEMBL113,0.8960,F3259-0270,<rdkit.Chem.rdchem.Mol object at 0x76b309b266c0>,0,CC=CCn1cnc2c1c(=O)n(C)c(=O)n2C
-F0799-0049,"1,3-dimethyl-8-(methylamino)-7-(prop-2-en-1-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",377050-67-4,1.00,249.27,solid,0.36,1.29,70.47,3,2,3,18,General,CHEMBL113,0.8060,F0799-0049,<rdkit.Chem.rdchem.Mol object at 0x76b309b25540>,0,C=CCn1c(=NC)[nH]c2c1c(=O)n(C)c(=O)n2C
-F6451-0590,"2-(2,5-dioxopyrrolidin-1-yl)-N-[2-methoxy-2-(5-methylthiophen-2-yl)ethyl]acetamide",1797023-48-3,1.00,310.37,oil,0.50,1.00,103.95,4,1,6,21,General,,,F6451-0590,<rdkit.Chem.rdchem.Mol object at 0x76b309b27680>,0,COC(CNC(=O)CN1C(=O)CCC1=O)c1ccc(C)s1
-F6440-2748,"N-[(1-cyclopentyl-4,5,6,7-tetrahydro-1H-indazol-3-yl)methyl]-2-(2,5-dioxopyrrolidin-1-yl)acetamide",1448063-02-2,1.00,358.43,solid,0.68,1.34,84.30,4,1,5,26,General,,,F6440-2748,<rdkit.Chem.rdchem.Mol object at 0x76b309b26180>,0,O=C(CN1C(=O)CCC1=O)NCc1nn(C2CCCC2)c2c1CCCC2
-F9995-1053,"2,2-dimethylcyclopentan-1-ol",37617-33-7,1.00,114.19,solid,1.00,1.75,20.23,1,1,0,8,General,CHEMBL486208,0.8960,F9995-1053,<rdkit.Chem.rdchem.Mol object at 0x76b309b26ff0>,0,CC1(C)CCCC1O
-F6359-1029,"1-(2-{4-[(3-chloropyridin-2-yl)oxy]piperidin-1-yl}-2-oxoethyl)pyrrolidine-2,5-dione",1448036-82-5,1.50,351.78,oil,0.50,0.77,79.81,5,1,5,24,Advanced,,,F6359-1029,<rdkit.Chem.rdchem.Mol object at 0x76b309b26ea0>,0,O=C(CN1C(=O)CCC1=O)N1CCC(Oc2ncccc2Cl)CC1
-F6473-3588,"1-{1-[2-(trifluoromethyl)benzoyl]azetidin-3-yl}pyrrolidine-2,5-dione",1795191-31-9,1.50,326.27,solid,0.40,1.27,57.69,3,0,3,23,Advanced,,,F6473-3588,<rdkit.Chem.rdchem.Mol object at 0x76b309b26490>,0,O=C(c1ccccc1C(F)(F)F)N1CC(N2C(=O)CCC2=O)C1
-F2168-0005,2-(methylsulfanyl)pyridine-3-carboxylic acid,74470-23-8,1.00,169.20,solid,0.14,1.24,75.49,3,1,2,11,General,CHEMBL1521174,0.8430,F2168-0005,<rdkit.Chem.rdchem.Mol object at 0x76b309b271b0>,0,CSc1ncccc1C(=O)O
-F6525-0198,"N-({2-methyl-2H,4H,5H,6H-cyclopenta[c]pyrazol-3-yl}methyl)-2-(trifluoromethoxy)benzamide",2034602-69-0,1.50,339.31,solid,0.38,2.74,56.15,3,1,4,24,Advanced,CHEMBL2289356,0.8010,F6525-0198,<rdkit.Chem.rdchem.Mol object at 0x76b309b27060>,0,Cn1nc2c(c1CNC(=O)c1ccccc1OC(F)(F)F)CCC2
-F0799-0048,"8-amino-1,3-dimethyl-7-(prop-2-en-1-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",135574-30-0,1.50,235.24,solid,0.30,0.46,84.46,3,2,2,17,Advanced,CHEMBL113,0.8210,F0799-0048,<rdkit.Chem.rdchem.Mol object at 0x76b309b26c00>,0,C=CCn1c(=N)[nH]c2c1c(=O)n(C)c(=O)n2C
-F6473-3564,"1-[1-(2-chloro-4-fluorobenzoyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795303-73-9,1.50,310.71,solid,0.36,1.21,57.69,3,0,3,21,Advanced,,,F6473-3564,<rdkit.Chem.rdchem.Mol object at 0x76b309b26c70>,0,O=C(c1ccc(F)cc1Cl)N1CC(N2C(=O)CCC2=O)C1
-F6374-1422,"1-[2-(4-{[(1-methyl-1H-imidazol-2-yl)sulfanyl]methyl}piperidin-1-yl)-2-oxoethyl]pyrrolidine-2,5-dione",1428357-37-2,1.50,350.44,oil,0.62,0.53,100.81,4,1,6,24,Advanced,,,F6374-1422,<rdkit.Chem.rdchem.Mol object at 0x76b309b27f40>,0,Cn1ccnc1SCC1CCN(C(=O)CN2C(=O)CCC2=O)CC1
-F3260-0883,"1-ethyl-3,7-dimethyl-8-(pyrrolidin-1-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",1203256-28-3,1.50,277.32,solid,0.62,1.31,61.68,3,2,2,20,Advanced,CHEMBL113,0.8120,F3260-0883,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e6c0>,0,CCn1c(=O)c2c(nc(N3CCCC3)n2C)n(C)c1=O
-F6617-2074,"4-cyclopropyl-1-(4-methylphenyl)-1H-1,2,3-triazole",2195881-69-5,1.00,199.25,solid,0.33,2.90,30.71,2,0,2,15,General,CHEMBL237695,0.8110,F6617-2074,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e260>,0,Cc1ccc(-n2cc(C3CC3)nn2)cc1
-F6617-2428,"4-cyclopropyl-1-phenyl-1H-1,2,3-triazole",1878984-83-8,1.00,185.23,solid,0.27,2.40,25.11,2,0,2,14,General,CHEMBL237695,0.8400,F6617-2428,<rdkit.Chem.rdchem.Mol object at 0x76b309b0de00>,0,c1ccc(-n2cc(C3CC3)nn2)cc1
-F3376-1619,"1,3-dimethyl-1H,2H,3H,4H,6H,7H,8H-imidazo[1,2-g]purine-2,4-dione",49687-12-9,1.50,221.22,solid,0.44,0.40,70.47,3,2,0,16,Advanced,CHEMBL113,0.8030,F3376-1619,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e810>,0,Cn1c2c(c(=O)n(C)c1=O)N1CCN=C1N2
-F6473-3650,"1-{1-[3-(2-bromophenyl)propanoyl]azetidin-3-yl}pyrrolidine-2,5-dione",1798675-89-4,1.50,365.22,solid,0.44,1.63,57.69,3,0,5,22,Advanced,,,F6473-3650,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ce40>,0,O=C(CCc1ccccc1Br)N1CC(N2C(=O)CCC2=O)C1
-F6473-3772,"1-[1-(1H-indole-3-carbonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795085-51-6,1.50,297.31,solid,0.31,0.65,73.48,3,1,3,22,Advanced,,,F6473-3772,<rdkit.Chem.rdchem.Mol object at 0x76b309b0dfc0>,0,O=C(c1c[nH]c2ccccc12)N1CC(N2C(=O)CCC2=O)C1
-F9994-0706,"4,4-dimethylcyclohexan-1-one",4255-62-3,1.00,126.20,solid,0.88,1.90,17.07,1,0,0,9,General,CHEMBL2268548,0.8210,F9994-0706,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c7b0>,0,CC1(C)CCC(=O)CC1
-F1468-0042,"1,3-dimethyl-8-[(piperidin-1-yl)methyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",5436-40-8,1.50,277.32,solid,0.62,0.99,72.54,4,3,2,20,Advanced,CHEMBL190,0.8110,F1468-0042,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d690>,0,Cn1c(=O)c2nc(CN3CCCCC3)[nH]c2n(C)c1=O
-F3176-0006,"8-(azepan-1-yl)-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",332116-03-7,1.50,277.32,solid,0.62,1.91,72.54,4,3,1,20,Advanced,CHEMBL190,0.8080,F3176-0006,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e1f0>,0,Cn1c(=O)c2nc(N3CCCCCC3)[nH]c2n(C)c1=O
-F6473-3536,"1-{1-[2-(4-fluorophenyl)acetyl]azetidin-3-yl}pyrrolidine-2,5-dione",1795362-66-1,1.50,290.29,solid,0.40,0.87,57.69,3,0,4,21,Advanced,,,F6473-3536,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d460>,0,O=C(Cc1ccc(F)cc1)N1CC(N2C(=O)CCC2=O)C1
-F1070-0203,"1,3,7-trimethyl-8-(morpholin-4-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",5436-38-4,1.50,279.30,solid,0.58,-0.04,70.91,4,2,1,20,Advanced,CHEMBL113,0.8130,F1070-0203,<rdkit.Chem.rdchem.Mol object at 0x76b309b0de70>,0,Cn1c(=O)c2c(nc(N3CCOCC3)n2C)n(C)c1=O
-F2196-0154,oxolane-3-carboxylic acid,89364-31-8,1.00,116.12,liquid,0.80,-0.34,46.53,3,0,1,8,General,CHEMBL2228306,1.0000,F2196-0154,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c510>,0,O=C(O)C1CCOC1
-F3176-0004,"1,3-dimethyl-8-(piperidin-1-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",961-48-8,1.50,263.30,solid,0.58,1.35,72.54,4,3,1,19,Advanced,CHEMBL190,0.8040,F3176-0004,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d1c0>,0,Cn1c(=O)c2nc(N3CCCCC3)[nH]c2n(C)c1=O
-F2173-0145,"1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",58-55-9,1.00,180.16,solid,0.29,-0.03,69.30,4,2,0,13,General,CHEMBL113,0.8380,F2173-0145,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d0e0>,0,Cn1c(=O)c2nc[nH]c2n(C)c1=O
-F6451-1112,"2-(2,5-dioxopyrrolidin-1-yl)-N-[2-(3-fluorophenyl)-2-methoxyethyl]acetamide",1797092-44-4,1.00,308.30,oil,0.40,0.99,75.71,4,1,6,22,General,,,F6451-1112,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ceb0>,0,COC(CNC(=O)CN1C(=O)CCC1=O)c1cccc(F)c1
-F1468-0011,"8-[(dimethylamino)methyl]-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",117099-45-3,1.50,237.26,solid,0.50,-0.20,72.54,4,3,2,17,Advanced,CHEMBL190,0.8810,F1468-0011,<rdkit.Chem.rdchem.Mol object at 0x76b309b0dee0>,0,CN(C)Cc1nc2c(=O)n(C)c(=O)n(C)c2[nH]1
-F6359-5407,"1-(2-{4-[(6-methylpyridin-2-yl)oxy]piperidin-1-yl}-2-oxoethyl)pyrrolidine-2,5-dione",1797952-45-4,1.50,331.37,solid,0.53,0.74,79.81,5,1,5,24,Advanced,,,F6359-5407,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e030>,0,Cc1cccc(OC2CCN(C(=O)CN3C(=O)CCC3=O)CC2)n1
-F0887-0017,"7-ethyl-1,3-dimethyl-8-(methylamino)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",333752-03-7,1.50,237.26,solid,0.50,1.04,70.47,3,2,2,17,Advanced,CHEMBL113,0.8430,F0887-0017,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e2d0>,0,CCn1c(=NC)[nH]c2c1c(=O)n(C)c(=O)n2C
-F6473-3845,"N-(3,4-dichlorophenyl)-3-(2,5-dioxopyrrolidin-1-yl)azetidine-1-carboxamide",1795303-77-3,1.50,342.18,solid,0.36,2.00,69.72,3,1,3,22,Advanced,,,F6473-3845,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d930>,0,O=C(Nc1ccc(Cl)c(Cl)c1)N1CC(N2C(=O)CCC2=O)C1
-F6617-2177,"1-phenyl-4-(propan-2-yl)-1H-1,2,3-triazole",859791-75-6,1.00,187.24,oil,0.27,2.89,30.71,2,0,2,14,General,CHEMBL237695,0.8050,F6617-2177,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e8f0>,0,CC(C)c1cn(-c2ccccc2)nn1
-F3176-0003,"1,3-dimethyl-8-(pyrrolidin-1-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",30958-51-1,1.50,249.27,solid,0.55,0.80,72.54,4,3,1,18,Advanced,CHEMBL190,0.8110,F3176-0003,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d5b0>,0,Cn1c(=O)c2nc(N3CCCC3)[nH]c2n(C)c1=O
-F3176-0123,"1,3-dimethyl-8-[(2-methylpropyl)amino]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",32086-99-0,1.50,251.28,solid,0.55,1.98,81.33,4,3,3,18,Advanced,CHEMBL190,0.8350,F3176-0123,<rdkit.Chem.rdchem.Mol object at 0x76b309b0dbd0>,0,CC(C)CN=c1[nH]c2c(=O)n(C)c(=O)n(C)c2[nH]1
-F1913-1244,2-(7-methyl-1H-indol-3-yl)ethan-1-amine,14490-05-2,1.00,174.25,solid,0.27,1.92,41.81,0,2,2,13,General,CHEMBL6640,0.9290,F1913-1244,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e7a0>,0,Cc1cccc2c(CCN)c[nH]c12
-F3176-0009,"8-(ethylamino)-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",5426-46-0,1.50,223.23,solid,0.44,1.06,81.33,4,3,2,16,Advanced,CHEMBL190,0.8690,F3176-0009,<rdkit.Chem.rdchem.Mol object at 0x76b309b0cba0>,0,CCN=c1[nH]c2c(=O)n(C)c(=O)n(C)c2[nH]1
-F6473-3893,"1-[1-(cyclohexanesulfonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1787879-64-4,1.00,300.37,solid,0.85,1.12,83.14,4,0,3,20,General,,,F6473-3893,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e650>,0,O=C1CCC(=O)N1C1CN(S(=O)(=O)C2CCCCC2)C1
-F6442-0044,"1-{2-[3-(4-fluorobenzenesulfonyl)azetidin-1-yl]-2-oxoethyl}pyrrolidine-2,5-dione",1797630-45-5,1.50,354.35,solid,0.40,1.08,100.21,5,0,5,24,Advanced,,,F6442-0044,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c9e0>,0,O=C(CN1C(=O)CCC1=O)N1CC(S(=O)(=O)c2ccc(F)cc2)C1
-F6473-3555,"1-{1-[2-(2-methylphenoxy)acetyl]azetidin-3-yl}pyrrolidine-2,5-dione",1798490-67-1,1.50,302.33,solid,0.44,1.35,66.92,4,0,5,22,Advanced,,,F6473-3555,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c890>,0,Cc1ccccc1OCC(=O)N1CC(N2C(=O)CCC2=O)C1
-F6473-3854,"N-(4-tert-butylphenyl)-3-(2,5-dioxopyrrolidin-1-yl)azetidine-1-carboxamide",1795085-60-7,1.50,329.39,solid,0.50,2.12,69.72,3,1,3,24,Advanced,,,F6473-3854,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e420>,0,CC(C)(C)c1ccc(NC(=O)N2CC(N3C(=O)CCC3=O)C2)cc1
-F2477-0096,"1,3-dimethyl-8-(methylamino)-7-(2-methylpropyl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",941993-67-5,1.50,265.31,solid,0.58,1.97,70.47,3,2,3,19,Advanced,CHEMBL113,0.8150,F2477-0096,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d2a0>,0,CN=c1[nH]c2c(c(=O)n(C)c(=O)n2C)n1CC(C)C
-F3260-0407,"8-(dimethylamino)-7-ethyl-3-methyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",923183-57-7,1.50,237.26,solid,0.50,0.56,70.47,3,3,2,17,Advanced,CHEMBL113,0.8180,F3260-0407,<rdkit.Chem.rdchem.Mol object at 0x76b309b0dcb0>,0,CCn1c(N(C)C)nc2c1c(O)nc(=O)n2C
-F9994-5206,4-(3-methylphenyl)-4-oxobutanoic acid,59618-44-9,1.00,192.21,solid,0.27,1.75,54.37,3,0,4,14,General,CHEMBL461681,0.9330,F9994-5206,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e110>,0,Cc1cccc(C(=O)CCC(=O)O)c1
-F0887-0018,"8-(dimethylamino)-7-ethyl-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",159626-53-6,1.50,251.28,solid,0.55,1.19,61.68,3,2,2,18,Advanced,CHEMBL113,0.8400,F0887-0018,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c580>,0,CCn1c(N(C)C)nc2c1c(=O)n(C)c(=O)n2C
-F6184-0072,"1-{2-oxo-2-[4-(thiophen-2-yl)piperidin-1-yl]ethyl}pyrrolidine-2,5-dione",1396809-08-7,1.50,306.38,solid,0.53,1.15,85.93,3,0,4,21,Advanced,,,F6184-0072,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e5e0>,0,O=C(CN1C(=O)CCC1=O)N1CCC(c2cccs2)CC1
-F6473-3532,"1-[1-(2-phenoxyacetyl)azetidin-3-yl]pyrrolidine-2,5-dione",1798540-18-7,1.50,288.30,solid,0.40,0.86,66.92,4,0,5,21,Advanced,,,F6473-3532,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d380>,0,O=C(COc1ccccc1)N1CC(N2C(=O)CCC2=O)C1
-F6473-3558,"1-{1-[2-(2-fluorophenoxy)acetyl]azetidin-3-yl}pyrrolidine-2,5-dione",1795422-53-5,1.50,306.29,solid,0.40,0.94,66.92,4,0,5,22,Advanced,,,F6473-3558,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d540>,0,O=C(COc1ccccc1F)N1CC(N2C(=O)CCC2=O)C1
-F6525-0002,"4-(diethylamino)-N-({2-methyl-2H,4H,5H,6H-cyclopenta[c]pyrazol-3-yl}methyl)benzamide",2034370-32-4,1.50,326.44,solid,0.47,2.92,50.16,3,2,6,24,Advanced,CHEMBL2269988,0.8020,F6525-0002,<rdkit.Chem.rdchem.Mol object at 0x76b309b0cb30>,0,CCN(CC)c1ccc(C(=O)NCc2c3c(nn2C)CCC3)cc1
-F6452-0068,"2-(2,5-dioxopyrrolidin-1-yl)-N-[2-(2-fluorophenyl)-2-methoxypropyl]acetamide",1797716-01-8,1.00,322.33,oil,0.44,1.39,75.71,4,1,6,23,General,,,F6452-0068,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d700>,0,COC(C)(CNC(=O)CN1C(=O)CCC1=O)c1ccccc1F
-F2477-0097,"8-(dimethylamino)-1,3-dimethyl-7-(2-methylpropyl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",941886-12-0,1.50,279.34,solid,0.62,2.12,61.68,3,2,3,20,Advanced,CHEMBL113,0.8120,F2477-0097,<rdkit.Chem.rdchem.Mol object at 0x76b309b0cf90>,0,CC(C)Cn1c(N(C)C)nc2c1c(=O)n(C)c(=O)n2C
-F6619-8934,3-(phenoxymethyl)oxolane,1341645-29-1,1.50,178.23,liquid,0.45,2.24,18.46,2,0,3,13,Advanced,CHEMBL2252611,0.8380,F6619-8934,<rdkit.Chem.rdchem.Mol object at 0x76b309b0cf20>,0,c1ccc(OCC2CCOC2)cc1
-F0886-0009,"8-[(2-hydroxyethyl)amino]-1,3,7-trimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",6320-10-1,1.50,253.26,solid,0.50,-0.25,90.70,4,3,3,18,Advanced,CHEMBL113,0.8370,F0886-0009,<rdkit.Chem.rdchem.Mol object at 0x76b309b0cac0>,0,Cn1c(=O)c2c([nH]c(=NCCO)n2C)n(C)c1=O
-F0001-1297,bicyclo[2.2.1]heptan-2-one,497-38-1,1.00,110.15,solid,0.86,1.14,17.07,1,0,0,8,General,CHEMBL2268548,0.8330,F0001-1297,<rdkit.Chem.rdchem.Mol object at 0x76b309b0daf0>,0,O=C1CC2CCC1C2
-F3260-0408,"7-ethyl-8-(ethylamino)-3-methyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",923680-45-9,1.50,237.26,solid,0.50,0.95,79.26,3,3,3,17,Advanced,CHEMBL113,0.8150,F3260-0408,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d150>,0,CCN=c1[nH]c2c(c(O)nc(=O)n2C)n1CC
-F0373-0038,"2-(3-methyl-2,6-dioxo-2,3,6,7-tetrahydro-1H-purin-7-yl)acetic acid",102838-43-7,1.00,224.18,solid,0.25,-1.29,104.53,5,2,2,16,General,CHEMBL113,0.8490,F0373-0038,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d850>,0,Cn1c(=O)nc(O)c2c1ncn2CC(=O)O
-F5577-0010,"6-fluoro-1-methyl-4-oxo-7-(piperidin-1-yl)-1,4-dihydroquinoline-3-carboxylic acid",1030120-88-7,1.50,304.32,solid,0.38,2.36,60.85,5,2,2,22,Advanced,CHEMBL8,0.8770,F5577-0010,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c3c0>,0,Cn1cc(C(=O)O)c(=O)c2cc(F)c(N3CCCCC3)cc21
-F8889-0707,2-(propan-2-yl)cyclohexan-1-ol,96-07-1,1.00,142.24,oil,1.00,2.71,20.23,1,1,1,10,General,CHEMBL486208,0.8330,F8889-0707,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e180>,0,CC(C)C1CCCCC1O
-F6473-3602,"1-{1-[2-(4-chlorophenoxy)-2-methylpropanoyl]azetidin-3-yl}pyrrolidine-2,5-dione",1795085-49-2,1.50,350.80,solid,0.47,2.33,66.92,4,0,5,24,Advanced,,,F6473-3602,<rdkit.Chem.rdchem.Mol object at 0x76b309b0dd90>,0,CC(C)(Oc1ccc(Cl)cc1)C(=O)N1CC(N2C(=O)CCC2=O)C1
-F6374-0166,"1-(2-oxo-2-{4-[(pyridin-2-ylsulfanyl)methyl]piperidin-1-yl}ethyl)pyrrolidine-2,5-dione",1421500-46-0,1.00,347.43,oil,0.53,1.18,95.88,4,1,6,24,General,,,F6374-0166,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e340>,0,O=C(CN1C(=O)CCC1=O)N1CCC(CSc2ccccn2)CC1
-F6619-8931,3-(phenoxymethyl)oxane,2273711-86-5,1.50,192.26,oil,0.50,2.67,18.46,2,0,3,14,Advanced,CHEMBL2252607,0.8000,F6619-8931,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e0a0>,0,c1ccc(OCC2CCCOC2)cc1
-F1913-0569,2-(5-fluoro-1H-indol-3-yl)ethan-1-amine,576-16-9,1.50,178.21,solid,0.20,1.73,41.81,0,2,2,13,Advanced,CHEMBL6640,0.8620,F1913-0569,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ccf0>,0,NCCc1c[nH]c2ccc(F)cc12
-F6473-3572,"1-{1-[2-(4-ethoxyphenyl)acetyl]azetidin-3-yl}pyrrolidine-2,5-dione",1798638-93-3,1.50,316.35,solid,0.47,1.18,66.92,4,0,6,23,Advanced,,,F6473-3572,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e3b0>,0,CCOc1ccc(CC(=O)N2CC(N3C(=O)CCC3=O)C2)cc1
-F0001-1304,"3,5-dimethoxyphenol",500-99-2,1.00,154.16,solid,0.25,1.60,38.69,3,1,2,11,General,CHEMBL1668604,0.8180,F0001-1304,<rdkit.Chem.rdchem.Mol object at 0x76b309b0cc10>,0,COc1cc(O)cc(OC)c1
-F2147-1619,4-(1H-indol-3-yl)pyrrolidin-2-one,27008-33-9,1.50,200.24,solid,0.25,0.58,44.89,1,2,1,15,Advanced,CHEMBL33171,0.8060,F2147-1619,<rdkit.Chem.rdchem.Mol object at 0x76b309b0db60>,0,OC1=NCC(c2c[nH]c3ccccc23)C1
-F6442-1092,"1-{2-[3-(cyclohexanesulfonyl)azetidin-1-yl]-2-oxoethyl}pyrrolidine-2,5-dione",1797342-73-4,1.50,342.41,solid,0.80,1.29,100.21,5,0,5,23,Advanced,,,F6442-1092,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e730>,0,O=C(CN1C(=O)CCC1=O)N1CC(S(=O)(=O)C2CCCCC2)C1
-F3176-0005,"1,3-dimethyl-8-(morpholin-4-yl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",30958-49-7,1.50,265.27,solid,0.55,-0.03,81.77,5,3,1,19,Advanced,CHEMBL190,0.8080,F3176-0005,<rdkit.Chem.rdchem.Mol object at 0x76b309b0cd60>,0,Cn1c(=O)c2nc(N3CCOCC3)[nH]c2n(C)c1=O
-F0373-0286,"2-(1,3-dimethyl-2,6-dioxo-2,3,6,7-tetrahydro-1H-purin-7-yl)acetamide",5614-55-1,1.00,237.22,solid,0.33,-1.39,101.53,4,2,2,17,General,CHEMBL113,0.8810,F0373-0286,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d9a0>,0,Cn1c(=O)c2c(ncn2CC(N)=O)n(C)c1=O
-F0373-0101,"8-amino-7-ethyl-3-methyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",313507-18-5,1.50,209.21,solid,0.38,-0.40,93.25,3,3,1,15,Advanced,CHEMBL113,0.8370,F0373-0101,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e960>,0,CCn1c(=N)[nH]c2c1c(O)nc(=O)n2C
-F2189-0857,2-amino-1-(4-ethylphenyl)ethan-1-ol,133562-39-7,1.00,165.23,solid,0.40,1.30,46.25,1,2,3,12,General,CHEMBL1367565,0.8140,F2189-0857,<rdkit.Chem.rdchem.Mol object at 0x76b309b0dc40>,0,CCc1ccc(C(O)CN)cc1
-F3260-0725,"7-ethyl-8-[(2-hydroxyethyl)amino]-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",682761-53-1,1.50,267.28,solid,0.55,0.28,90.70,4,3,4,19,Advanced,CHEMBL113,0.8090,F3260-0725,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ca50>,0,CCn1c(=NCCO)[nH]c2c1c(=O)n(C)c(=O)n2C
-F3260-0886,"1-ethyl-8-[(3-methoxypropyl)amino]-3,7-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",1203138-96-8,1.50,295.34,solid,0.62,1.40,79.70,4,2,6,21,Advanced,CHEMBL113,0.8040,F3260-0886,<rdkit.Chem.rdchem.Mol object at 0x76b309b0da10>,0,CCn1c(=O)c2c([nH]c(=NCCCOC)n2C)n(C)c1=O
-F5577-0021,"6-fluoro-1-methyl-7-(morpholin-4-yl)-4-oxo-1,4-dihydroquinoline-3-carboxylic acid",70459-08-4,1.50,306.29,solid,0.33,0.97,70.08,6,2,2,22,Advanced,CHEMBL8,0.8340,F5577-0021,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c5f0>,0,Cn1cc(C(=O)O)c(=O)c2cc(F)c(N3CCOCC3)cc21
-F6473-3573,"1-[1-(adamantane-1-carbonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795300-49-0,1.50,316.39,solid,0.83,1.33,57.69,3,0,3,23,Advanced,,,F6473-3573,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e490>,0,O=C1CCC(=O)N1C1CN(C(=O)C23CC4CC(CC(C4)C2)C3)C1
-F5822-0970,"1-[2-oxo-2-(4-{[2-(propan-2-yl)-1H-imidazol-1-yl]methyl}piperidin-1-yl)ethyl]pyrrolidine-2,5-dione",1334374-84-3,1.50,346.42,oil,0.67,0.58,75.51,4,1,6,25,Advanced,,,F5822-0970,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c900>,0,CC(C)c1nccn1CC1CCN(C(=O)CN2C(=O)CCC2=O)CC1
-F6359-5009,"1-(2-{4-[(3-bromopyridin-2-yl)oxy]piperidin-1-yl}-2-oxoethyl)pyrrolidine-2,5-dione",1448069-73-5,1.50,396.24,oil,0.50,0.92,79.81,5,1,5,24,Advanced,,,F6359-5009,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c430>,0,O=C(CN1C(=O)CCC1=O)N1CCC(Oc2ncccc2Br)CC1
-F6473-3860,"N-[(4-chlorophenyl)methyl]-3-(2,5-dioxopyrrolidin-1-yl)azetidine-1-carboxamide",1795191-42-2,1.50,321.76,solid,0.40,1.57,69.72,3,1,4,22,Advanced,,,F6473-3860,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d000>,0,O=C(NCc1ccc(Cl)cc1)N1CC(N2C(=O)CCC2=O)C1
-F3325-0151,"3-(4-phenylpiperazin-1-yl)-1-propylpyrrolidine-2,5-dione",924861-22-3,1.00,301.38,solid,0.53,3.41,43.86,3,2,4,22,General,,,F3325-0151,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c820>,0,CCCN1C(=O)CC(N2CCN(c3ccccc3)CC2)C1=O
-F5103-0371,"2-(2,5-dioxopyrrolidin-1-yl)-N-[2-(thiophen-3-yl)ethyl]acetamide",1251577-20-4,1.00,266.32,solid,0.42,0.50,94.72,3,1,5,18,General,,,F5103-0371,<rdkit.Chem.rdchem.Mol object at 0x76b309b0cc80>,0,O=C(CN1C(=O)CCC1=O)NCCc1ccsc1
-F9995-0937,3-(4-propoxyphenyl)propanoic acid,3243-40-1,1.00,208.25,solid,0.42,2.88,46.53,3,0,6,15,General,CHEMBL1172560,0.8020,F9995-0937,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d3f0>,0,CCCOc1ccc(CCC(=O)O)cc1
-F1285-1324,"3-methyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",1076-22-8,1.00,166.14,solid,0.17,-0.66,78.09,4,3,0,12,General,CHEMBL113,0.8130,F1285-1324,<rdkit.Chem.rdchem.Mol object at 0x76b309b0e9d0>,0,Cn1c(=O)nc(O)c2nc[nH]c21
-F0001-1662,4-ethoxyphenol,622-62-8,1.00,138.16,solid,0.25,2.10,29.46,2,1,2,10,General,CHEMBL2252609,0.9800,F0001-1662,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ea40>,0,CCOc1ccc(O)cc1
-F6359-0631,"1-[2-oxo-2-(4-{[5-(trifluoromethyl)pyridin-2-yl]oxy}piperidin-1-yl)ethyl]pyrrolidine-2,5-dione",1421445-24-0,1.50,385.34,solid,0.53,1.22,79.81,5,1,5,27,Advanced,,,F6359-0631,<rdkit.Chem.rdchem.Mol object at 0x76b309b0eab0>,0,O=C(CN1C(=O)CCC1=O)N1CCC(Oc2ccc(C(F)(F)F)cn2)CC1
-F6663-4248,1-cyclobutyl-4-(3-fluoro-4-methylbenzoyl)piperazine,2327307-01-5,1.00,276.34,oil,0.56,2.75,23.55,1,1,3,20,General,CHEMBL3969241,0.8150,F6663-4248,<rdkit.Chem.rdchem.Mol object at 0x76b309b0eb20>,0,Cc1ccc(C(=O)N2CCN(C3CCC3)CC2)cc1F
-F5831-9803,"2-(2,5-dioxopyrrolidin-1-yl)-N-{[1-(thiophen-2-yl)cyclopropyl]methyl}acetamide",1208383-99-6,1.00,292.35,solid,0.50,0.93,94.72,3,1,5,20,General,,,F5831-9803,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ec70>,0,O=C(CN1C(=O)CCC1=O)NCC1(c2cccs2)CC1
-F2147-0872,4-(2-methoxyethoxy)phenol,51980-60-0,1.00,168.19,solid,0.33,1.46,38.69,3,1,4,12,General,CHEMBL2252609,0.8600,F2147-0872,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ece0>,0,COCCOc1ccc(O)cc1
-F6188-0566,"2-(2,5-dioxopyrrolidin-1-yl)-N-{[4-(phenylsulfanyl)oxan-4-yl]methyl}acetamide",1797726-86-3,1.00,362.44,solid,0.50,1.08,101.01,4,1,6,25,General,,,F6188-0566,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ed50>,0,O=C(CN1C(=O)CCC1=O)NCC1(Sc2ccccc2)CCOCC1
-F3229-0069,"7-[2-(diethylamino)ethyl]-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",314-35-2,1.00,279.34,solid,0.62,1.14,61.68,3,2,5,20,General,CHEMBL113,0.9030,F3229-0069,<rdkit.Chem.rdchem.Mol object at 0x76b309b0edc0>,0,CCN(CC)CCn1cnc2c1c(=O)n(C)c(=O)n2C
-F2477-0098,"8-(ethylamino)-1,3-dimethyl-7-(2-methylpropyl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",941916-96-7,1.50,279.34,solid,0.62,2.50,70.47,3,2,4,20,Advanced,CHEMBL113,0.8060,F2477-0098,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ee30>,0,CCN=c1[nH]c2c(c(=O)n(C)c(=O)n2C)n1CC(C)C
-F3260-0381,"7-ethyl-1,3-dimethyl-8-[(2-methylpropyl)amino]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",923232-63-7,1.50,279.34,solid,0.62,2.50,70.47,3,2,4,20,Advanced,CHEMBL113,0.8090,F3260-0381,<rdkit.Chem.rdchem.Mol object at 0x76b309b0eea0>,0,CCn1c(=NCC(C)C)[nH]c2c1c(=O)n(C)c(=O)n2C
-F6414-1061,"2-(2,5-dioxopyrrolidin-1-yl)-N-[(2-hydroxy-1,2,3,4-tetrahydronaphthalen-2-yl)methyl]acetamide",1421494-95-2,1.00,316.35,solid,0.47,0.96,86.71,4,2,4,23,General,,,F6414-1061,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ef10>,0,O=C(CN1C(=O)CCC1=O)NCC1(O)CCc2ccccc2C1
-F6617-2447,N-methyl-1H-indole-3-carboxamide,85729-23-3,1.00,174.20,solid,0.10,1.11,44.89,1,2,1,13,General,CHEMBL443132,0.8100,F6617-2447,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ef80>,0,CNC(=O)c1c[nH]c2ccccc12
-F9995-0149,"2-{[(benzyloxy)carbonyl]amino}-3,3-dimethylbutanoic acid",68222-59-3,1.00,265.31,oil,0.43,2.95,75.63,4,1,5,19,General,CHEMBL367937,0.8240,F9995-0149,<rdkit.Chem.rdchem.Mol object at 0x76b309b0eff0>,0,CC(C)(C)C(NC(=O)OCc1ccccc1)C(=O)O
-F3260-0814,"N-ethyl-2-(3-methyl-2,6-dioxo-2,3,6,7-tetrahydro-1H-purin-7-yl)acetamide",1105197-81-6,1.50,251.24,solid,0.40,-1.23,96.33,4,3,3,18,Advanced,CHEMBL113,0.8490,F3260-0814,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f0d0>,0,CCNC(=O)Cn1cnc2c1c(O)nc(=O)n2C
-F2173-0390,"5-fluoro-1,2,3,4-tetrahydropyrimidine-2,4-dione",51-21-8,1.00,130.08,solid,0.00,-0.58,58.20,2,2,0,9,General,CHEMBL185,1.0000,F2173-0390,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f140>,0,Oc1ncc(F)c(O)n1
-F1699-0030,"8-{[(2-methoxyethyl)amino]methyl}-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",838884-59-6,1.50,267.28,solid,0.55,-0.49,90.56,5,3,5,19,Advanced,CHEMBL190,0.8190,F1699-0030,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f1b0>,0,COCCNCc1nc2c(=O)n(C)c(=O)n(C)c2[nH]1
-F6473-3542,"1-[1-(1-benzofuran-2-carbonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795191-23-9,1.50,298.29,solid,0.31,0.81,70.83,4,0,3,22,Advanced,,,F6473-3542,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f220>,0,O=C(c1cc2ccccc2o1)N1CC(N2C(=O)CCC2=O)C1
-F5032-0039,"8-[(3-methoxypropyl)amino]-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",36740-30-4,1.50,267.28,solid,0.55,0.88,90.56,5,3,5,19,Advanced,CHEMBL190,0.8020,F5032-0039,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f290>,0,COCCCN=c1[nH]c2c(=O)n(C)c(=O)n(C)c2[nH]1
-F6110-1920,"1-{[1-(2,4-difluorobenzoyl)piperidin-4-yl]methyl}-2,4-dimethylpiperazine",1421515-75-4,1.50,351.43,oil,0.63,1.07,26.79,3,2,4,25,Advanced,CHEMBL3969241,0.8310,F6110-1920,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f300>,0,CC1CN(C)CCN1CC1CCN(C(=O)c2ccc(F)cc2F)CC1
-F9995-0068,"2,3-dihydro-1,4-benzodioxine",493-09-4,1.50,136.15,liquid,0.25,2.07,18.46,2,0,0,10,Advanced,CHEMBL225436,0.8460,F9995-0068,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f370>,0,c1ccc2c(c1)OCCO2
-F0001-0518,pyridine-4-carboxamide,1453-82-3,1.00,122.12,solid,0.00,-0.21,55.98,2,2,1,9,General,CHEMBL64,0.8050,F0001-0518,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f3e0>,0,NC(=O)c1ccncc1
-F6451-1634,"2-(2,5-dioxopyrrolidin-1-yl)-N-[2-methoxy-2-(2-methylphenyl)ethyl]acetamide",1797877-57-6,1.00,304.34,solid,0.44,1.30,75.71,4,1,6,22,General,,,F6451-1634,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f450>,0,COC(CNC(=O)CN1C(=O)CCC1=O)c1ccccc1C
-F8887-5762,"5-bromo-2,3-dihydro-1H-indol-2-one",20870-78-4,1.00,212.04,solid,0.12,1.83,29.10,1,1,0,11,General,CHEMBL40823,0.8680,F8887-5762,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f4c0>,0,O=C1Cc2cc(Br)ccc2N1
-F2124-0810,"5,6,7,8-tetrahydronaphthalene-2-carboxylic acid",1131-63-1,1.50,176.21,solid,0.36,3.46,37.30,2,0,1,13,Advanced,CHEMBL116157,0.8020,F2124-0810,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f530>,0,O=C(O)c1ccc2c(c1)CCCC2
-F3260-0820,"2-(3-methyl-2,6-dioxo-2,3,6,7-tetrahydro-1H-purin-7-yl)-N-propylacetamide",1105245-10-0,1.00,265.27,solid,0.45,-0.70,96.33,4,3,4,19,General,CHEMBL113,0.8360,F3260-0820,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f5a0>,0,CCCNC(=O)Cn1cnc2c1c(O)nc(=O)n2C
-F0017-0651,"3-methyl-8-[(prop-2-en-1-yl)amino]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",302801-95-2,1.50,221.22,solid,0.22,0.68,118.77,4,4,3,16,Advanced,CHEMBL190,0.8230,F0017-0651,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f610>,0,C=CCN=c1[nH]c2c(O)nc(=O)n(C)c2[nH]1
-F2145-0647,"3-bromo-5-(3-methyl-1,2,4-oxadiazol-5-yl)pyridine",1283108-13-3,1.50,240.06,solid,0.12,1.36,51.81,4,1,1,13,Advanced,CHEMBL2268707,0.8500,F2145-0647,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f680>,0,Cc1noc(-c2cncc(Br)c2)n1
-F8884-5845,"5-methyl-2,3-dihydro-1H-indol-2-one",3484-35-3,1.00,147.17,solid,0.22,1.21,29.10,1,1,0,11,General,CHEMBL40823,0.9660,F8884-5845,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f760>,0,Cc1ccc2c(c1)CC(O)=N2
-F6471-5845,"N-(3,4-dichlorophenyl)-4-(1H-1,2,3-triazol-1-yl)piperidine-1-carboxamide",1795084-58-0,1.50,340.21,solid,0.36,1.71,63.05,3,1,3,22,Advanced,,,F6471-5845,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f7d0>,0,O=C(Nc1ccc(Cl)c(Cl)c1)N1CCC(n2ccnn2)CC1
-F6473-3901,"1-[1-(3,4-dimethylbenzenesulfonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795446-38-6,1.50,322.38,solid,0.47,1.71,83.14,4,0,3,22,Advanced,,,F6473-3901,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f840>,0,Cc1ccc(S(=O)(=O)N2CC(N3C(=O)CCC3=O)C2)cc1C
-F9995-1658,4-methoxyphenol,150-76-5,1.00,124.14,solid,0.14,1.57,29.46,2,1,1,9,General,CHEMBL1668604,0.9740,F9995-1658,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f8b0>,0,COc1ccc(O)cc1
-F0886-0008,"1,3-dimethyl-7-[2-(morpholin-4-yl)ethyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",85745-76-2,1.50,293.32,solid,0.62,-0.07,70.91,4,2,3,21,Advanced,CHEMBL113,0.8510,F0886-0008,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f920>,0,Cn1c(=O)c2c(ncn2CCN2CCOCC2)n(C)c1=O
-F0886-0010,"3-methyl-7-[2-(piperidin-1-yl)ethyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",335403-11-7,1.50,277.32,solid,0.62,0.51,70.47,3,3,3,20,Advanced,CHEMBL113,0.8390,F0886-0010,<rdkit.Chem.rdchem.Mol object at 0x76b309b0f990>,0,Cn1c(=O)nc(O)c2c1ncn2CCN1CCCCC1
-F3260-0380,"8-(butylamino)-7-ethyl-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",681839-34-9,1.00,279.34,solid,0.62,2.63,70.47,3,2,5,20,General,CHEMBL113,0.8060,F3260-0380,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fa00>,0,CCCCN=c1[nH]c2c(c(=O)n(C)c(=O)n2C)n1CC
-F0001-0533,3-methoxyphenol,150-19-6,1.00,124.14,liquid,0.14,1.57,29.46,2,1,1,9,General,CHEMBL1668604,0.8810,F0001-0533,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fa70>,0,COc1cccc(O)c1
-F0634-0010,"7-ethyl-1,3-dimethyl-8-[(morpholin-4-yl)methyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",838876-89-4,1.50,307.35,solid,0.64,0.24,30.68,4,2,3,22,Advanced,CHEMBL113,0.8010,F0634-0010,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fae0>,0,CCn1c(CN2CCOCC2)nc2c1c(=O)n(C)c(=O)n2C
-F2173-0425,2-methoxyphenol,90-05-1,1.00,124.14,liquid,0.14,1.32,29.46,2,1,1,9,General,CHEMBL1668604,0.8040,F2173-0425,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fb50>,0,COc1ccccc1O
-F0886-0007,"3-methyl-7-[2-(morpholin-4-yl)ethyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",354795-11-2,1.50,279.30,solid,0.58,-0.71,79.70,4,3,3,20,Advanced,CHEMBL113,0.8300,F0886-0007,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fbc0>,0,Cn1c(=O)nc(O)c2c1ncn2CCN1CCOCC1
-F5577-0091,"1-ethyl-6-fluoro-7-(4-methylpiperazin-1-yl)-4-oxo-1,4-dihydroquinoline-3-carboxylic acid",70458-92-3,1.50,333.36,solid,0.41,-0.32,64.09,5,3,3,24,Advanced,CHEMBL8,0.9190,F5577-0091,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fc30>,0,CCn1cc(C(=O)O)c(=O)c2cc(F)c(N3CCN(C)CC3)cc21
-F6473-3909,"1-[1-(4-fluoro-2-methylbenzenesulfonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795300-54-7,1.50,326.34,solid,0.43,1.41,83.14,4,0,3,22,Advanced,,,F6473-3909,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fca0>,0,Cc1cc(F)ccc1S(=O)(=O)N1CC(N2C(=O)CCC2=O)C1
-F6473-3910,"1-[1-(4-fluoro-3-methylbenzenesulfonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795085-64-1,1.50,326.34,solid,0.43,1.41,83.14,4,0,3,22,Advanced,,,F6473-3910,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fd10>,0,Cc1cc(S(=O)(=O)N2CC(N3C(=O)CCC3=O)C2)ccc1F
-F2189-0836,2-amino-1-(4-methylphenyl)ethan-1-ol,53360-85-3,1.50,151.21,solid,0.33,0.77,46.25,1,2,2,11,Advanced,CHEMBL1367565,0.8140,F2189-0836,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fd80>,0,Cc1ccc(C(O)CN)cc1
-F6473-3858,"N-(4-butoxyphenyl)-3-(2,5-dioxopyrrolidin-1-yl)azetidine-1-carboxamide",1795446-16-0,1.00,345.39,solid,0.50,1.98,78.95,4,1,7,25,General,,,F6473-3858,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fdf0>,0,CCCCOc1ccc(NC(=O)N2CC(N3C(=O)CCC3=O)C2)cc1
-F6414-2055,"2-(2,5-dioxopyrrolidin-1-yl)-N-{2-hydroxy-2-[4-(methylsulfanyl)phenyl]ethyl}acetamide",1448031-30-8,1.00,322.38,solid,0.40,0.56,112.01,4,2,6,22,General,,,F6414-2055,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fe60>,0,CSc1ccc(C(O)CNC(=O)CN2C(=O)CCC2=O)cc1
-F6439-5046,"2-(2,5-dioxopyrrolidin-1-yl)-N-{2-[3-(thiophen-2-yl)-1H-pyrazol-1-yl]ethyl}acetamide",1796991-26-8,1.00,332.38,oil,0.33,1.32,112.54,4,1,6,23,General,,,F6439-5046,<rdkit.Chem.rdchem.Mol object at 0x76b309b0fed0>,0,O=C(CN1C(=O)CCC1=O)NCCn1ccc(-c2cccs2)n1
-F1064-0001,"8-{[2-(diethylamino)ethyl]amino}-7-ethyl-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",505080-56-8,1.50,322.41,solid,0.67,2.31,73.71,4,3,7,23,Advanced,CHEMBL113,0.8060,F1064-0001,<rdkit.Chem.rdchem.Mol object at 0x76b309b0ff40>,0,CCN(CC)CCN=c1[nH]c2c(c(=O)n(C)c(=O)n2C)n1CC
-F6440-2354,"2-methoxy-N-[(1-methyl-4,5,6,7-tetrahydro-1H-indazol-3-yl)methyl]benzamide",1448063-19-1,1.50,299.37,solid,0.41,2.19,56.15,3,1,4,22,Advanced,CHEMBL2269988,0.8110,F6440-2354,<rdkit.Chem.rdchem.Mol object at 0x76b309b0d4d0>,0,COc1ccccc1C(=O)NCc1nn(C)c2c1CCCC2
-F6451-2156,"2-(2,5-dioxopyrrolidin-1-yl)-N-[2-methoxy-2-(3-methoxyphenyl)ethyl]acetamide",1797159-98-8,1.00,320.34,solid,0.44,0.77,84.94,5,1,7,23,General,,,F6451-2156,<rdkit.Chem.rdchem.Mol object at 0x76b30995e3b0>,0,COc1cccc(C(CNC(=O)CN2C(=O)CCC2=O)OC)c1
-F6473-3623,"1-{1-[4-(thiophen-3-yl)benzoyl]azetidin-3-yl}pyrrolidine-2,5-dione",1798490-73-9,1.00,340.40,solid,0.28,1.82,85.93,3,0,4,24,General,,,F6473-3623,<rdkit.Chem.rdchem.Mol object at 0x76b30995e340>,0,O=C(c1ccc(-c2ccsc2)cc1)N1CC(N2C(=O)CCC2=O)C1
-F6170-0105,7-hydroxy-4H-chromen-4-one,59887-89-7,1.00,162.14,solid,0.00,1.11,46.53,3,1,0,12,General,CHEMBL13311,0.9440,F6170-0105,<rdkit.Chem.rdchem.Mol object at 0x76b30995e2d0>,0,O=c1ccoc2cc(O)ccc12
-F6473-3880,"N-[(3,4-dimethoxyphenyl)methyl]-3-(2,5-dioxopyrrolidin-1-yl)azetidine-1-carboxamide",1795422-60-4,1.50,347.37,solid,0.47,0.52,88.18,5,1,6,25,Advanced,,,F6473-3880,<rdkit.Chem.rdchem.Mol object at 0x76b30995e260>,0,COc1ccc(CNC(=O)N2CC(N3C(=O)CCC3=O)C2)cc1OC
-F1918-0023,2-[(4-hydroxyphenyl)formamido]acetic acid,2482-25-9,1.00,195.17,solid,0.11,0.33,86.63,4,2,3,14,General,CHEMBL274877,0.8500,F1918-0023,<rdkit.Chem.rdchem.Mol object at 0x76b30995e1f0>,0,O=C(O)CNC(=O)c1ccc(O)cc1
-F6440-2328,"2-methyl-N-[(1-methyl-4,5,6,7-tetrahydro-1H-indazol-3-yl)methyl]benzamide",1448076-76-3,1.50,283.37,solid,0.41,2.22,46.92,2,1,3,21,Advanced,CHEMBL2287577,0.8090,F6440-2328,<rdkit.Chem.rdchem.Mol object at 0x76b30995e180>,0,Cc1ccccc1C(=O)NCc1nn(C)c2c1CCCC2
-F3234-0943,"3-ethyl-1,7-dimethyl-1H,2H,3H,4H,8H-imidazo[1,2-g]purine-2,4-dione",923504-10-3,1.50,247.25,solid,0.36,1.30,73.71,3,1,1,18,Advanced,CHEMBL190,0.8150,F3234-0943,<rdkit.Chem.rdchem.Mol object at 0x76b30995e110>,0,CCn1c(=O)c2c([nH]c3nc(C)cn32)n(C)c1=O
-F6440-2355,"3-methoxy-N-[(1-methyl-4,5,6,7-tetrahydro-1H-indazol-3-yl)methyl]benzamide",1448125-33-4,1.50,299.37,solid,0.41,2.26,56.15,3,1,4,22,Advanced,CHEMBL2269988,0.8330,F6440-2355,<rdkit.Chem.rdchem.Mol object at 0x76b30995e0a0>,0,COc1cccc(C(=O)NCc2nn(C)c3c2CCCC3)c1
-F6469-0994,"2-(2,5-dioxopyrrolidin-1-yl)-N-[2-(2-methyl-1,3-thiazol-4-yl)phenyl]acetamide",1797160-81-6,1.00,329.37,solid,0.25,0.70,107.61,4,1,4,23,General,,,F6469-0994,<rdkit.Chem.rdchem.Mol object at 0x76b30995e030>,0,Cc1nc(-c2ccccc2NC(=O)CN2C(=O)CCC2=O)cs1
-F5027-0654,"1-(2-oxo-2-{2-[4-(trifluoromethyl)phenyl]morpholin-4-yl}ethyl)pyrrolidine-2,5-dione",1351589-20-2,1.50,370.32,solid,0.47,1.75,66.92,4,0,4,26,Advanced,,,F5027-0654,<rdkit.Chem.rdchem.Mol object at 0x76b30995dfc0>,0,O=C(CN1C(=O)CCC1=O)N1CCOC(c2ccc(C(F)(F)F)cc2)C1
-F6287-0440,"2-(2,5-dioxopyrrolidin-1-yl)-N-{2-[1-methyl-4-(thiophen-2-yl)-1H-imidazol-2-yl]ethyl}acetamide",1396871-64-9,1.00,346.40,oil,0.38,0.69,112.54,4,2,6,24,General,,,F6287-0440,<rdkit.Chem.rdchem.Mol object at 0x76b30995df50>,0,Cn1cc(-c2cccs2)nc1CCNC(=O)CN1C(=O)CCC1=O
-F6395-3665,"1-[2-(2-benzylmorpholin-4-yl)-2-oxoethyl]pyrrolidine-2,5-dione",1421524-66-4,1.50,316.35,oil,0.47,1.39,66.92,4,0,5,23,Advanced,,,F6395-3665,<rdkit.Chem.rdchem.Mol object at 0x76b30995de70>,0,O=C(CN1C(=O)CCC1=O)N1CCOC(Cc2ccccc2)C1
-F3260-0895,"1-ethyl-3,7-dimethyl-8-(pentylamino)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",1202988-50-8,1.00,293.36,solid,0.64,3.16,70.47,3,2,6,21,General,CHEMBL113,0.8210,F3260-0895,<rdkit.Chem.rdchem.Mol object at 0x76b30995dd90>,0,CCCCCN=c1[nH]c2c(c(=O)n(CC)c(=O)n2C)n1C
-F6110-1934,"1-{4-[(2,4-dimethylpiperazin-1-yl)methyl]piperidin-1-yl}-2-(4-methylphenoxy)ethan-1-one",1421461-79-1,1.50,359.51,oil,0.67,1.55,36.02,4,2,6,26,Advanced,CHEMBL3965046,0.8270,F6110-1934,<rdkit.Chem.rdchem.Mol object at 0x76b30995dd20>,0,Cc1ccc(OCC(=O)N2CCC(CN3CCN(C)CC3C)CC2)cc1
-F6403-1733,"N-{2-[2-(3,5-dimethyl-1H-pyrazol-1-yl)-1,3-thiazol-4-yl]ethyl}-2-(2,5-dioxopyrrolidin-1-yl)acetamide",1421450-85-2,1.00,361.42,solid,0.44,0.64,125.43,5,1,6,25,General,,,F6403-1733,<rdkit.Chem.rdchem.Mol object at 0x76b30995dcb0>,0,Cc1cc(C)n(-c2nc(CCNC(=O)CN3C(=O)CCC3=O)cs2)n1
-F1468-0043,"1,3-dimethyl-8-[(morpholin-4-yl)methyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",108871-83-6,1.50,279.30,solid,0.58,-0.29,71.33,5,3,2,20,Advanced,CHEMBL190,0.8120,F1468-0043,<rdkit.Chem.rdchem.Mol object at 0x76b30995f8b0>,0,Cn1c(=O)c2nc(CN3CCOCC3)[nH]c2n(C)c1=O
-F2582-0313,"1,3,7-trimethyl-1H,2H,3H,4H,8H-imidazo[1,2-g]purine-2,4-dione",19977-26-5,1.50,233.23,solid,0.30,0.77,73.71,3,1,0,17,Advanced,CHEMBL190,0.8330,F2582-0313,<rdkit.Chem.rdchem.Mol object at 0x76b30995eab0>,0,Cc1cn2c(n1)[nH]c1c2c(=O)n(C)c(=O)n1C
-F6401-0065,"2-[2,6-dioxo-4-(thiophen-2-yl)piperidin-1-yl]-N-(5-methyl-1,2-oxazol-3-yl)acetamide",1396845-74-1,1.00,333.36,solid,0.33,1.66,120.75,5,1,4,23,General,,,F6401-0065,<rdkit.Chem.rdchem.Mol object at 0x76b30995e960>,0,Cc1cc(=NC(=O)CN2C(=O)CC(c3cccs3)CC2=O)[nH]o1
-F3205-0055,"1-methyl-3-(4-phenylpiperazin-1-yl)pyrrolidine-2,5-dione",313378-65-3,1.50,273.33,solid,0.47,2.35,43.86,3,2,2,20,Advanced,,,F3205-0055,<rdkit.Chem.rdchem.Mol object at 0x76b30995fc30>,0,CN1C(=O)CC(N2CCN(c3ccccc3)CC2)C1=O
-F6419-0068,"1-{2-[2-(3,5-dichlorophenyl)morpholin-4-yl]-2-oxoethyl}pyrrolidine-2,5-dione",1421517-75-0,1.50,371.22,oil,0.44,2.29,66.92,4,0,4,24,Advanced,,,F6419-0068,<rdkit.Chem.rdchem.Mol object at 0x76b30995ef80>,0,O=C(CN1C(=O)CCC1=O)N1CCOC(c2cc(Cl)cc(Cl)c2)C1
-F6473-3923,"1-[1-(2-ethoxybenzenesulfonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795085-73-2,1.00,338.38,solid,0.47,0.98,92.37,5,0,5,23,General,,,F6473-3923,<rdkit.Chem.rdchem.Mol object at 0x76b30995f760>,0,CCOc1ccccc1S(=O)(=O)N1CC(N2C(=O)CCC2=O)C1
-F6439-2365,"N-{2-[5-cyclopropyl-3-(pyridin-4-yl)-1H-pyrazol-1-yl]ethyl}-2-(2,5-dioxopyrrolidin-1-yl)acetamide",1797673-05-2,1.00,367.40,solid,0.42,0.75,97.19,5,2,7,27,General,,,F6439-2365,<rdkit.Chem.rdchem.Mol object at 0x76b30995f370>,0,O=C(CN1C(=O)CCC1=O)NCCn1nc(-c2ccncc2)cc1C1CC1
-F1468-0044,"8-[(4-ethylpiperazin-1-yl)methyl]-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",585562-22-7,1.50,306.36,solid,0.64,0.80,75.78,6,4,3,22,Advanced,CHEMBL190,0.8350,F1468-0044,<rdkit.Chem.rdchem.Mol object at 0x76b30995e490>,0,CCN1CCN(Cc2nc3c(=O)n(C)c(=O)n(C)c3[nH]2)CC1
-F6110-1933,"1-{4-[(2,4-dimethylpiperazin-1-yl)methyl]piperidin-1-yl}-2-(3-methylphenoxy)ethan-1-one",1421472-39-0,1.50,359.51,oil,0.67,1.55,36.02,4,2,6,26,Advanced,CHEMBL3965046,0.8100,F6110-1933,<rdkit.Chem.rdchem.Mol object at 0x76b30995fa70>,0,Cc1cccc(OCC(=O)N2CCC(CN3CCN(C)CC3C)CC2)c1
-F6442-2664,"1-{2-[3-(4-chlorobenzenesulfonyl)azetidin-1-yl]-2-oxoethyl}pyrrolidine-2,5-dione",1797848-68-0,1.50,370.81,solid,0.40,1.65,100.21,5,0,5,24,Advanced,,,F6442-2664,<rdkit.Chem.rdchem.Mol object at 0x76b30995f290>,0,O=C(CN1C(=O)CCC1=O)N1CC(S(=O)(=O)c2ccc(Cl)cc2)C1
-F1902-0099,7-bromo-4H-chromen-4-one,168759-60-2,1.50,225.04,solid,0.00,2.25,26.30,2,0,0,12,Advanced,CHEMBL13311,0.8690,F1902-0099,<rdkit.Chem.rdchem.Mol object at 0x76b30995e650>,0,O=c1ccoc2cc(Br)ccc12
-F0902-3042,"3-(4-benzylpiperazin-1-yl)-1-methylpyrrolidine-2,5-dione",313378-64-2,1.50,287.36,solid,0.50,2.64,43.86,4,2,3,21,Advanced,,,F0902-3042,<rdkit.Chem.rdchem.Mol object at 0x76b30995f300>,0,CN1C(=O)CC(N2CCN(Cc3ccccc3)CC2)C1=O
-F3164-0800,"3-methyl-7-nonyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",374916-80-0,1.00,292.38,solid,0.67,3.56,67.23,3,2,8,21,General,CHEMBL113,0.8730,F3164-0800,<rdkit.Chem.rdchem.Mol object at 0x76b30995f840>,0,CCCCCCCCCn1cnc2c1c(O)nc(=O)n2C
-F2191-0121,3-methylpentanoic acid,105-43-1,1.00,116.16,liquid,0.83,1.79,37.30,2,0,3,8,General,PRI6382,0.8330,F2191-0121,<rdkit.Chem.rdchem.Mol object at 0x76b30995fca0>,0,CCC(C)CC(=O)O
-F5610-0162,"3-[3-(azepan-1-yl)-3-oxopropyl]-2,3,4,5-tetrahydro-1H-1,4-benzodiazepine-2,5-dione",1190758-47-4,1.50,329.39,solid,0.50,0.56,78.51,3,2,4,24,Advanced,CHEMBL510253,0.8150,F5610-0162,<rdkit.Chem.rdchem.Mol object at 0x76b30995f7d0>,0,O=C(CCC1N=C(O)c2ccccc2N=C1O)N1CCCCCC1
-F5610-0202,"3-[3-(3-methylpiperidin-1-yl)-3-oxopropyl]-2,3,4,5-tetrahydro-1H-1,4-benzodiazepine-2,5-dione",1192279-84-7,1.50,329.39,solid,0.50,0.52,78.51,3,2,4,24,Advanced,CHEMBL510253,0.8350,F5610-0202,<rdkit.Chem.rdchem.Mol object at 0x76b30995ece0>,0,CC1CCCN(C(=O)CCC2N=C(O)c3ccccc3N=C2O)C1
-F6442-6647,"N-(3,4-dichlorophenyl)-4-methoxy-[1,4'-bipiperidine]-1'-carboxamide",1795358-66-5,1.50,386.32,solid,0.61,1.99,44.81,2,2,4,25,Advanced,,,F6442-6647,<rdkit.Chem.rdchem.Mol object at 0x76b30995e8f0>,0,COC1CCN(C2CCN(C(=O)Nc3ccc(Cl)c(Cl)c3)CC2)CC1
-F1905-7074,2-(1H-imidazol-2-yl)pyridine,18653-75-3,1.50,145.16,solid,0.00,0.94,41.57,3,3,1,11,Advanced,CHEMBL72683,0.8200,F1905-7074,<rdkit.Chem.rdchem.Mol object at 0x76b30995fa00>,0,c1ccc(-c2ncc[nH]2)nc1
-F5033-0010,N-[(1-methylpiperidin-4-yl)methyl]-2-phenoxyacetamide,953960-03-7,1.50,262.35,solid,0.53,1.50,41.57,2,2,5,19,Advanced,CHEMBL4289086,0.8050,F5033-0010,<rdkit.Chem.rdchem.Mol object at 0x76b30995f3e0>,0,CN1CCC(CNC(=O)COc2ccccc2)CC1
-F6439-0450,"2-(2,5-dioxopyrrolidin-1-yl)-N-{2-[3-(pyridin-4-yl)-4,5,6,7-tetrahydro-1H-indazol-1-yl]ethyl}acetamide",1797293-51-6,1.00,381.43,solid,0.45,1.14,97.19,5,2,6,28,General,,,F6439-0450,<rdkit.Chem.rdchem.Mol object at 0x76b30995eb90>,0,O=C(CN1C(=O)CCC1=O)NCCn1nc(-c2ccncc2)c2c1CCCC2
-F6473-3924,"1-[1-(4-methoxy-3-methylbenzenesulfonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795191-47-7,1.00,338.38,solid,0.47,1.43,92.37,5,0,4,23,General,,,F6473-3924,<rdkit.Chem.rdchem.Mol object at 0x76b30995fed0>,0,COc1ccc(S(=O)(=O)N2CC(N3C(=O)CCC3=O)C2)cc1C
-F6440-2434,"N-[(1-methyl-4,5,6,7-tetrahydro-1H-indazol-3-yl)methyl]-3-(trifluoromethyl)benzamide",1448063-28-2,1.50,337.34,solid,0.41,3.29,46.92,2,1,3,24,Advanced,CHEMBL2289356,0.8120,F6440-2434,<rdkit.Chem.rdchem.Mol object at 0x76b30995edc0>,0,Cn1nc(CNC(=O)c2cccc(C(F)(F)F)c2)c2c1CCCC2
-F5658-0167,"1-{2-[(3-oxo-2,3-dihydro-1H-inden-5-yl)oxy]acetyl}piperidine-4-carboxamide",1203355-66-1,1.50,316.35,solid,0.47,-0.40,89.70,4,1,5,23,Advanced,CHEMBL4287340,0.8320,F5658-0167,<rdkit.Chem.rdchem.Mol object at 0x76b30995f920>,0,NC(=O)C1CCN(C(=O)COc2ccc3c(c2)C(=O)CC3)CC1
-F6442-0568,"1-{2-[3-(4-methoxybenzenesulfonyl)azetidin-1-yl]-2-oxoethyl}pyrrolidine-2,5-dione",1798034-34-0,1.50,366.39,solid,0.44,1.16,109.44,6,0,6,25,Advanced,,,F6442-0568,<rdkit.Chem.rdchem.Mol object at 0x76b30995e810>,0,COc1ccc(S(=O)(=O)C2CN(C(=O)CN3C(=O)CCC3=O)C2)cc1
-F2147-1322,3-(pyrrolidin-3-yl)-1H-indole,3766-02-7,1.50,186.25,solid,0.33,1.92,27.82,0,2,1,14,Advanced,CHEMBL2229708,0.8130,F2147-1322,<rdkit.Chem.rdchem.Mol object at 0x76b30995e9d0>,0,c1ccc2c(C3CCNC3)c[nH]c2c1
-F0908-3954,2-(phenylsulfanyl)acetic acid,103-04-8,1.00,168.21,solid,0.12,1.88,62.60,2,0,3,11,General,CHEMBL459548,1.0000,F0908-3954,<rdkit.Chem.rdchem.Mol object at 0x76b30995eff0>,0,O=C(O)CSc1ccccc1
-F6395-4299,"N-(3,4-dichlorophenyl)-1,9-dioxa-4-azaspiro[5.5]undecane-4-carboxamide",1421480-64-9,1.50,345.22,solid,0.53,2.11,50.80,3,1,2,22,Advanced,,,F6395-4299,<rdkit.Chem.rdchem.Mol object at 0x76b30995e420>,0,O=C(Nc1ccc(Cl)c(Cl)c1)N1CCOC2(CCOCC2)C1
-F6473-3906,"1-[1-(3-methoxybenzenesulfonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1798639-05-0,1.00,324.35,solid,0.43,0.94,92.37,5,0,4,22,General,,,F6473-3906,<rdkit.Chem.rdchem.Mol object at 0x76b30995f680>,0,COc1cccc(S(=O)(=O)N2CC(N3C(=O)CCC3=O)C2)c1
-F3115-0062,"1-(4-ethylphenyl)-3-[2-(morpholin-4-yl)cyclohex-2-en-1-yl]pyrrolidine-2,5-dione",857494-34-9,1.50,368.47,solid,0.55,2.48,49.85,3,1,4,27,Advanced,,,F3115-0062,<rdkit.Chem.rdchem.Mol object at 0x76b30995f4c0>,0,CCc1ccc(N2C(=O)CC(C3CCCC=C3N3CCOCC3)C2=O)cc1
-F1191-0074,"8-[(2-hydroxyethyl)amino]-3-methyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",625822-51-7,1.00,225.21,solid,0.38,-0.86,110.35,5,5,3,16,General,CHEMBL190,0.8110,F1191-0074,<rdkit.Chem.rdchem.Mol object at 0x76b30995e570>,0,Cn1c(=O)nc(O)c2[nH]c(=NCCO)[nH]c21
-F5857-3071,"N-[2-(2H-1,3-benzodioxol-5-yl)-2-hydroxypropyl]-2-(2,5-dioxopyrrolidin-1-yl)acetamide",1396711-55-9,1.00,334.32,solid,0.44,0.36,105.17,6,2,5,24,General,,,F5857-3071,<rdkit.Chem.rdchem.Mol object at 0x76b30995f1b0>,0,CC(O)(CNC(=O)CN1C(=O)CCC1=O)c1ccc2c(c1)OCO2
-F9995-0012,"2,2-dimethylcyclopentan-1-one",4541-32-6,1.00,112.17,liquid,0.86,1.34,17.07,1,0,0,8,General,CHEMBL2288243,0.8670,F9995-0012,<rdkit.Chem.rdchem.Mol object at 0x76b30995fdf0>,0,CC1(C)CCCC1=O
-F5967-0071,"2-(2,5-dioxopyrrolidin-1-yl)-N-{2-oxo-9-oxa-1-azatricyclo[10.4.0.0^{3,8}]hexadeca-3,5,7-trien-5-yl}acetamide",1226438-93-2,1.00,385.41,solid,0.50,0.72,96.02,5,1,3,28,General,,,F5967-0071,<rdkit.Chem.rdchem.Mol object at 0x76b30995f060>,0,O=C(CN1C(=O)CCC1=O)Nc1ccc2c(c1)C(=O)N1CCCCC1CCO2
-F6473-3944,"1-[1-(3-chloro-4-methoxybenzenesulfonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795471-65-6,1.00,358.80,solid,0.43,1.47,92.37,5,0,4,23,General,,,F6473-3944,<rdkit.Chem.rdchem.Mol object at 0x76b30995ee30>,0,COc1ccc(S(=O)(=O)N2CC(N3C(=O)CCC3=O)C2)cc1Cl
-F3229-0039,"N-(3,4-dimethylphenyl)-2-(2,5-dioxopyrrolidin-1-yl)acetamide",923113-53-5,1.50,260.29,solid,0.36,1.56,66.48,3,1,3,19,Advanced,,,F3229-0039,<rdkit.Chem.rdchem.Mol object at 0x76b30995eea0>,0,Cc1ccc(NC(=O)CN2C(=O)CCC2=O)cc1C
-F6464-0017,N-[4-(methylsulfanyl)-1-oxo-1-(3-phenylazepan-1-yl)butan-2-yl]acetamide,2034209-99-7,1.50,348.50,oil,0.58,2.27,74.71,2,1,7,24,Advanced,CHEMBL486084,0.8120,F6464-0017,<rdkit.Chem.rdchem.Mol object at 0x76b30995ef10>,0,CSCCC(NC(C)=O)C(=O)N1CCCCC(c2ccccc2)C1
-F6412-2278,"N-[4-(2H-1,3-benzodioxol-5-yloxy)but-2-yn-1-yl]-2-(2,5-dioxopyrrolidin-1-yl)acetamide",1448132-46-4,1.00,344.32,solid,0.35,1.66,94.17,6,1,6,25,General,,,F6412-2278,<rdkit.Chem.rdchem.Mol object at 0x76b30995fbc0>,0,O=C(CN1C(=O)CCC1=O)NCC#CCOc1ccc2c(c1)OCO2
-F6412-6777,"2-({4-[2-(2,5-dioxopyrrolidin-1-yl)acetamido]but-2-yn-1-yl}oxy)benzamide",1421506-50-4,1.00,343.33,solid,0.29,0.33,118.80,5,2,7,25,General,,,F6412-6777,<rdkit.Chem.rdchem.Mol object at 0x76b30995f220>,0,NC(=O)c1ccccc1OCC#CCNC(=O)CN1C(=O)CCC1=O
-F5857-3829,"2-(2,5-dioxopyrrolidin-1-yl)-N-[2-hydroxy-3-(4-methoxyphenyl)-2-methylpropyl]acetamide",1396853-26-1,1.00,334.37,solid,0.47,0.62,95.94,5,2,7,24,General,,,F5857-3829,<rdkit.Chem.rdchem.Mol object at 0x76b30995ec70>,0,COc1ccc(CC(C)(O)CNC(=O)CN2C(=O)CCC2=O)cc1
-F6440-2409,"3-(4-methoxyphenyl)-N-[(1-methyl-4,5,6,7-tetrahydro-1H-indazol-3-yl)methyl]propanamide",1448122-77-7,1.50,327.42,solid,0.47,2.19,56.15,3,1,6,24,Advanced,CHEMBL2269988,0.8000,F6440-2409,<rdkit.Chem.rdchem.Mol object at 0x76b30995fb50>,0,COc1ccc(CCC(=O)NCc2nn(C)c3c2CCCC3)cc1
-F6200-3035,"2-(2,5-dioxopyrrolidin-1-yl)-N-[2-hydroxy-2-(1-methyl-1H-indol-3-yl)ethyl]acetamide",1448063-83-9,1.00,329.35,solid,0.35,0.46,91.64,4,2,5,24,General,,,F6200-3035,<rdkit.Chem.rdchem.Mol object at 0x76b30995fe60>,0,Cn1cc(C(O)CNC(=O)CN2C(=O)CCC2=O)c2ccccc21
-F6349-1297,"2-(2,5-dioxopyrrolidin-1-yl)-N-(4-{5H,6H,7H-pyrrolo[1,2-a]imidazol-3-yl}phenyl)acetamide",1421528-35-9,1.00,338.36,solid,0.33,1.01,84.30,4,2,4,25,General,,,F6349-1297,<rdkit.Chem.rdchem.Mol object at 0x76b30995ed50>,0,O=C(CN1C(=O)CCC1=O)Nc1ccc(-c2cnc3n2CCC3)cc1
-F3023-0916,"3-[4-(4-fluorophenyl)piperazin-1-yl]-1-(propan-2-yl)pyrrolidine-2,5-dione",857494-24-7,1.50,319.37,solid,0.53,3.50,43.86,3,2,3,23,Advanced,,,F3023-0916,<rdkit.Chem.rdchem.Mol object at 0x76b30995f5a0>,0,CC(C)N1C(=O)CC(N2CCN(c3ccc(F)cc3)CC2)C1=O
-F3259-0498,"7-{[4-(2-hydroxyethyl)piperazin-1-yl]methyl}-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",14340-40-0,1.00,322.36,solid,0.64,-1.51,85.15,6,4,4,23,General,CHEMBL113,0.8450,F3259-0498,<rdkit.Chem.rdchem.Mol object at 0x76b30995f990>,0,Cn1c(=O)c2c(ncn2CN2CCN(CCO)CC2)n(C)c1=O
-F3205-0008,"1-(4-methylphenyl)-3-[2-(piperidin-1-yl)cyclohex-2-en-1-yl]pyrrolidine-2,5-dione",881482-85-5,1.50,352.47,solid,0.55,3.46,40.62,2,1,3,26,Advanced,,,F3205-0008,<rdkit.Chem.rdchem.Mol object at 0x76b30995f610>,0,Cc1ccc(N2C(=O)CC(C3CCCC=C3N3CCCCC3)C2=O)cc1
-F5882-3200,"N-(3,4-dichlorophenyl)-4-(2-oxopyrrolidin-1-yl)piperidine-1-carboxamide",1421481-77-7,1.50,356.25,solid,0.50,1.75,52.65,2,1,3,23,Advanced,,,F5882-3200,<rdkit.Chem.rdchem.Mol object at 0x76b30995ff40>,0,O=C(Nc1ccc(Cl)c(Cl)c1)N1CCC(N2CCCC2=O)CC1
-F3228-0187,"3-(2,4-dihydroxyphenyl)propanoic acid",5631-68-5,1.00,182.17,solid,0.22,0.52,77.76,4,2,3,13,General,CHEMBL1172560,0.8480,F3228-0187,<rdkit.Chem.rdchem.Mol object at 0x76b30995e7a0>,0,O=C(O)CCc1ccc(O)cc1O
-F1130-0019,2-[(4-fluorophenyl)formamido]propanoic acid,451-28-5,1.00,211.19,solid,0.20,1.31,66.40,3,1,3,15,General,CHEMBL55771,0.8790,F1130-0019,<rdkit.Chem.rdchem.Mol object at 0x76b30995fd80>,0,CC(NC(=O)c1ccc(F)cc1)C(=O)O
-F1799-0234,"1-(4-bromophenyl)-3-(piperidin-1-yl)pyrrolidine-2,5-dione",195452-35-8,1.50,337.21,solid,0.47,3.51,40.62,2,1,2,20,Advanced,,,F1799-0234,<rdkit.Chem.rdchem.Mol object at 0x76b30995fd10>,0,O=C1CC(N2CCCCC2)C(=O)N1c1ccc(Br)cc1
-F6212-0243,"N-(5-chloro-2-hydroxyphenyl)-5H,6H,7H-pyrazolo[3,2-b][1,3]oxazine-3-carboxamide",1421457-90-0,1.50,293.71,solid,0.23,1.71,76.38,4,2,2,20,Advanced,,,F6212-0243,<rdkit.Chem.rdchem.Mol object at 0x76b30995f0d0>,0,O=C(Nc1cc(Cl)ccc1O)c1cnn2c1OCCC2
-F5860-4145,"methyl 3-[2-(2,5-dioxopyrrolidin-1-yl)acetamido]adamantane-1-carboxylate",1207023-16-2,1.00,348.39,solid,0.78,1.11,92.78,5,1,5,25,General,,,F5860-4145,<rdkit.Chem.rdchem.Mol object at 0x76b309b27df0>,0,COC(=O)C12CC3CC(CC(NC(=O)CN4C(=O)CCC4=O)(C3)C1)C2
-F6211-0243,"N-(5-chloro-2-hydroxyphenyl)-5H,6H,7H-pyrazolo[3,2-b][1,3]oxazine-2-carboxamide",1421472-30-1,1.50,293.71,solid,0.23,1.71,76.38,4,2,2,20,Advanced,,,F6211-0243,<rdkit.Chem.rdchem.Mol object at 0x76b309b27920>,0,O=C(Nc1cc(Cl)ccc1O)c1cc2n(n1)CCCO2
-F5857-4208,"2-(2,5-dioxopyrrolidin-1-yl)-N-(2-hydroxy-2-methyl-4-phenylbutyl)acetamide",1286714-31-5,1.00,318.37,solid,0.47,1.08,86.71,4,2,7,23,General,,,F5857-4208,<rdkit.Chem.rdchem.Mol object at 0x76b309b27a00>,0,CC(O)(CCc1ccccc1)CNC(=O)CN1C(=O)CCC1=O
-F0327-0304,"4-(2,5-dioxopyrrolidin-1-yl)-N-(6-methyl-4,5,6,7-tetrahydro-1,3-benzothiazol-2-yl)benzamide",330200-74-3,1.50,369.44,solid,0.37,2.12,107.61,4,1,3,26,Advanced,,,F0327-0304,<rdkit.Chem.rdchem.Mol object at 0x76b309b26880>,0,CC1CCc2nc(NC(=O)c3ccc(N4C(=O)CCC4=O)cc3)sc2C1
-F6374-1736,"1-[2-(4-{[(4-methoxyphenyl)sulfanyl]methyl}piperidin-1-yl)-2-oxoethyl]pyrrolidine-2,5-dione",1421507-15-4,1.50,376.47,oil,0.53,2.05,92.22,4,0,7,26,Advanced,,,F6374-1736,<rdkit.Chem.rdchem.Mol object at 0x76b309b27760>,0,COc1ccc(SCC2CCN(C(=O)CN3C(=O)CCC3=O)CC2)cc1
-F3298-0060,"3-(2,5-dioxopyrrolidin-1-yl)-N-[3-(trifluoromethyl)phenyl]propanamide",940850-41-9,1.50,314.26,solid,0.36,2.11,66.48,3,1,4,22,Advanced,,,F3298-0060,<rdkit.Chem.rdchem.Mol object at 0x76b309b27ae0>,0,O=C(CCN1C(=O)CCC1=O)Nc1cccc(C(F)(F)F)c1
-F3325-0016,"1-[(4-methylphenyl)methyl]-3-(piperidin-1-yl)pyrrolidine-2,5-dione",881484-01-1,1.50,286.37,solid,0.53,3.65,40.62,2,1,3,21,Advanced,,,F3325-0016,<rdkit.Chem.rdchem.Mol object at 0x76b309b26810>,0,Cc1ccc(CN2C(=O)CC(N3CCCCC3)C2=O)cc1
-F3023-0921,"3-[4-(4-fluorophenyl)piperazin-1-yl]-1-(2-methoxyethyl)pyrrolidine-2,5-dione",857494-28-1,1.50,335.37,solid,0.53,2.92,53.09,4,2,5,24,Advanced,,,F3023-0921,<rdkit.Chem.rdchem.Mol object at 0x76b309b278b0>,0,COCCN1C(=O)CC(N2CCN(c3ccc(F)cc3)CC2)C1=O
-F6473-3989,"1-[1-(quinoline-8-sulfonyl)azetidin-3-yl]pyrrolidine-2,5-dione",1795191-56-8,1.00,345.37,solid,0.31,0.77,96.03,5,1,3,24,General,,,F6473-3989,<rdkit.Chem.rdchem.Mol object at 0x76b309b27a70>,0,O=C1CCC(=O)N1C1CN(S(=O)(=O)c2cccc3cccnc23)C1
-F3393-0524,"3-(3-phenyl-1,2,4-oxadiazol-5-yl)propanoic acid",24088-59-3,1.50,218.21,solid,0.18,1.12,76.22,5,0,4,16,Advanced,CHEMBL4744771,0.9940,F3393-0524,<rdkit.Chem.rdchem.Mol object at 0x76b309b27610>,0,O=C(O)CCc1nc(-c2ccccc2)no1
-F1699-0026,"8-[(dimethylamino)methyl]-3-methyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",868143-58-2,1.00,223.23,solid,0.44,-0.83,117.33,4,4,2,16,General,CHEMBL190,0.8550,F1699-0026,<rdkit.Chem.rdchem.Mol object at 0x76b309b26730>,0,CN(C)Cc1nc2c(O)nc(=O)n(C)c2[nH]1
-F3157-0003,3-(4-methoxyphenyl)propanoic acid,1929-29-9,1.00,180.20,solid,0.30,1.82,46.53,3,0,4,13,General,CHEMBL1172560,0.8750,F3157-0003,<rdkit.Chem.rdchem.Mol object at 0x76b309b24f20>,0,COc1ccc(CCC(=O)O)cc1
-F0373-0586,"8-[(2-hydroxyethyl)amino]-3,7-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",331675-08-2,1.00,239.23,solid,0.44,-0.87,99.49,4,4,3,17,General,CHEMBL113,0.8180,F0373-0586,<rdkit.Chem.rdchem.Mol object at 0x76b309b26420>,0,Cn1c(=O)nc(O)c2c1[nH]c(=NCCO)n2C
-F0347-2366,2-[(2-fluorophenyl)formamido]acetic acid,363-34-8,1.00,197.16,solid,0.11,0.59,66.40,3,1,3,14,General,CHEMBL459228,0.9600,F0347-2366,<rdkit.Chem.rdchem.Mol object at 0x76b30995eb20>,0,O=C(O)CNC(=O)c1ccccc1F
-F2119-0005,3-(3-hydroxyphenyl)propanoic acid,621-54-5,1.50,166.17,solid,0.22,1.24,57.53,3,1,3,12,Advanced,CHEMBL1172560,0.9390,F2119-0005,<rdkit.Chem.rdchem.Mol object at 0x76b30995c040>,0,O=C(O)CCc1cccc(O)c1
-F2182-0140,2-[(4-methylphenyl)sulfanyl]acetic acid,3996-29-0,1.00,182.24,solid,0.22,2.38,62.60,2,0,3,12,General,CHEMBL459548,0.8520,F2182-0140,<rdkit.Chem.rdchem.Mol object at 0x76b30995c0b0>,0,Cc1ccc(SCC(=O)O)cc1
-F6245-4960,"1-{2-[3-(1-methyl-5-oxo-4-phenyl-4,5-dihydro-1H-1,2,4-triazol-3-yl)piperidin-1-yl]-2-oxoethyl}pyrrolidine-2,5-dione",1396853-18-1,1.50,397.43,oil,0.45,0.64,93.60,5,0,5,29,Advanced,,,F6245-4960,<rdkit.Chem.rdchem.Mol object at 0x76b30995c120>,0,Cn1nc(C2CCCN(C(=O)CN3C(=O)CCC3=O)C2)n(-c2ccccc2)c1=O
-F6782-8295,"2-[(4-methoxyphenyl)methyl]-1H,2H,7H,8H,9H,10H-pyrazino[1,2-b]indazol-1-one",2770629-62-2,1.00,309.37,oil,0.33,2.39,47.36,3,0,3,23,General,CHEMBL2269988,0.8170,F6782-8295,<rdkit.Chem.rdchem.Mol object at 0x76b30995c190>,0,COc1ccc(Cn2ccn3nc4c(c3c2=O)CCCC4)cc1
-F6782-8294,"2-[(3-methoxyphenyl)methyl]-1H,2H,7H,8H,9H,10H-pyrazino[1,2-b]indazol-1-one",1775377-50-8,1.00,309.37,solid,0.33,2.39,47.36,3,0,3,23,General,CHEMBL2269988,0.8050,F6782-8294,<rdkit.Chem.rdchem.Mol object at 0x76b30995c270>,0,COc1cccc(Cn2ccn3nc4c(c3c2=O)CCCC4)c1
-F6790-0118,4-methyl-N-phenylpyrimidin-2-amine,53112-26-8,1.50,185.23,solid,0.09,2.98,37.81,3,1,2,14,Advanced,CHEMBL540677,0.9620,F6790-0118,<rdkit.Chem.rdchem.Mol object at 0x76b30995c2e0>,0,Cc1ccnc(Nc2ccccc2)n1
-F3325-0115,"3-(4-benzylpiperazin-1-yl)-1-(propan-2-yl)pyrrolidine-2,5-dione",924873-69-8,1.50,315.41,solid,0.56,3.48,43.86,4,2,4,23,Advanced,,,F3325-0115,<rdkit.Chem.rdchem.Mol object at 0x76b30995c350>,0,CC(C)N1C(=O)CC(N2CCN(Cc3ccccc3)CC2)C1=O
-F5658-0165,"N-(3-methylbutyl)-2-[(3-oxo-2,3-dihydro-1H-inden-5-yl)oxy]acetamide",1203357-26-9,1.50,275.34,solid,0.50,2.68,55.40,3,1,6,20,Advanced,CHEMBL4287340,0.8010,F5658-0165,<rdkit.Chem.rdchem.Mol object at 0x76b30995c430>,0,CC(C)CCNC(=O)COc1ccc2c(c1)C(=O)CC2
-F6359-0356,"1-(2-{[4-(pyridin-2-yloxy)piperidin-1-yl]sulfonyl}ethyl)piperidine-2,6-dione",1448078-16-7,1.00,381.45,solid,0.59,1.24,105.26,6,1,6,26,General,,,F6359-0356,<rdkit.Chem.rdchem.Mol object at 0x76b30995c4a0>,0,O=C1CCCC(=O)N1CCS(=O)(=O)N1CCC(Oc2ccccn2)CC1
-F6210-1170,"N-(1-cyclopropyl-5-oxopyrrolidin-3-yl)-2-(2,6-dioxopiperidin-1-yl)ethane-1-sulfonamide",1396888-61-1,1.50,343.40,solid,0.79,0.60,112.24,5,1,6,23,Advanced,,,F6210-1170,<rdkit.Chem.rdchem.Mol object at 0x76b30995c510>,0,O=C1CCCC(=O)N1CCS(=O)(=O)NC1CC(=O)N(C2CC2)C1
-F6415-1241,"2-(2,5-dioxopyrrolidin-1-yl)-N-[(furan-3-yl)methyl]-N-[2-(thiophen-2-yl)ethyl]acetamide",1428380-55-5,1.00,346.40,oil,0.35,1.81,99.07,4,0,8,24,General,,,F6415-1241,<rdkit.Chem.rdchem.Mol object at 0x76b30995c580>,0,O=C(CN1C(=O)CCC1=O)N(CCc1cccs1)Cc1ccoc1
-F0346-1855,"2,3-dihydro-1,4-benzodioxine-6-carboxylic acid",4442-54-0,1.50,180.16,solid,0.22,1.93,55.76,4,0,1,13,Advanced,CHEMBL88700,0.8020,F0346-1855,<rdkit.Chem.rdchem.Mol object at 0x76b30995c660>,0,O=C(O)c1ccc2c(c1)OCCO2
-F2257-0292,"N-(2-oxo-2,3-dihydro-1H-indol-5-yl)acetamide",114741-27-4,1.50,190.20,solid,0.20,-0.27,58.20,2,2,1,14,Advanced,CHEMBL40823,0.9110,F2257-0292,<rdkit.Chem.rdchem.Mol object at 0x76b30995c6d0>,0,CC(=O)Nc1ccc2c(c1)CC(=O)N2
-F3191-0224,4-(2-methoxyethoxy)benzoic acid,27890-92-2,1.00,196.20,solid,0.30,1.91,55.76,4,0,5,14,General,CHEMBL21932,0.8180,F3191-0224,<rdkit.Chem.rdchem.Mol object at 0x76b30995c740>,0,COCCOc1ccc(C(=O)O)cc1
-F6266-0370,"N-(3,4-dichlorophenyl)-3-oxa-8-azabicyclo[3.2.1]octane-8-carboxamide",1421471-77-3,1.50,301.17,solid,0.46,2.84,41.57,2,1,2,19,Advanced,,,F6266-0370,<rdkit.Chem.rdchem.Mol object at 0x76b30995c7b0>,0,O=C(Nc1ccc(Cl)c(Cl)c1)N1C2CCC1COC2
-F6441-3577,"N-(3,4-dichlorophenyl)-4-(2-methylpropanesulfonyl)piperidine-1-carboxamide",1797980-96-1,1.50,393.33,solid,0.56,2.20,74.86,3,1,5,24,Advanced,,,F6441-3577,<rdkit.Chem.rdchem.Mol object at 0x76b30995c820>,0,CC(C)CS(=O)(=O)C1CCN(C(=O)Nc2ccc(Cl)c(Cl)c2)CC1
-F5831-7582,"2-(2,6-dioxopiperidin-1-yl)-N-[(thiophen-3-yl)methyl]ethane-1-sulfonamide",1207001-25-9,1.00,316.40,solid,0.50,0.83,120.17,4,1,6,20,General,,,F5831-7582,<rdkit.Chem.rdchem.Mol object at 0x76b30995c890>,0,O=C1CCCC(=O)N1CCS(=O)(=O)NCc1ccsc1
-F1371-0197,"1,1-dimethyl-1H,2H,3H,4H,9H-pyrido[3,4-b]indole-3-carboxylic acid",73198-03-5,1.50,244.29,solid,0.36,-0.17,65.12,2,2,1,18,Advanced,CHEMBL149177,0.8860,F1371-0197,<rdkit.Chem.rdchem.Mol object at 0x76b30995c900>,0,CC1(C)NC(C(=O)O)Cc2c1[nH]c1ccccc21
-F6440-2510,"N-[(1-methyl-4,5,6,7-tetrahydro-1H-indazol-3-yl)methyl]-4-(trifluoromethoxy)benzamide",1448076-96-7,1.50,353.34,solid,0.41,3.37,56.15,3,1,4,25,Advanced,CHEMBL2269988,0.8120,F6440-2510,<rdkit.Chem.rdchem.Mol object at 0x76b30995c970>,0,Cn1nc(CNC(=O)c2ccc(OC(F)(F)F)cc2)c2c1CCCC2
-F1243-0099,"4-bromo-N,N,3,5-tetramethyl-1H-pyrazole-1-sulfonamide",700350-63-6,1.50,282.16,solid,0.57,0.93,63.58,3,0,2,14,Advanced,,,F1243-0099,<rdkit.Chem.rdchem.Mol object at 0x76b30995c9e0>,0,Cc1nn(S(=O)(=O)N(C)C)c(C)c1Br
-F6541-2777,N-cyclopropyl-2-(1H-indol-3-yl)acetamide,1090398-82-5,1.50,214.26,solid,0.31,1.26,44.89,1,2,3,16,Advanced,CHEMBL33171,0.8610,F6541-2777,<rdkit.Chem.rdchem.Mol object at 0x76b30995cac0>,0,O=C(Cc1c[nH]c2ccccc12)NC1CC1
-F5940-0534,"1-(2-{4-[(benzyloxy)methyl]piperidin-1-yl}-2-oxoethyl)pyrrolidine-2,5-dione",1226429-28-2,1.50,344.40,oil,0.53,1.20,66.92,4,0,7,25,Advanced,,,F5940-0534,<rdkit.Chem.rdchem.Mol object at 0x76b30995cb30>,0,O=C(CN1C(=O)CCC1=O)N1CCC(COCc2ccccc2)CC1
-F6276-0549,"1-{2-[3-(1,3-benzothiazol-2-yloxy)azetidin-1-yl]-2-oxoethyl}pyrrolidine-2,5-dione",1798023-71-8,1.00,345.37,solid,0.38,2.50,108.05,5,0,5,24,General,,,F6276-0549,<rdkit.Chem.rdchem.Mol object at 0x76b30995cba0>,0,O=C(CN1C(=O)CCC1=O)N1CC(Oc2nc3ccccc3s2)C1
-F0914-3327,N-methyl-1H-indole-2-carboxamide,69808-71-5,1.00,174.20,solid,0.10,1.45,44.89,1,2,1,13,General,CHEMBL2229817,0.8060,F0914-3327,<rdkit.Chem.rdchem.Mol object at 0x76b30995cc10>,0,CNC(=O)c1cc2ccccc2[nH]1
-F2644-0507,"3-benzyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",19844-93-0,1.00,242.23,solid,0.08,1.11,120.56,4,3,2,18,General,CHEMBL190,0.8430,F2644-0507,<rdkit.Chem.rdchem.Mol object at 0x76b30995cc80>,0,O=c1nc(O)c2nc[nH]c2n1Cc1ccccc1
-F5614-0448,"1-(2-{4-[(1-methyl-1H-1,3-benzodiazol-2-yl)methyl]piperazin-1-yl}-2-oxoethyl)pyrrolidine-2,5-dione",1172379-56-4,1.50,369.42,solid,0.47,1.03,78.75,4,1,5,27,Advanced,,,F5614-0448,<rdkit.Chem.rdchem.Mol object at 0x76b30995ccf0>,0,Cn1c(CN2CCN(C(=O)CN3C(=O)CCC3=O)CC2)nc2ccccc21
-F3325-0107,"3-[4-(4-fluorophenyl)piperazin-1-yl]-1-(3-methoxypropyl)pyrrolidine-2,5-dione",924865-49-6,1.50,349.40,solid,0.56,3.10,53.09,4,2,6,25,Advanced,,,F3325-0107,<rdkit.Chem.rdchem.Mol object at 0x76b30995cd60>,0,COCCCN1C(=O)CC(N2CCN(c3ccc(F)cc3)CC2)C1=O
-F5854-2642,"2-(2,5-dioxopyrrolidin-1-yl)-N-[(furan-2-yl)methyl]-N-[2-(thiophen-2-yl)ethyl]acetamide",1396852-57-5,1.00,346.40,oil,0.35,1.81,99.07,4,0,8,24,General,,,F5854-2642,<rdkit.Chem.rdchem.Mol object at 0x76b30995cdd0>,0,O=C(CN1C(=O)CCC1=O)N(CCc1cccs1)Cc1ccco1
-F0307-0311,2-[(3-methoxyphenyl)formamido]acetic acid,57728-61-7,1.00,209.20,solid,0.20,0.86,75.63,4,1,4,15,General,CHEMBL500596,0.8500,F0307-0311,<rdkit.Chem.rdchem.Mol object at 0x76b30995ce40>,0,COc1cccc(C(=O)NCC(=O)O)c1
-F1130-0072,2-[(4-methoxyphenyl)formamido]acetic acid,13214-64-7,1.00,209.20,solid,0.20,0.86,75.63,4,1,4,15,General,CHEMBL274877,0.8000,F1130-0072,<rdkit.Chem.rdchem.Mol object at 0x76b30995ceb0>,0,COc1ccc(C(=O)NCC(=O)O)cc1
-F1468-0013,"1,3-dimethyl-8-[(4-methylpiperazin-1-yl)methyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",71527-03-2,1.00,292.34,solid,0.62,0.27,75.78,6,4,2,21,General,CHEMBL190,0.8350,F1468-0013,<rdkit.Chem.rdchem.Mol object at 0x76b30995cf20>,0,CN1CCN(Cc2nc3c(=O)n(C)c(=O)n(C)c3[nH]2)CC1
-F2147-1049,"3-hydroxybenzene-1,2-dicarboxylic acid",601-97-8,1.00,182.13,solid,0.00,1.00,94.83,5,1,2,13,General,CHEMBL1461,0.8280,F2147-1049,<rdkit.Chem.rdchem.Mol object at 0x76b30995cf90>,0,O=C(O)c1cccc(O)c1C(=O)O
-F5033-0277,N-{[1-(2-methoxyethyl)piperidin-4-yl]methyl}-2-(4-methylphenoxy)acetamide,954078-00-3,1.00,320.43,oil,0.61,2.18,50.80,3,2,8,23,General,CHEMBL4277357,0.8130,F5033-0277,<rdkit.Chem.rdchem.Mol object at 0x76b30995d000>,0,COCCN1CCC(CNC(=O)COc2ccc(C)cc2)CC1
-F3393-0004,"1-[3-(4-methylphenyl)-1,2,4-oxadiazol-5-yl]propan-2-one",110449-27-9,1.50,216.24,solid,0.25,1.38,55.99,4,0,3,16,Advanced,CHEMBL4744771,0.8510,F3393-0004,<rdkit.Chem.rdchem.Mol object at 0x76b30995d070>,0,CC(=O)Cc1nc(-c2ccc(C)cc2)no1
-F6265-0370,"N-(3,4-dichlorophenyl)-3-oxa-9-azabicyclo[3.3.1]nonane-9-carboxamide",1421466-04-7,1.50,315.20,solid,0.50,3.39,41.57,2,1,2,20,Advanced,,,F6265-0370,<rdkit.Chem.rdchem.Mol object at 0x76b30995d150>,0,O=C(Nc1ccc(Cl)c(Cl)c1)N1C2CCCC1COC2
-F6525-0205,"3-(3-methoxyphenyl)-1-methyl-N-({2-methyl-2H,4H,5H,6H-cyclopenta[c]pyrazol-3-yl}methyl)-1H-pyrazole-5-carboxamide",2034552-15-1,1.00,365.43,solid,0.35,2.06,73.97,4,1,5,27,General,CHEMBL2269988,0.8420,F6525-0205,<rdkit.Chem.rdchem.Mol object at 0x76b30995d1c0>,0,COc1cccc(-c2cc(C(=O)NCc3c4c(nn3C)CCC4)n(C)n2)c1
-F2111-0036,2-(phenylformamido)acetic acid,495-69-2,1.00,179.17,solid,0.11,0.65,66.40,3,1,3,13,General,CHEMBL274877,0.9680,F2111-0036,<rdkit.Chem.rdchem.Mol object at 0x76b30995d230>,0,O=C(O)CNC(=O)c1ccccc1
-F3325-0124,"3-(4-benzylpiperazin-1-yl)-1-(prop-2-en-1-yl)pyrrolidine-2,5-dione",924861-20-1,1.50,313.39,solid,0.44,3.41,43.86,4,2,5,23,Advanced,,,F3325-0124,<rdkit.Chem.rdchem.Mol object at 0x76b30995d2a0>,0,C=CCN1C(=O)CC(N2CCN(Cc3ccccc3)CC2)C1=O
-F6374-1528,"1-{2-[(4-{[(1-methyl-1H-imidazol-2-yl)sulfanyl]methyl}piperidin-1-yl)sulfonyl]ethyl}piperidine-2,6-dione",1428375-84-1,1.00,414.54,oil,0.71,1.53,126.26,5,1,7,27,General,,,F6374-1528,<rdkit.Chem.rdchem.Mol object at 0x76b30995d310>,0,Cn1ccnc1SCC1CCN(S(=O)(=O)CCN2C(=O)CCCC2=O)CC1
-F3259-0267,"1,3-dimethyl-7-(2-phenylethyl)-2,3,6,7-tetrahydro-1H-purine-2,6-dione",374545-12-7,1.50,284.31,oil,0.27,2.06,58.44,3,1,3,21,Advanced,CHEMBL113,0.8320,F3259-0267,<rdkit.Chem.rdchem.Mol object at 0x76b30995d380>,0,Cn1c(=O)c2c(ncn2CCc2ccccc2)n(C)c1=O
-F6401-0058,"N-benzyl-2-[2,6-dioxo-4-(thiophen-2-yl)piperidin-1-yl]acetamide",1396768-54-9,1.00,342.41,solid,0.28,2.40,94.72,3,1,5,24,General,,,F6401-0058,<rdkit.Chem.rdchem.Mol object at 0x76b30995d3f0>,0,O=C(CN1C(=O)CC(c2cccs2)CC1=O)NCc1ccccc1
-F1085-0016,"2-[(2,4-dichlorophenyl)formamido]acetic acid",7554-79-2,1.00,248.06,solid,0.11,1.52,66.40,3,1,3,15,General,CHEMBL462,0.8540,F1085-0016,<rdkit.Chem.rdchem.Mol object at 0x76b30995d4d0>,0,O=C(O)CNC(=O)c1ccc(Cl)cc1Cl
-F3176-0007,"8-[benzyl(methyl)amino]-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",40799-92-6,1.50,299.33,solid,0.27,2.45,72.54,4,3,3,22,Advanced,CHEMBL190,0.8050,F3176-0007,<rdkit.Chem.rdchem.Mol object at 0x76b30995d540>,0,CN(Cc1ccccc1)c1nc2c(=O)n(C)c(=O)n(C)c2[nH]1
-F3316-0245,"N-[2-(4-chloro-3,5-dimethyl-1H-pyrazol-1-yl)ethyl]thiophene-2-carboxamide",957502-09-9,1.50,283.78,solid,0.33,2.87,75.16,2,1,4,18,Advanced,,,F3316-0245,<rdkit.Chem.rdchem.Mol object at 0x76b30995d5b0>,0,Cc1nn(CCNC(=O)c2cccs2)c(C)c1Cl
-F5032-0055,"1-benzyl-8-hydroxy-3,7-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",223444-18-6,1.50,286.29,solid,0.21,2.09,78.67,4,2,2,21,Advanced,CHEMBL113,0.8030,F5032-0055,<rdkit.Chem.rdchem.Mol object at 0x76b30995d620>,0,Cn1c(O)nc2c1c(=O)n(Cc1ccccc1)c(=O)n2C
-F2135-0535,"[5-(4-methoxyphenyl)-1,2-oxazol-3-yl]methanol",58492-77-6,1.50,205.21,solid,0.18,1.21,55.49,4,1,3,15,Advanced,CHEMBL1481861,0.8050,F2135-0535,<rdkit.Chem.rdchem.Mol object at 0x76b30995d690>,0,COc1ccc(-c2cc(CO)no2)cc1
-F8889-8011,ethyl 3-oxocyclohexane-1-carboxylate,33668-25-6,1.00,170.21,liquid,0.78,1.01,43.37,3,0,3,12,General,CHEMBL2268562,0.8270,F8889-8011,<rdkit.Chem.rdchem.Mol object at 0x76b30995d700>,0,CCOC(=O)C1CCCC(=O)C1
-F2130-0143,4-bromo-3-(4-fluorophenyl)-1H-pyrazole-5-carboxylic acid,1350443-31-0,1.50,285.07,solid,0.00,2.79,65.98,4,2,2,16,Advanced,,,F2130-0143,<rdkit.Chem.rdchem.Mol object at 0x76b30995d770>,0,O=C(O)c1[nH]nc(-c2ccc(F)cc2)c1Br
-F2609-0840,"1-{2-[4-(6-fluoro-1,3-benzothiazol-2-yl)piperazin-1-yl]-2-oxoethyl}pyrrolidine-2,5-dione",897472-30-9,1.50,376.41,solid,0.41,1.97,102.06,4,1,4,26,Advanced,,,F2609-0840,<rdkit.Chem.rdchem.Mol object at 0x76b30995d850>,0,O=C(CN1C(=O)CCC1=O)N1CCN(c2nc3ccc(F)cc3s2)CC1
-F0917-0657,2-[(4-fluorophenyl)sulfanyl]acetic acid,332-51-4,1.00,186.20,solid,0.12,2.08,62.60,2,0,3,12,General,CHEMBL459548,0.8210,F0917-0657,<rdkit.Chem.rdchem.Mol object at 0x76b30995d8c0>,0,O=C(O)CSc1ccc(F)cc1
-F5033-0182,2-(4-methylphenoxy)-N-{[1-(propan-2-yl)piperidin-4-yl]methyl}acetamide,946270-97-9,1.50,304.43,solid,0.61,2.84,41.57,2,2,6,22,Advanced,CHEMBL4277357,0.8070,F5033-0182,<rdkit.Chem.rdchem.Mol object at 0x76b30995d930>,0,Cc1ccc(OCC(=O)NCC2CCN(C(C)C)CC2)cc1
-F1342-0052,"8-[(2-methoxyethyl)amino]-3-methyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",476482-14-1,1.00,239.23,solid,0.44,-0.09,99.35,5,4,4,17,General,CHEMBL190,0.8050,F1342-0052,<rdkit.Chem.rdchem.Mol object at 0x76b30995d9a0>,0,COCCN=c1[nH]c2c(O)nc(=O)n(C)c2[nH]1
-F0327-0305,"4-(2,5-dioxopyrrolidin-1-yl)-N-(4,5,6,7-tetrahydro-1,3-benzothiazol-2-yl)benzamide",392246-31-0,1.50,355.41,solid,0.33,1.60,107.61,4,1,3,25,Advanced,,,F0327-0305,<rdkit.Chem.rdchem.Mol object at 0x76b30995da10>,0,O=C(Nc1nc2c(s1)CCCC2)c1ccc(N2C(=O)CCC2=O)cc1
-F2978-0030,"N-(4,5-dimethyl-1,3-thiazol-2-yl)-4-(2,5-dioxopyrrolidin-1-yl)benzamide",923443-96-3,1.50,329.37,solid,0.25,0.98,107.61,4,1,3,23,Advanced,,,F2978-0030,<rdkit.Chem.rdchem.Mol object at 0x76b30995da80>,0,Cc1nc(NC(=O)c2ccc(N3C(=O)CCC3=O)cc2)sc1C
-F5958-0082,"N-[2-(3,5-dimethyl-1H-pyrazol-1-yl)ethyl]-2-(2,6-dioxopiperidin-1-yl)ethane-1-sulfonamide",1226442-04-1,1.50,342.41,solid,0.64,0.60,109.75,5,1,7,23,Advanced,,,F5958-0082,<rdkit.Chem.rdchem.Mol object at 0x76b30995daf0>,0,Cc1cc(C)n(CCNS(=O)(=O)CCN2C(=O)CCCC2=O)n1
-F6545-0067,1-(1-cyclopentanecarbonylpyrrolidin-3-yl)ethan-1-one,2034355-25-2,1.50,209.28,liquid,0.83,0.61,37.38,2,0,3,15,Advanced,CHEMBL2269838,0.8370,F6545-0067,<rdkit.Chem.rdchem.Mol object at 0x76b30995db60>,0,CC(=O)C1CCN(C(=O)C2CCCC2)C1
-F1913-0574,methyl 2-(oxolan-3-yl)propanoate,2106731-62-6,1.50,158.20,liquid,0.88,0.31,35.53,3,0,3,11,Advanced,CHEMBL2268562,0.8080,F1913-0574,<rdkit.Chem.rdchem.Mol object at 0x76b30995dc40>,0,COC(=O)C(C)C1CCOC1
-F1929-1777,N-[2-(5-methoxy-1H-indol-3-yl)ethyl]acetamide,73-31-4,1.50,232.28,solid,0.31,1.03,54.12,2,2,4,17,Advanced,CHEMBL33171,0.8630,F1929-1777,<rdkit.Chem.rdchem.Mol object at 0x76b309840040>,0,COc1ccc2[nH]cc(CCNC(C)=O)c2c1
-F5854-2345,"2-(2,5-dioxopyrrolidin-1-yl)-N-[(furan-2-yl)methyl]-N-[(thiophen-3-yl)methyl]acetamide",1219845-16-5,1.00,332.37,solid,0.31,1.35,99.07,4,0,7,23,General,,,F5854-2345,<rdkit.Chem.rdchem.Mol object at 0x76b3098400b0>,0,O=C(CN1C(=O)CCC1=O)N(Cc1ccsc1)Cc1ccco1
-F3259-0257,"7-[(2-chlorophenyl)methyl]-1,3-dimethyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",343347-87-5,1.00,304.73,solid,0.21,2.19,58.44,3,1,2,21,General,CHEMBL113,0.8020,F3259-0257,<rdkit.Chem.rdchem.Mol object at 0x76b309840120>,0,Cn1c(=O)c2c(ncn2Cc2ccccc2Cl)n(C)c1=O
-F2135-1140,4-chloro-1-phenyl-3-(trifluoromethyl)-1H-pyrazol-5-ol,122431-44-1,1.50,262.62,solid,0.10,3.34,38.05,2,2,1,17,Advanced,,,F2135-1140,<rdkit.Chem.rdchem.Mol object at 0x76b309840190>,0,Oc1c(Cl)c(C(F)(F)F)nn1-c1ccccc1
-F6401-0070,"4-(thiophen-2-yl)-1-{[3-(trifluoromethyl)phenyl]methyl}piperidine-2,6-dione",1396868-99-7,1.50,353.36,solid,0.29,3.62,65.62,2,0,3,24,Advanced,,,F6401-0070,<rdkit.Chem.rdchem.Mol object at 0x76b309840270>,0,O=C1CC(c2cccs2)CC(=O)N1Cc1cccc(C(F)(F)F)c1
-F2609-2014,"1-{2-[4-(4-fluoro-1,3-benzothiazol-2-yl)piperazin-1-yl]-2-oxoethyl}pyrrolidine-2,5-dione",897481-17-3,1.50,376.41,solid,0.41,1.97,102.06,4,1,4,26,Advanced,,,F2609-2014,<rdkit.Chem.rdchem.Mol object at 0x76b3098402e0>,0,O=C(CN1C(=O)CCC1=O)N1CCN(c2nc3c(F)cccc3s2)CC1
-F3325-0080,"tert-butyl 4-[1-(4-methylphenyl)-2,5-dioxopyrrolidin-3-yl]piperazine-1-carboxylate",893762-46-4,1.00,373.45,solid,0.55,3.62,70.16,4,1,4,27,General,,,F3325-0080,<rdkit.Chem.rdchem.Mol object at 0x76b309840350>,0,Cc1ccc(N2C(=O)CC(N3CCN(C(=O)OC(C)(C)C)CC3)C2=O)cc1
-F6240-0033,"4-{6-methyl-4-oxo-4H,5H-[1,2,3]triazolo[1,5-a]pyrazine-3-carbonyl}-1-(2-phenylethyl)piperazine-2,6-dione",1795299-47-6,1.00,394.38,solid,0.26,0.36,117.50,6,1,5,29,General,,,F6240-0033,<rdkit.Chem.rdchem.Mol object at 0x76b3098403c0>,0,Cc1cn2nnc(C(=O)N3CC(=O)N(CCc4ccccc4)C(=O)C3)c2c(O)n1
-F6246-3077,"2-(2,6-dioxopiperidin-1-yl)-N-{2-[4-methyl-5-oxo-3-(trifluoromethyl)-4,5-dihydro-1H-1,2,4-triazol-1-yl]ethyl}ethane-1-sulfonamide",1421491-29-3,1.50,413.37,oil,0.69,0.55,127.84,6,1,7,27,Advanced,,,F6246-3077,<rdkit.Chem.rdchem.Mol object at 0x76b3098404a0>,0,Cn1c(C(F)(F)F)nn(CCNS(=O)(=O)CCN2C(=O)CCCC2=O)c1=O
-F6401-0077,"1-[2-(4-methoxyphenyl)-2-oxoethyl]-4-(thiophen-2-yl)piperidine-2,6-dione",1396861-71-4,1.50,343.40,solid,0.28,2.88,91.92,4,0,5,24,Advanced,,,F6401-0077,<rdkit.Chem.rdchem.Mol object at 0x76b309840580>,0,COc1ccc(C(=O)CN2C(=O)CC(c3cccs3)CC2=O)cc1
-F2148-2605,"2-(2H-1,3-benzodioxol-5-yl)-2-(morpholin-4-yl)ethan-1-amine",951919-47-4,1.00,250.29,solid,0.54,1.09,49.02,5,2,3,18,General,CHEMBL1191355,0.8450,F2148-2605,<rdkit.Chem.rdchem.Mol object at 0x76b309840660>,0,NCC(c1ccc2c(c1)OCO2)N1CCOCC1
-F6660-6276,"4-(3-phenyl-1,2,4-oxadiazol-5-yl)pyridine",4969-62-4,1.00,223.23,solid,0.00,2.29,51.81,4,1,2,17,General,CHEMBL2272947,0.8600,F6660-6276,<rdkit.Chem.rdchem.Mol object at 0x76b309840740>,0,c1ccc(-c2noc(-c3ccncc3)n2)cc1
-F1926-0026,"7-bromopyrido[2,3-b]pyrazine-6-carboxylic acid",887206-72-6,1.50,254.04,solid,0.00,0.80,75.97,5,1,1,14,Advanced,,,F1926-0026,<rdkit.Chem.rdchem.Mol object at 0x76b3098407b0>,0,O=C(O)c1nc2nccnc2cc1Br
-F5381-0023,"1-(2-{[4-(pyrimidin-2-yl)piperazin-1-yl]sulfonyl}ethyl)piperidine-2,6-dione",1040675-21-5,1.00,367.42,solid,0.60,0.40,112.16,6,1,5,25,General,,,F5381-0023,<rdkit.Chem.rdchem.Mol object at 0x76b309840820>,0,O=C1CCCC(=O)N1CCS(=O)(=O)N1CCN(c2ncccn2)CC1
-F0396-0210,"N-{2-tert-butyl-2H,4H,6H-thieno[3,4-c]pyrazol-3-yl}-4-(2,5-dioxopyrrolidin-1-yl)benzamide",361477-27-2,1.50,398.48,solid,0.40,0.51,109.60,4,1,3,28,Advanced,,,F0396-0210,<rdkit.Chem.rdchem.Mol object at 0x76b309840890>,0,CC(C)(C)n1nc2c(c1NC(=O)c1ccc(N3C(=O)CCC3=O)cc1)CSC2
-F3406-0976,"N-(3-chloro-4-methylphenyl)-1-ethyl-7-methyl-4-oxo-1,4-dihydro-1,8-naphthyridine-3-carboxamide",23681-84-7,1.00,355.82,solid,0.21,2.94,62.30,3,3,3,25,General,CHEMBL2228726,0.8110,F3406-0976,<rdkit.Chem.rdchem.Mol object at 0x76b309840900>,0,CCn1cc(C(=O)Nc2ccc(C)c(Cl)c2)c(=O)c2ccc(C)nc21
-F2468-0237,"4-(2,5-dioxopyrrolidin-1-yl)-N-{4-[(methylsulfanyl)methyl]-1,3-thiazol-2-yl}benzamide",955821-66-6,1.50,361.44,solid,0.25,0.78,132.91,4,1,5,24,Advanced,,,F2468-0237,<rdkit.Chem.rdchem.Mol object at 0x76b3098409e0>,0,CSCc1csc(NC(=O)c2ccc(N3C(=O)CCC3=O)cc2)n1
-F6400-1510,"N-(3,4-dichlorophenyl)-3-[(morpholin-4-yl)methyl]-1,4-thiazepane-4-carboxamide",1421459-30-4,1.00,404.35,oil,0.59,3.50,70.11,2,2,4,25,General,,,F6400-1510,<rdkit.Chem.rdchem.Mol object at 0x76b309840a50>,0,O=C(Nc1ccc(Cl)c(Cl)c1)N1CCCSCC1CN1CCOCC1
-F6401-0076,"1-[2-(4-chlorophenyl)-2-oxoethyl]-4-(thiophen-2-yl)piperidine-2,6-dione",1396865-54-5,1.50,347.82,solid,0.24,3.45,82.69,3,0,4,23,Advanced,,,F6401-0076,<rdkit.Chem.rdchem.Mol object at 0x76b309840ac0>,0,O=C(CN1C(=O)CC(c2cccs2)CC1=O)c1ccc(Cl)cc1
-F3023-0420,"1-cyclohexyl-3-{[2-(3,4-dimethoxyphenyl)ethyl]amino}pyrrolidine-2,5-dione",1023919-61-0,1.50,360.45,solid,0.60,3.81,67.87,4,1,7,26,Advanced,,,F3023-0420,<rdkit.Chem.rdchem.Mol object at 0x76b309840b30>,0,COc1ccc(CCNC2CC(=O)N(C3CCCCC3)C2=O)cc1OC
-F2135-1153,(quinolin-2-yl)methanamine,5760-20-3,1.50,158.20,oil,0.10,0.98,38.91,1,2,1,12,Advanced,CHEMBL2229816,0.8650,F2135-1153,<rdkit.Chem.rdchem.Mol object at 0x76b309840ba0>,0,NCc1ccc2ccccc2n1
-F5834-1577,"N-(1-cyclopropanecarbonyl-2,3-dihydro-1H-indol-6-yl)-2-(2,5-dioxopyrrolidin-1-yl)acetamide",1206995-06-3,1.00,341.36,solid,0.44,0.42,86.79,4,1,5,25,General,,,F5834-1577,<rdkit.Chem.rdchem.Mol object at 0x76b309840c10>,0,O=C(CN1C(=O)CCC1=O)Nc1ccc2c(c1)N(C(=O)C1CC1)CC2
-F0918-7910,"2,3-dihydro-1H-indol-2-one",59-48-3,1.00,133.15,solid,0.12,0.71,29.10,1,1,0,10,General,CHEMBL40823,1.0000,F0918-7910,<rdkit.Chem.rdchem.Mol object at 0x76b309840c80>,0,OC1=Nc2ccccc2C1
-F1342-0017,"8-[(2-hydroxyethyl)(methyl)amino]-3-methyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",671763-45-4,1.00,239.24,solid,0.44,-0.69,101.56,5,5,3,17,General,CHEMBL190,0.8080,F1342-0017,<rdkit.Chem.rdchem.Mol object at 0x76b309840cf0>,0,CN(CCO)c1nc2c(O)nc(=O)n(C)c2[nH]1
-F0908-3710,"3-[(4,6-dimethylpyrimidin-2-yl)amino]phenol",81261-83-8,1.50,215.25,solid,0.17,2.81,58.04,4,2,2,16,Advanced,CHEMBL540677,0.8810,F0908-3710,<rdkit.Chem.rdchem.Mol object at 0x76b309840d60>,0,Cc1cc(C)nc(Nc2cccc(O)c2)n1
-F0326-0654,"4-(2,5-dioxopyrrolidin-1-yl)-N-[5-(propan-2-yl)-1,3,4-thiadiazol-2-yl]benzamide",392243-28-6,1.00,344.39,solid,0.31,0.74,120.50,5,1,4,24,General,,,F0326-0654,<rdkit.Chem.rdchem.Mol object at 0x76b309840dd0>,0,CC(C)c1n[nH]c(=NC(=O)c2ccc(N3C(=O)CCC3=O)cc2)s1
-F5033-3623,"phenyl 4-{[2-(2,5-dioxopyrrolidin-1-yl)acetamido]methyl}piperidine-1-carboxylate",1234986-35-6,1.00,373.40,solid,0.47,0.67,96.02,5,1,7,27,General,,,F5033-3623,<rdkit.Chem.rdchem.Mol object at 0x76b309840e40>,0,O=C(CN1C(=O)CCC1=O)NCC1CCN(C(=O)Oc2ccccc2)CC1
-F6359-3472,"N-(3,4-dichlorophenyl)-4-(pyridazin-3-yloxy)piperidine-1-carboxamide",1797755-21-5,1.00,367.23,solid,0.31,2.34,67.35,4,1,4,24,General,,,F6359-3472,<rdkit.Chem.rdchem.Mol object at 0x76b309840eb0>,0,O=C(Nc1ccc(Cl)c(Cl)c1)N1CCC(Oc2cccnn2)CC1
-F0211-0006,5-chloro-2-hydroxybenzoic acid,321-14-2,1.50,172.57,solid,0.00,3.03,57.53,3,1,1,11,Advanced,CHEMBL2228307,0.8990,F0211-0006,<rdkit.Chem.rdchem.Mol object at 0x76b309840f20>,0,O=C(O)c1cc(Cl)ccc1O
-F1699-0022,"3-methyl-8-[(4-methylpiperazin-1-yl)methyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",847239-76-3,1.00,278.31,solid,0.58,-0.35,120.08,6,5,2,20,General,CHEMBL190,0.8110,F1699-0022,<rdkit.Chem.rdchem.Mol object at 0x76b309840f90>,0,CN1CCN(Cc2nc3c(O)nc(=O)n(C)c3[nH]2)CC1
-F6381-4336,"1-(2-{[3-(4-fluorophenyl)azepan-1-yl]sulfonyl}ethyl)piperidine-2,6-dione",1797182-17-2,1.00,396.48,oil,0.58,3.36,83.14,4,0,5,27,General,,,F6381-4336,<rdkit.Chem.rdchem.Mol object at 0x76b309841000>,0,O=C1CCCC(=O)N1CCS(=O)(=O)N1CCCCC(c2ccc(F)cc2)C1
-F3325-0010,"tert-butyl 4-[1-(2-methoxyphenyl)-2,5-dioxopyrrolidin-3-yl]piperazine-1-carboxylate",881484-25-9,1.00,389.45,solid,0.55,3.21,79.39,5,1,5,28,General,,,F3325-0010,<rdkit.Chem.rdchem.Mol object at 0x76b309841070>,0,COc1ccccc1N1C(=O)CC(N2CCN(C(=O)OC(C)(C)C)CC2)C1=O
-F0326-0620,"4-(2,5-dioxopyrrolidin-1-yl)-N-(5-ethyl-1,3,4-thiadiazol-2-yl)benzamide",392243-15-1,1.50,330.36,solid,0.27,0.34,120.50,5,1,4,23,Advanced,,,F0326-0620,<rdkit.Chem.rdchem.Mol object at 0x76b309841150>,0,CCc1n[nH]c(=NC(=O)c2ccc(N3C(=O)CCC3=O)cc2)s1
-F5939-1818,"1-(2-{4-[(6-fluoro-1,3-benzothiazol-2-yl)oxy]piperidin-1-yl}-2-oxoethyl)pyrrolidine-2,5-dione",1324171-50-7,1.50,391.42,solid,0.44,1.81,108.05,5,0,5,27,Advanced,,,F5939-1818,<rdkit.Chem.rdchem.Mol object at 0x76b309841230>,0,O=C(CN1C(=O)CCC1=O)N1CCC(Oc2nc3ccc(F)cc3s2)CC1
-F5831-7018,"2-(2,6-dioxopiperidin-1-yl)-N-({1-[(thiophen-2-yl)methyl]piperidin-4-yl}methyl)ethane-1-sulfonamide",1211699-08-9,1.00,413.55,solid,0.67,1.65,123.41,4,2,8,27,General,,,F5831-7018,<rdkit.Chem.rdchem.Mol object at 0x76b3098412a0>,0,O=C1CCCC(=O)N1CCS(=O)(=O)NCC1CCN(Cc2cccs2)CC1
-F3316-0301,"2-(4-bromo-3,5-dimethyl-1H-pyrazol-1-yl)-N-(4-methoxyphenyl)acetamide",957494-95-0,1.00,338.20,solid,0.29,2.79,56.15,3,1,4,20,General,,,F3316-0301,<rdkit.Chem.rdchem.Mol object at 0x76b309841310>,0,COc1ccc(NC(=O)Cn2nc(C)c(Br)c2C)cc1
-F3406-0984,"N-[(2,5-dimethoxyphenyl)methyl]-1-ethyl-7-methyl-4-oxo-1,4-dihydro-1,8-naphthyridine-3-carboxamide",1251569-82-0,1.00,381.43,solid,0.29,1.90,80.76,5,3,6,28,General,CHEMBL2228610,0.8010,F3406-0984,<rdkit.Chem.rdchem.Mol object at 0x76b309841380>,0,CCn1cc(C(=O)NCc2cc(OC)ccc2OC)c(=O)c2ccc(C)nc21
-F0901-0811,"3-[3-(4-methoxyphenyl)-1,2,4-oxadiazol-5-yl]propanoic acid",94192-18-4,1.50,248.23,solid,0.25,1.17,85.45,6,0,5,18,Advanced,CHEMBL4744771,0.8950,F0901-0811,<rdkit.Chem.rdchem.Mol object at 0x76b3098413f0>,0,COc1ccc(-c2noc(CCC(=O)O)n2)cc1
-F5225-0161,N-[6-(ethylsulfanyl)pyridazin-3-yl]-2-fluorobenzamide,1021121-03-8,1.50,277.32,solid,0.15,2.28,80.18,3,1,4,19,Advanced,CHEMBL2229726,0.8010,F5225-0161,<rdkit.Chem.rdchem.Mol object at 0x76b3098414d0>,0,CCSc1ccc(=NC(=O)c2ccccc2F)[nH]n1
-F8880-1844,3-ethylpentanoic acid,58888-87-2,1.00,130.18,liquid,0.86,2.32,37.30,2,0,4,9,General,PRI6382,0.8330,F8880-1844,<rdkit.Chem.rdchem.Mol object at 0x76b3098415b0>,0,CCC(CC)CC(=O)O
-F3406-0997,"N-(3,5-dimethoxyphenyl)-7-methyl-4-oxo-1-propyl-1,4-dihydro-1,8-naphthyridine-3-carboxamide",1251585-39-3,1.00,381.43,solid,0.29,2.14,80.76,5,3,6,28,General,CHEMBL2228610,0.8190,F3406-0997,<rdkit.Chem.rdchem.Mol object at 0x76b309841620>,0,CCCn1cc(C(=O)Nc2cc(OC)cc(OC)c2)c(=O)c2ccc(C)nc21
-F3316-0240,"N-[2-(4-chloro-3,5-dimethyl-1H-pyrazol-1-yl)ethyl]-3,4-dimethylbenzene-1-sulfonamide",1014072-54-8,1.00,341.86,solid,0.40,3.57,72.37,3,1,5,22,General,,,F3316-0240,<rdkit.Chem.rdchem.Mol object at 0x76b309841690>,0,Cc1ccc(S(=O)(=O)NCCn2nc(C)c(Cl)c2C)cc1C
-F6064-3285,"1-[2-oxo-2-(3-{3-[3-(trifluoromethyl)phenyl]-1,2,4-oxadiazol-5-yl}azetidin-1-yl)ethyl]pyrrolidine-2,5-dione",1396843-19-8,1.00,408.33,solid,0.39,0.65,96.61,6,0,5,29,General,,,F6064-3285,<rdkit.Chem.rdchem.Mol object at 0x76b309841770>,0,O=C(CN1C(=O)CCC1=O)N1CC(c2nc(-c3cccc(C(F)(F)F)c3)no2)C1
-F3083-0114,"N-{4-[3-(4-bromo-3,5-dimethyl-1H-pyrazol-1-yl)-2-hydroxypropoxy]phenyl}acetamide",890605-06-8,1.00,382.25,solid,0.38,1.97,76.38,4,2,6,23,General,,,F3083-0114,<rdkit.Chem.rdchem.Mol object at 0x76b3098417e0>,0,CC(=O)Nc1ccc(OCC(O)Cn2nc(C)c(Br)c2C)cc1
-F6064-2776,"1-(2-{3-[3-(3-chlorophenyl)-1,2,4-oxadiazol-5-yl]azetidin-1-yl}-2-oxoethyl)pyrrolidine-2,5-dione",1351599-88-6,1.00,374.78,solid,0.35,0.48,96.61,6,0,5,26,General,,,F6064-2776,<rdkit.Chem.rdchem.Mol object at 0x76b3098418c0>,0,O=C(CN1C(=O)CCC1=O)N1CC(c2nc(-c3cccc(Cl)c3)no2)C1
-F5381-0001,"1-{2-[(4-phenylpiperazin-1-yl)sulfonyl]ethyl}piperidine-2,6-dione",1040674-39-2,1.00,365.45,solid,0.53,2.12,86.38,5,1,5,25,General,,,F5381-0001,<rdkit.Chem.rdchem.Mol object at 0x76b309841930>,0,O=C1CCCC(=O)N1CCS(=O)(=O)N1CCN(c2ccccc2)CC1
-F6374-5610,"1-(2-{[4-({[(furan-2-yl)methyl]sulfanyl}methyl)piperidin-1-yl]sulfonyl}ethyl)piperidine-2,6-dione",1396772-53-4,1.00,414.54,oil,0.67,2.46,121.58,5,0,8,27,General,,,F6374-5610,<rdkit.Chem.rdchem.Mol object at 0x76b309841a10>,0,O=C1CCCC(=O)N1CCS(=O)(=O)N1CCC(CSCc2ccco2)CC1
-F0017-0646,"3-methyl-7-[2-(phenylamino)ethyl]-2,3,6,7-tetrahydro-1H-purine-2,6-dione",383880-08-8,1.00,285.30,solid,0.21,0.76,123.02,4,3,4,21,General,CHEMBL113,0.8050,F0017-0646,<rdkit.Chem.rdchem.Mol object at 0x76b309841a80>,0,Cn1c(=O)nc(O)c2c1ncn2CCNc1ccccc1
-F3083-0108,"1-(4-bromo-3,5-dimethyl-1H-pyrazol-1-yl)-3-(2,3-dihydro-1H-inden-5-yloxy)propan-2-ol",890604-88-3,1.00,365.26,solid,0.47,3.80,47.28,3,1,5,22,General,,,F3083-0108,<rdkit.Chem.rdchem.Mol object at 0x76b309841af0>,0,Cc1nn(CC(O)COc2ccc3c(c2)CCC3)c(C)c1Br
-F6469-1740,"2-(2,5-dioxopyrrolidin-1-yl)-N-(2-{imidazo[1,2-a]pyridin-2-yl}phenyl)acetamide",1797642-67-1,1.00,348.36,solid,0.16,1.11,83.78,4,1,4,26,General,,,F6469-1740,<rdkit.Chem.rdchem.Mol object at 0x76b309841b60>,0,O=C(CN1C(=O)CCC1=O)Nc1ccccc1-c1cn2ccccc2n1
-F6244-3126,"2-(2,6-dioxopiperidin-1-yl)-N-[4-(1,2,3,4-tetrahydroisoquinolin-2-yl)but-2-yn-1-yl]ethane-1-sulfonamide",1396803-16-9,1.50,403.50,solid,0.50,2.38,95.17,4,2,7,28,Advanced,,,F6244-3126,<rdkit.Chem.rdchem.Mol object at 0x76b309841bd0>,0,O=C1CCCC(=O)N1CCS(=O)(=O)NCC#CCN1CCc2ccccc2C1
-F1913-9284,4-hydroxybutyl benzoate,32651-37-9,1.00,194.23,liquid,0.36,1.71,46.53,3,1,6,14,General,PRI2568,0.8040,F1913-9284,<rdkit.Chem.rdchem.Mol object at 0x76b309841c40>,0,O=C(OCCCCO)c1ccccc1
-F5493-0462,"1-(2-{3-[5-(2-fluorophenyl)-1,3,4-thiadiazol-2-yl]piperidin-1-yl}-2-oxoethyl)pyrrolidine-2,5-dione",1219901-88-8,1.50,402.44,solid,0.42,1.16,111.71,5,0,5,28,Advanced,,,F5493-0462,<rdkit.Chem.rdchem.Mol object at 0x76b309841cb0>,0,O=C(CN1C(=O)CCC1=O)N1CCCC(c2nnc(-c3ccccc3F)s2)C1
-F5939-1176,"1-(2-{4-[(4-chloro-1,3-benzothiazol-2-yl)oxy]piperidin-1-yl}-2-oxoethyl)pyrrolidine-2,5-dione",1286722-53-9,1.50,407.87,solid,0.44,2.38,108.05,5,0,5,27,Advanced,,,F5939-1176,<rdkit.Chem.rdchem.Mol object at 0x76b309841d20>,0,O=C(CN1C(=O)CCC1=O)N1CCC(Oc2nc3c(Cl)cccc3s2)CC1
-F3230-0004,"3-(4-bromo-3,5-dimethyl-1H-pyrazol-1-yl)-N-(4-methylphenyl)butanamide",890596-71-1,1.00,350.25,solid,0.38,3.76,46.92,2,1,4,21,General,,,F3230-0004,<rdkit.Chem.rdchem.Mol object at 0x76b309841e00>,0,Cc1ccc(NC(=O)CC(C)n2nc(C)c(Br)c2C)cc1
-F5823-0653,"N-(3,4-dichlorophenyl)-4-[(1H-pyrazol-1-yl)methyl]piperidine-1-carboxamide",1421444-23-6,1.00,353.25,solid,0.38,3.12,50.16,2,1,4,23,General,,,F5823-0653,<rdkit.Chem.rdchem.Mol object at 0x76b309841e70>,0,O=C(Nc1ccc(Cl)c(Cl)c1)N1CCC(Cn2cccn2)CC1
-F1342-0085,"8-{[2-(diethylamino)ethyl]amino}-3-methyl-2,3,6,7-tetrahydro-1H-purine-2,6-dione",672270-14-3,1.00,280.33,solid,0.58,1.17,93.36,5,5,6,20,General,CHEMBL190,0.8110,F1342-0085,<rdkit.Chem.rdchem.Mol object at 0x76b309841ee0>,0,CCN(CC)CCN=c1[nH]c2c(O)nc(=O)n(C)c2[nH]1
+NAME,SMILES,Activity
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2-(4-nitrophenyl)-5-phenylpyrazole-3-carboxylate",CC(C)=CCC/C(C)=C/COC(=O)c1cc(-c2ccccc2)nn1-c1ccc([N+](=O)[O-])cc1,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2-(4-nitrophenyl)-5-propan-2-ylpyrazole-3-carboxylate",CC(C)=CCC/C(C)=C/COC(=O)c1cc(C(C)C)nn1-c1ccc([N+](=O)[O-])cc1,1
+"Citric acid, tri-n-propyl ester",CCCOC(=O)CC(O)(CC(=O)OCCC)C(=O)OCCC,1
+Dicarboethoxyurethane,CCOC(=O)N(C(=O)OCC)C(=O)OCC,1
+Cypermethrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,1
+"beta-Diethylaminocrotonic acid, methyl ester",CC(C)(COC(=O)CCl)[N+](=O)[O-],1
+Rotenone,C=C(C)[C@H]1Cc2c(ccc3c2O[C@@H]2COc4cc(OC)c(OC)cc4[C@@H]2C3=O)O1,1
+"beta-Butoxyethoxyacetylcarbamic acid, butyl ester",CCCCOCCOCC(=O)NC(=O)OCCCC,1
+3-Nitrophthalimide,O=C1NC(=O)c2c1cccc2[N+](=O)[O-],1
+"5-[4-[4-(1,3-benzodioxol-5-yl)butoxy]butyl]-1,3-benzodioxole",c1cc2c(cc1CCCCOCCCCc1ccc3c(c1)OCO3)OCO2,1
+Permethrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OCc1cccc(Oc2ccccc2)c1,1
+Pyrethrin,C=C/C=C/CC1=C(C)[C@@H](OC(=O)[C@@H]2[C@@H](/C=C(\C)C(=O)OC)C2(C)C)CC1=O,1
+5-Methyl-5-nitro-2-iso-propyl-m-dioxane,CC(C)C1OCC(C)([N+](=O)[O-])CO1,1
+"alpha-Hydroxy-beta-acetoxy-isobutyric acid, iso-amyl ester",CC(=O)OC[C@](C)(O)C(=O)OCCC(C)C,1
+9,C=C(CC1CC/C(=N/OC(=O)CCCCl)C1CCCCC)OC/C=C(\C)CCC=C(C)C,1
+"dl-Malic acid, di-n-butyl ester",CCCCOC(=O)C[C@H](O)C(=O)OCCCC,1
+"Phosphoric acid, tributyl ester",CCCCOP(=O)(OCCCC)OCCCC,1
+Dipropyl Isocinchomeronate (MGK repellent 326),CCCOC(=O)c1ccc(C(=O)OCCC)nc1,1
+"Beta-methylcyanosuccinic acid, diethyl ester",CCOC(=O)C(C)C(C#N)C(=O)OCC,1
+"4-Methoxymethyl-2-methyl-1,3-dioxolane-2-propionic acid, ethyl ester",CCOC(=O)CCC1(C)OCC(COC)O1,1
+o-Chloro-alpha-(trichloromethyl)benzyl alcohol,O[C@H](c1ccccc1Cl)C(Cl)(Cl)Cl,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2-tert-butyl-5-phenylpyrazole-3-carboxylate",CC(C)=CCC/C(C)=C/COC(=O)c1cc(-c2ccccc2)nn1C(C)(C)C,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2-tert-butyl-5-methylpyrazole-3-carboxylate",CC(C)=CCC/C(C)=C/COC(=O)c1cc(C)nn1C(C)(C)C,1
+Capsaicin | 2-methoxy-4-[[[(E)-8-methylnon-6-enyl]amino]methyl]phenol,COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2,6-difluorobenzoate",CC(C)=CCC/C(C)=C/COC(=O)c1c(F)cccc1F,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2,5-diphenylpyrazole-3-carboxylate",CC(C)=CCC/C(C)=C/COC(=O)c1cc(-c2ccccc2)nn1-c1ccccc1,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 5-methyl-2-phenylpyrazole-3-carboxylate",CC(C)=CCC/C(C)=C/COC(=O)c1cc(C)nn1-c1ccccc1,1
+"N,N-Di-iso-propylsuccinamic acid, iso-propyl ester",CC(C)OC(=O)CCC(=O)N(C(C)C)C(C)C,1
+"N,N-Di-iso-propyladipamic acid, methyl ester",COC(=O)CCCCC(=O)N(C(C)C)C(C)C,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2-phenyl-5-propan-2-ylpyrazole-3-carboxylate",CC(C)=CCC/C(C)=C/COC(=O)c1cc(C(C)C)nn1-c1ccccc1,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2-tert-butyl-5-propan-2-ylpyrazole-3-carboxylate",CC(C)=CCC/C(C)=C/COC(=O)c1cc(C(C)C)nn1C(C)(C)C,1
+"1-Hydroxycyclohexanecarboxylic acid, acetonyl ester",CC(=O)COC(=O)C1(O)CCCCC1,1
+"2-Methyl-1,3-dioxolane-2-acetic acid, cyclohexyl ester",CC1(CC(=O)OC2CCCCC2)OCCO1,1
+"N,N-Di-iso-propylsuccinamic acid, sec-butyl ester",CC[C@H](C)OC(=O)CCC(=O)N(C(C)C)C(C)C,1
+"N,N-Diethylsuccinamic acid, sec-butyl ester",CC[C@H](C)OC(=O)CCC(=O)N(CC)CC,1
+butan-2-yl 2-(2-hydroxyethyl)piperidine-1-carboxylate,CCC(C)OC(=O)N1CCCCC1CCO,1
+"Propionylsalicylic acid, methyl ester",CCC(=O)Oc1ccccc1C(=O)OC,1
+N-Ethyl-N-(2-butyroxy-ethyl)butyramide,CCCC(=O)OCCN(CC)C(=O)CCC,1
+Compound 39,C=C(CC1CC/C(=N/OC(=O)C(C)(C)CC)C1CCCCC)OC/C=C(\C)CCC=C(C)C,1
+6,C=C(CC1CC/C(=N/OC(=O)C2CC2)C1CCCCC)OC/C=C(\C)CCC=C(C)C,1
+Compound 41,C=C(CC1CC/C(=N/OC(=O)C2CCC2)C1CCCCC)OC/C=C(\C)CCC=C(C)C,1
+Compound 42,C=C(CC1CC/C(=N/OC(=O)C2CCCC2)C1CCCCC)OC/C=C(\C)CCC=C(C)C,1
+5,C=C(CC1CC/C(=N/OC(=O)CC)C1CCCCC)OC/C=C(\C)CCC=C(C)C,1
+7,C=CCC(=O)O/N=C1/CCC(CC(=C)OC/C=C(\C)CCC=C(C)C)C1CCCCC,1
+8,C=CCCC(=O)O/N=C1/CCC(CC(=C)OC/C=C(\C)CCC=C(C)C)C1CCCCC,1
+Compound 46,C=C(CC1CC/C(=N/OC(=O)CCCCC)C1CCCCC)OC/C=C(\C)CCC=C(C)C,1
+Compound 47,C=C(CC1CC/C(=N/OC(=O)c2ccccc2)C1CCCCC)OC/C=C(\C)CCC=C(C)C,1
+Ethyl butylacetylaminopropionate (IR3535),CCCCN(CCC(=O)OCC)C(C)=O,1
+CCCCN(CCOC(CC)=O)C(CC)=O,CCCCN(CCOC(=O)CC)C(=O)CC,1
+Dibutyl fumarate,CCCCOC(=O)/C=C/C(=O)OCCCC,1
+Indalone,CCCCOC(=O)C1=CC(=O)CC(C)(C)O1,1
+"4-Morpholineacetic acid, butyl ester",CCCCOC(=O)CN1CCOCC1,1
+"1-Hydroxycyclopentanecarboxylic acid, 2-butoxyethyl ester",CCCCOCCOC(=O)C1(O)CCCC1,1
+"1-Hydroxycyclohexanecarboxylic acid, 2-butoxyethyl ester",CCCCOCCOC(=O)C1(O)CCCCC1,1
+"N,N-Dipropylsuccinamic acid, sec-butyl ester",CCCN(CCC)C(=O)CCC(=O)O[C@@H](C)CC,1
+"N,N-Dipropylsuccinamic acid, ethyl ester",CCCN(CCC)C(=O)CCC(=O)OCC,1
+"N,N-Di-n-propylsuccinamic acid, n-propyl ester",CCCOC(=O)CCC(=O)N(CCC)CCC,1
+"N,N-Dipropylglutaramic acid, ethyl ester",CCCN(CCC)C(=O)CCCC(=O)OCC,1
+"N,N-Di-iso-propyl succinamic acid, propyl ester",CCCOC(=O)CCC(=O)N(C(C)C)C(C)C,1
+"N,N-Diethylsuccinamic acid, n-propyl ester",CCCOC(=O)CCC(=O)N(CC)CC,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2-phenyl-5-propylpyrazole-3-carboxylate",CCCc1cc(C(=O)OC/C=C(\C)CCC=C(C)C)n(-c2ccccc2)n1,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 2-tert-butyl-5-propyl-pyrazole-3-carboxylate",CCCc1cc(C(=O)OC/C=C(\C)CCC=C(C)C)n(C(C)(C)C)n1,1
+"N,N-Diethylmaleamic acid, ethyl ester",CCOC(=O)/C=C\C(=O)N(CC)CC,1
+"N,N-Diethylsuccinamic acid, iso-propyl ester",CCN(CC)C(=O)CCC(=O)OC(C)C,1
+"N,N-Diethylsuccinamic acid, ethyl ester",CCOC(=O)CCC(=O)N(CC)CC,1
+"N,N-Diethylglutaramic acid, methyl ester",CCN(CC)C(=O)CCCC(=O)OC,1
+"N,N-Diethyladipamic acid, ethyl ester",CCOC(=O)CCCCC(=O)N(CC)CC,1
+"2-Ketocyclohexylglyoxalic acid, ethyl ester",CCOC(=O)C(=O)[C@@H]1CCCCC1=O,1
+"ethyl 2,2-dimethyl-4-oxo-3H-pyran-6-carboxylate",CCOC(=O)C1=CC(=O)CC(C)(C)O1,1
+"Bicyclo-(2,2,1)heptene-2,3-dicarboxylic acid, diethyl ester",CCOC(=O)C1=C2CCC(C2)C1C(=O)OCC,1
+"N,N-Di-iso-propylglutaramic acid, ethyl ester",CCOC(=O)CCCC(=O)N(C(C)C)C(C)C,1
+"Phthalic acid, methyl ethyl ester",CCOC(=O)c1ccccc1C(=O)OC,1
+"1-Hydroxycyclohexanecarboxylic acid, 2-ethoxyethyl ester",CCOCCOC(=O)C1(O)CCCCC1,1
+"cis-Bicyclo-(2,2,1)heptene-2,3-dicarboxylic acid, dimethyl ester",COC(=O)C1=C2CC[C@H](C2)[C@@H]1C(=O)OC,1
+Dimethyl carbate (DMC),COC(=O)[C@@H]1[C@H](C(=O)OC)[C@@H]2C=C[C@H]1C2,1
+Dimethyl phthalate (DBP),COC(=O)c1ccccc1C(=O)OC,1
+Oxamic acid,NC(=O)C(=O)O,1
+"beta-Chloropropionic acid, tetrahydrofurfuryl ester",O=C(CCCl)OC[C@H]1CCCO1,1
+"Phenylacetic acid, beta-chloroallyl ester",C=C(Cl)COC(=O)Cc1ccccc1,1
+Allicin,C=CCS[S@+]([O-])CC=C,1
+Allethrin | Pynamin | Esbiothrin,C=CCC1=C(C)C(OC(=O)C2C(C=C(C)C)C2(C)C)CC1=O,1
+"2,2-Dimethyl-5-phenyl-1,3-dioxolan-4-one",CC1(C)OC(=O)[C@@H](c2ccccc2)O1,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 4-bromobenzoate",CC(C)=CCC/C(C)=C/COC(=O)c1ccc(Br)cc1,1
+"1-Hydroxycyclohexaneacetic acid, iso-amyl ester",CC(C)CCOC(=O)CC1(O)CCCCC1,1
+Glycerol mono-iso-amyl ether,CC(C)CCOC[C@@H](O)CO,1
+N-iso-Butyl-4-methylhexahydrophthalimide,CC(C)CN1C(=O)C2CCC(C)CC2C1=O,1
+"N-iso-Butyl-1,2,3,6-tetrahydrophthalimide",CC(C)CN1C(=O)C2CC=CCC2C1=O,1
+N-iso-Butylhexahydrophthalimide,CC(C)CN1C(=O)C2CCCCC2C1=O,1
+N-iso-Butylphenethoxyacetamide,CC(C)CNC(=O)COCCc1ccccc1,1
+"Mandelic acid, iso-butyl ester",CC(C)COC(=O)[C@H](O)c1ccccc1,1
+"N,N-Di-iso-propyl-1-hydroxy-cyclohexaneacetamide",CC(C)N(C(=O)CC1(O)CCCCC1)C(C)C,1
+"N,N-Di-iso-propyllevulinamide",CC(=O)CCC(=O)N(C(C)C)C(C)C,1
+N-iso-Propyl-4-methylhexahydrophthalimide,CC1CCC2C(=O)N(C(C)C)C(=O)C2C1,1
+"Mandelic acid, iso-propyl ester",CC(C)OC(=O)[C@H](O)c1ccccc1,1
+"beta-Phenyl-beta-hydroxybutyric acid, iso-propyl ester",CC(C)OC(=O)C[C@](C)(O)c1ccccc1,1
+"Anisic acid, iso-propyl ester",COc1ccc(C(=O)OC(C)C)cc1,1
+"Anthranilic acid, iso-propyl ester",CC(C)OC(=O)c1ccccc1N,1
+"Cyanoacetic acid, 4-methyl-cyclohexyl ester",CC1CCC(OC(=O)CC#N)CC1,1
+"Cyanoacetic acid, 3-methyl-cyclohexyl ester",CC1CCCC(OC(=O)CC#N)C1,1
+Hydroxycitronellal dimethyl acetal,COC(C[C@@H](C)CCCC(C)(C)O)OC,1
+"2-methylpropane-1,2,3-triol",CC(O)(CO)CO,1
+"Furylacrylic acid, methallyl ester",C=C(C)COC(=O)C(=C)c1ccco1,1
+"2,6-Dimethyl-3(2-hydroxypropoxymethyl) tetrahydropyran",CC(O)COCC1CCC(C)OC1C,1
+"o-Acetylbenzoic acid, methyl ester",COC(=O)c1ccccc1C(C)=O,1
+"2,6-Dimethyl-3-(2-hydroxyethoxymethyl)tetrahydropyran",CC1CCC(COCCO)C(C)O1,1
+"N-sec-Butyl-1,2,3,6-tetrahydrophthalimide",CCC(C)N1C(=O)C2CC=CCC2C1=O,1
+N-sec-Butylhexahydrophthalimide,CCC(C)N1C(=O)C2CCCCC2C1=O,1
+N-sec-Butylphthalimide,CC[C@H](C)N1C(=O)c2ccccc2C1=O,1
+"Furfurylideneacetic acid, sec-butyl ester",CC[C@H](C)OC(=O)C=Cc1ccco1,1
+"6-ethyl-2-methyl-4-oxo-2-cyclohexene-1-carboxylic acid, ethyl ester",CCOC(=O)C1C(C)=CC(=O)CC1CC,1
+"2-ethyl-2-(hydroxymethyl)propane-1,3-diol",CCC(CO)(CO)CO,1
+"propionic acid, 2-phenyl-2-hydroxyethyl ester",CCC(=O)OC[C@H](O)c1ccccc1,1
+"Propionic acid, p-methoxybenzyl ester",CCC(=O)OCc1ccc(OC)cc1,1
+"n-Butyric acid, 2-ethyl-3-hydroxyhexyl ester",CCCC(=O)OCC(CC)C(O)CCC,1
+"Butyric acid, 2-cyclohexanonyl ester",CCCC(=O)O[C@H]1CCCCC1=O,1
+2-(beta-Carboxyethyl)-2-ethyl-hexanal,CCCC[C@@](C=O)(CC)CCC(=O)O,1
+"N-(2-Ethylhexyl)-5-norbornene-2,3-dicarboximide | MGK-264",CCCCC(CC)CN1C(=O)C2C3C=CC(C3)C2C1=O,1
+2-Ethylhexyl glyceryl ether,CCCCC(CC)COCC(O)CO,1
+"Caproic acid, 3-hydroxypropyl ester",CCCCCC(=O)OCCCO,1
+"2-Hydroxycaprylic acid, n-butyl ester",CCCCCC[C@H](O)C(=O)OCCCC,1
+Caprylic anhydride,CCCCCCCC(=O)OC(=O)CCCCCCC,1
+N-n-Octylsuccinimide,CCCCCCCCN1C(=O)CCC1=O,1
+"Mandelic acid, n-hexyl ester",CCCCCCOC(=O)[C@H](O)c1ccccc1,1
+n-Hexyl glyceryl ether,CCCCCCOC[C@@H](O)CO,1
+N-(n-Amyl) succinimide,CCCCCN1C(=O)CCC1=O,1
+"N-Butyl-1,2,3,6-tetrahydrophthalimide",CCCCN1C(=O)C2CC=CCC2C1=O,1
+N-n-Butyl hexahydrophthalimide,CCCCN1C(=O)C2CCCCC2C1=O,1
+N-butyl-N-(3-ethoxybut-3-enyl)acetamide,C=C(CCN(CCCC)C(C)=O)OCC,1
+"Mandelic acid, butyl ester",CCCCOC(=O)[C@H](O)c1ccccc1,1
+"1-Hydroxycyclohexylacetic acid, n-butyl ester",CCCCOC(=O)CC1(O)CCCCC1,1
+"N-Benzylglycine, butyl ester",CCCCOC(=O)CNCc1ccccc1,1
+Butyl anthranilate,CCCCOC(=O)c1ccccc1N,1
+"N-n-Propyl-1,2,3,6-tetrahydrophthalimide",CCCN1C(=O)C2CC=CCC2C1=O,1
+N-n-Propylhexahydrophthalimide,CCCN1C(=O)C2CCCCC2C1=O,1
+"N,N-Dipropyl-3-hydroxy-3-methylvaleramide",CCCN(CCC)C(=O)C[C@@](C)(O)CC,1
+"N,N-Dipropyllevulinamide",CCCN(CCC)C(=O)CCC(C)=O,1
+"1-Hydroxycyclohexylacetic acid, n-propyl ester",CCCOC(=O)CC1(O)CCCCC1,1
+"3,4-Methylenedioxybenzyl n-propyl ether",CCCOCc1ccc2c(c1)OCO2,1
+Di-n-propyl sulfone,CCCS(=O)(=O)CCC,1
+"beta-Diethylaminocrotonic acid, methyl ester",CCN(CC)/C(C)=C\C(=O)OC,1
+"2-cyclohexyloxy-N,N-diethylacetamide",CCN(CC)C(=O)COC1CCCCC1,1
+"N,N-diethyl-2-(2-methoxy-6-prop-2-enylphenoxy)ethanamine",C=CCc1cccc(OC)c1OCCN(CC)CC,1
+"alpha-Methyl-beta-hydroxy-beta-phenylpropionic acid, ethyl ester",CCOC(=O)C(C)C(O)c1ccccc1,1
+"Cyclohexylcyanoacetic acid, ethyl ester",CCOC(=O)[C@@H](C#N)C1CCCCC1,1
+"Benzoylformic acid, ethyl ester",CCOC(=O)C(=O)c1ccccc1,1
+"Mandelic acid, ethyl ester",CCOC(=O)[C@H](O)c1ccccc1,1
+"beta-Phenyl-beta-hydroxybutyric acid, ethyl ester",CCOC(=O)C[C@](C)(O)c1ccccc1,1
+"1-Hydroxycyclohexylacetic acid, ethyl ester",CCOC(=O)CC1(O)CCCCC1,1
+"Anthranilic acid, ethyl ester",CCOC(=O)c1ccccc1N,1
+"m-Aminobenzoic acid, ethyl ester",CCOC(=O)c1cccc(N)c1,1
+"o-Ethoxybenzoic acid, methyl ester",CCOc1ccccc1C(=O)OC,1
+"Anthranilic acid, methyl ester",COC(=O)c1ccccc1N,1
+"3,4-Dimethoxy Benzaldehyde",COc1ccc(C=O)cc1OC,1
+"alpha-Cyanoacetic acid, cyclohexyl ester",N#CCC(=O)OC1CCCCC1,1
+"2-Oxocyclopentanecarboxylic acid, cyclopentyl ester",O=C1CCC[C@H]1C(=O)OC1CCCC1,1
+Psoralen,O=c1ccc2cc3ccoc3cc2o1,1
+"1-Pyrrolacetic acid, cyclopentyl ester",O=C(Cn1cccc1)OC1CCCC1,1
+p-Chlorobenzylfurylcarbinol,O[C@@H](Cc1ccc(Cl)cc1)c1ccco1,1
+"1-Hydroxycyclohexaneacetic acid, cyclopentyl ester",O=C(CC1(O)CCCCC1)OC1CCCC1,1
+"1-Hydroxycyclopentaneacetic acid, cyclohexyl ester",O=C(CC1(O)CCCC1)OC1CCCCC1,1
+"Cyclopentan-1-ol-1-carboxylic acid, cyclopentyl ester",O=C(OC1CCCC1)C1(O)CCCC1,1
+"Cyclopentan-1-ol-1-carboxylic acid, cyclohexyl ester",O=C(OC1CCCCC1)C1(O)CCCC1,1
+"Cyclohexane-1-ol-1-carboxylic acid, cyclopentyl ester",O=C(OC1CCCC1)C1(O)CCCCC1,1
+"Cyclohexan-1-ol-1-carboxylic acid, cyclohexyl ester",O=C(OC1CCCCC1)C1(O)CCCCC1,1
+"propane-1,2,3-triol",OCC(O)CO,1
+2-(4-chlorophenoxy)ethanol,OCCOc1ccc(Cl)cc1,1
+"Tiglic acid, phenethyl ester",C/C=C(\C)C(=O)OCCc1ccccc1,1
+N-Methylcrotonanilide,C/C=C/C(=O)N(C)c1ccccc1,1
+NZ)-N-(2-prop-2-enylcyclohexylidene)hydroxylamine,C=CCC1CCCC/C1=N\O,1
+Undecylenic acid,C=CCCCCCCCCC(=O)O,1
+"Cinnamic acid, allyl ester",C=CCOC(=O)C=Cc1ccccc1,1
+Safrole,C=CCc1ccc2c(c1)OCO2,1
+"2,6,6-Trimethyl-2,3-bicyclo-(3,1,1) heptanediol",CC1(C)C2CC(O)C(C)(O)C1C2,1
+"[(2E)-3,7-dimethylocta-2,6-dienyl] 4-tert-butylbenzoate",CC(C)=CCC/C(C)=C/COC(=O)c1ccc(C(C)(C)C)cc1,1
+Geranic acid,CC(C)=CCC/C(C)=C/C(=O)O,1
+Geranyl acetate,CC(=O)OC/C=C(\C)CCC=C(C)C,1
+"3,3,5-Trimethyl-2,4-hexanediol",CC(C)C(O)C(C)(C)C(C)O,1
+"5-Methyl-2,4-hexanediol",CC(O)CC(O)C(C)C,1
+"2-iso-Propyl-5-methyl-1,3-hexanediol",CC(C)CC(O)C(CO)C(C)C,1
+"6-Methyl-2,4-heptanediol",CC(C)CC(O)CC(C)O,1
+"7-Methyl-2,4-octanediol",CC(C)CCC(O)CC(C)O,1
+N-iso-Amylacetanilide,CC(=O)N(CCC(C)C)c1ccccc1,1
+"N,N-Di-iso-amylacetamide",CC(=O)N(CCC(C)C)CCC(C)C,1
+p-iso-Pentoxybenzyl alcohol,CC(C)CCOc1ccc(CO)cc1,1
+"Cinnamic acid, iso-propyl ester",CC(C)OC(=O)C=Cc1ccccc1,1
+p-iso-Propoxybenzaldehyde,CC(C)Oc1ccc(C=O)cc1,1
+p-iso-Propoxyphenethyl alcohol,CC(C)Oc1ccc(CCO)cc1,1
+Methyl phenyl acetaldehyde oxime,C[C@@H](C=NO)c1ccccc1,1
+4-Methyl cyclohexanone oxime,CC1CCC(=NO)CC1,1
+"2,6-Dimethyl-1,2,3,6-tetrahydrobenzaldehyde oxime",CC1C=CCC(C)C1C=NO,1
+4-Methoxyvalerophenone,CO[C@@H](C)CCC(=O)c1ccccc1,1
+"p-Menthane-3,8-diol",CC1CCC(C(C)(C)O)C(O)C1,1
+Nepetalactam,CC1=CNC(=O)C2C(C)CCC12,1
+Citronellic acid,CC(C)=CCC[C@H](C)CC(=O)O,1
+Hydroxycitronellal,C[C@H](CC=O)CCCC(C)(C)O,1
+(1S)-3-Cyclohexen-1-yl[(2S)-2-methyl-1-piperidinyl]methanone (SS220),CC1CCCCN1C(=O)C1CC=CCC1,1
+Methallyl beta-benzyloxyethyl ether,C=C(C)COCCOCc1ccccc1,1
+Methallyl beta-phenoxyethyl ether,C=C(C)COCCOc1ccccc1,1
+"N-Acetyl-1,2,3,4-tetrahydroquinoline",CC(=O)N1CCCc2ccccc21,1
+1- (p-methoxyphenyl) ethanol,COc1ccc([C@H](C)O)cc1,1
+"4,4-dimethyl-2-phenyl-1,3-oxazolidine",CC1(C)COC(c2ccccc2)N1,1
+2-Methyl-2-thiazoline,CC1=NCCS1,1
+"2,4,4-Trimethyl-3,5-heptanediol",CCC(O)C(C)(C)C(O)C(C)C,1
+"2,4-Dimethyl-3,5-heptanediol",CCC(O)C(C)C(O)C(C)C,1
+"3-Methyl-2,4-hexanediol",CCC(O)C(C)C(C)O,1
+"3,4-Dimethyl-2,4-hexanediol",CCC(C)(O)C(C)C(C)O,1
+p-sec-Butoxybenzyl alcohol,CC[C@H](C)Oc1ccc(CO)cc1,1
+2-(4-sec-Butylphenoxy)ethanol,CC[C@H](C)c1ccc(OCCO)cc1,1
+"2-Methyloctane-4,6-diol",CCC(O)CC(O)CC(C)C,1
+2-(beta-Cyanoethyl)-2-ethyl-butyraldehyde,CCC(C=O)(CC)CCC#N,1
+"5-Ethyl-2,4-heptanediol",CCC(CC)C(O)CC(C)O,1
+"N-Propionyl-1,2,3,4-tetrahydro-quinaldine",CCC(=O)N1c2ccccc2CC[C@@H]1C,1
+"2,4,4-Trimethyl-3,5-octanediol",CCCC(O)C(C)(C)C(O)C(C)C,1
+"4-Ethyl-3,5-octanediol",CCCC(O)C(CC)C(O)CC,1
+Ethohexadiol(Rutgers 612),CCCC(O)C(CC)CO,1
+N-Methyl-n-butyranilide,CCCC(=O)N(C)c1ccccc1,1
+"n-Butyric acid, 1,2,3,4-tetra-hydro-2-naphthyl ester",CCCC(=O)O[C@H]1CCc2ccccc2C1,1
+"n-Butyric acid, 3-phenylpropyl ester",CCCC(=O)OCCCc1ccccc1,1
+"2,4-Octanediol",CCCCC(O)CC(C)O,1
+2-(beta-Cyanoethyl)-2-ethyl-hexanal,CCCC[C@@](C=O)(CC)CCC#N,1
+"2-Ethyl-2-butyl-1,3-propanediol",CCCCC(CC)(CO)CO,1
+5-Nonanone oxime,CCCCC(CCCC)=NO,1
+"2,3-Octanediol",CCCCCC(O)C(C)O,1
+"2,4-Nonanediol",CCCCCC(O)CC(C)O,1
+"1,2-Octanediol",CCCCCC[C@H](O)CO,1
+1-(3-metilpiperidin-1-il)heptan-1-ona​,CCCCCCC(=O)N1CCCC(C)C1,1
+undecalactone,CCCCCCC[C@H]1CCC(=O)O1,1
+Pelargonic acid,CCCCCCCCC(=O)O,1
+n-Capric acid,CCCCCCCCCC(=O)O,1
+n-undecylic acid,CCCCCCCCCCC(=O)O,1
+2-(Octylthio)ethanol | MGK R-874,CCCCCCCCSCCO,1
+o-n-Hexyloxybenzaldehyde,CCCCCCOc1ccccc1C=O,1
+N-n-Amylacetanilide,CCCCCN(C(C)=O)c1ccccc1,1
+N-n-Amylpropionanilide,CCCCCN(C(=O)CC)c1ccccc1,1
+"4-Morpholineacetic acid, butyl ester",CCCCN(C(C)=O)c1ccccc1,1
+N-n-Butylpropionanilide,CCCCN(C(=O)CC)c1ccccc1,1
+p-Butoxybenzaldehyde,CCCCOc1ccc(C=O)cc1,1
+N-phenyl-N-propylacetamide,CCCN(C(C)=O)c1ccccc1,1
+N-n-Propylpropionanilide,CCCN(C(=O)CC)c1ccccc1,1
+1-Phenyl-2-propoxyethanol,CCCOC[C@H](O)c1ccccc1,1
+p-n-Propoxybenzaldehyde,CCCOc1ccc(C=O)cc1,1
+p-n-Propoxybenzyl alcohol,CCCOc1ccc(CO)cc1,1
+(E)-N-ethyl-N-phenylbut-2-enamide,C/C=C/C(=O)N(CC)c1ccccc1,1
+N-Ethylformanilide,CCN(C=O)c1ccccc1,1
+"N,N-Diethylphenylacetamide(DEPA)",CCN(CC)C(=O)Cc1ccccc1,1
+Diethyltoluamide (DEET),CCN(CC)C(=O)c1cccc(C)c1,1
+"N,N-Diethylbenzamide",CCN(CC)C(=O)c1ccccc1,1
+diethylamino(phenyl)methanol,CCN(CC)[C@@H](O)c1ccccc1,1
+N-Ethyl-N-phenyl ethanolamine,CCN(CCO)c1ccccc1,1
+"4-Methyl-2-pentenoic acid, ethyl ester",CCOC(=O)C=CC(C)C,1
+"Cinnamic acid, ethyl ester",CCOC(=O)C=Cc1ccccc1,1
+p-Ethoxyacetophenone,CCOc1ccc(C(C)=O)cc1,1
+p-Ethoxyphenethyl alcohol,CCOc1ccc(CCO)cc1,1
+p-Ethoxybenzyl alcohol,CCOc1ccc(CO)cc1,1
+4-ethyl-2-methoxyphenol,CCc1ccc(O)c(OC)c1,1
+1-Methoxy-2-hydroxyindane,COC1c2ccccc2CC1O,1
+Eugenol,C=CCc1ccc(O)c(OC)c1,1
+"3,4-dimethoxystyrene",C=Cc1ccc(OC)c(OC)c1,1
+Guaiacol,COc1ccccc1O,1
+o-Methoxybenzyl alcohol,COc1ccccc1CO,1
+3-(p-Methoxyphenyl)-1-propanol,COc1ccc(CCCO)cc1,1
+2-(p-methoxyphenyl) ethanol,COc1ccc(CCO)cc1,1
+p-Methoxybenzyl alcohol,COc1ccc(CO)cc1,1
+Nicotyrine,Cn1cccc1-c1cccnc1,1
+2-methoxy-4-methylphenol | 4-methylguaiacol,COc1cc(C)ccc1O,1
+5-methyl-1-benzofuran-3-one,Cc1ccc2c(c1)C(=O)CO2,1
+"2,3-Dimethylpyrazine",Cc1nccnc1C,1
+"1,2-dichloroethyne",ClC#CCl,1
+Ethylene dichloride,ClCCCl,1
+phenyl(piperidin-1-yl)methanone,O=C(c1ccccc1)N1CCCCC1,1
+Benzyl Benzoate,O=C(OCc1ccccc1)c1ccccc1,1
+chromen-2-one,O=c1ccc2ccccc2o1,1
+"1,5a,6,9,9a,9b-Hexahydro-4a(4H)-dibenzofurancarboxaldehyde | MGK Repellent 11",O=CC12CC=CCC1C1CC=CCC1O2,1
+Cyclohexanepropanoic Acid,O=C(O)CCC1CCCCC1,1
+2-(4-Fluorophenyl)cyclohexanol,OC1CCCCC1c1ccc(F)cc1,1
+1-Hydroxymethyl-ethynyl-1-cyclohexanol,OCC#CC1(O)CCCCC1,1
+3-(1-Hydroxycyclohexyl)-2-propene-1-ol,OCC=CC1(O)CCCCC1,1
+2-(4-Bromophenyl) ethanol,OCCc1ccc(Br)cc1,1
+2-(4-chlorophenyl)ethanol,OCCc1ccc(Cl)cc1,1
+2-(2-Bromophenyl)ethanol,OCCc1ccccc1Br,1
+2-(2-Chlorophenyl)ethanol,OCCc1ccccc1Cl,1
+NSC-59362,OCc1ccccc1I,1
+Dibenzyl ether,c1ccc(COCc2ccccc2)cc1,1
+2-Benzylpyridine,c1ccc(Cc2ccccn2)cc1,1
+"1-Methyl-1,2,3,4-tetrahydro-2-Naphthol",CC1c2ccccc2CCC1O,1
+Isolongifolan-8-ol,CC1(C)C2CCC3(C2)C1C(O)CCC3(C)C,1
+4-tert-butylcyclohexan-1-one,CC(C)(C)C1CCC(=O)CC1,1
+Fenchone,CC12CCC(C1)C(C)(C)C2=O,1
+Citral,CC(C)=CCC/C(C)=C/C=O,1
+Geraniol,CC(C)=CCC/C(C)=C/CO,1
+6-methylhept-5-en-2-one,CC(=O)CCC=C(C)C,1
+propan-2-one,CC(C)=O,1
+1-(p-iso-Propylphenyl)-3-methyl-2-butanol,CC(C)c1ccc(C[C@H](O)C(C)C)cc1,1
+"2,6-dimethylheptan-4-one",CC(C)CC(=O)CC(C)C,1
+Phenyl isobutyl carbinol,CC(C)C[C@H](O)c1ccccc1,1
+Thymol,Cc1ccc(C(C)C)c(O)c1,1
+Carvacrol,Cc1ccc(C(C)C)cc1O,1
+Carvacrol methyl ether,COc1cc(C(C)C)ccc1C,1
+4-propan-2-ylbenzaldehyde,CC(C)c1ccc(C=O)cc1,1
+3-isopropilfenol,CC(C)c1cccc(O)c1,1
+Methylcinnamyl alcohol,C[C@H](O)C=Cc1ccccc1,1
+"3,5,5-trimethylhexanal",CC(CC=O)CC(C)(C)C,1
+"3,5,5-trimethylhexanal",C[C@H](CC=O)CC(C)(C)C,1
+"2-(2,4-dimethylcyclohexyl)propan-2-ol",CC1CCC(C(C)(C)O)C(C)C1,1
+Linalool,C=C[C@@](C)(O)CCC=C(C)C,1
+Linalool,C=CC(C)(O)CCC=C(C)C,1
+Citronellal | Citronella,CC(C)=CCC[C@H](C)CC=O,1
+Citronellol,CC(C)=CCC[C@H](C)CCO,1
+Nerolidol,C=C[C@@](C)(O)CCC=C(C)CCC=C(C)C,1
+1-Phenyl-1-hexene-5-one,CC(=O)CCC=Cc1ccccc1,1
+1-Phenyl-4-pentanone,CC(=O)CCCc1ccccc1,1
+4-phenylbutan-2-one,CC(=O)CCc1ccccc1,1
+Eucalyptol,CC12CCC(CC1)C(C)(C)O2,1
+1-Phenyl-3-methylallyl alcohol,CC=C[C@H](O)c1ccccc1,1
+"1-Ethyl-1, 2, 3 ,4-tetrahydro-2-naphthol",CCC1c2ccccc2CCC1O,1
+heptan-4-one,CCCC(=O)CCC,1
+2-ethylhexanal,CCCCC(C=O)CC,1
+nonan-5-one,CCCCC(=O)CCCC,1
+octan-3-one,CCCCCC(=O)CC,1
+undecan-6-one,CCCCCC(=O)CCCCC,1
+3-methylnonan-2-one,CCCCCCC(C)C(C)=O,1
+nonan-2-one,CCCCCCCC(C)=O,1
+octanal,CCCCCCCC=O,1
+decan-2-one,CCCCCCCCC(C)=O,1
+nonanal,CCCCCCCCC=O,1
+undecan-2-one,CCCCCCCCCC(C)=O,1
+decanal,CCCCCCCCCC=O,1
+dodecanal,CCCCCCCCCCCC=O,1
+2-Pentylfuran,CCCCCc1ccco1,1
+2 (p-n-Propylphenyl) ethanol,CCCc1ccc(CCO)cc1,1
+Guaiol,C[C@H]1CC[C@@H](C(C)(C)O)CC2=C1CC[C@@H]2C,1
+Nootkatone,C=C(C)[C@@H]1CCC2=CC(=O)C[C@@H](C)[C@]2(C)C1,1
+Cedrol,C[C@@H]1CC[C@H]2C(C)(C)[C@H]3C[C@@]12CC[C@@]3(C)O,1
+Callicarpenal,CC1=CCC[C@@H]2[C@@](C)(CC=O)[C@H](C)CC[C@@]12C,1
+α-bisabolol,CC(C)=CCC[C@](C)(O)C1CC=C(C)CC1,1
+beta-o-Tolyl ethanol,Cc1ccccc1CCO,1
+"5,8-Dimethyl-1-tetralone",Cc1ccc(C)c2c1CCCC2=O,1
+m-Methylphenethyl alcohol,Cc1cccc(CCO)c1,1
+1-Naphthonitrile,N#Cc1cccc2ccccc12,1
+Cinnamaldehyde,O=C/C=C/c1ccccc1,1
+cyclohexanone,O=C1CCCCC1,1
+cyclooctanone,O=C1CCCCCCC1,1
+cyclododecanone,O=C1CCCCCCCCCCC1,1
+Benzaldehyde,O=Cc1ccccc1,1
+"1,2,3, 4-Tetrahydro-2-naphthol",O[C@H]1CCc2ccccc2C1,1
+"1,2,3,4-Tetrahydro-2-naphthol",OC1CCc2ccccc2C1,1
+1-Tetralol,OC1CCCc2ccccc21,1
+2-Cyclohexenyl cyclohexanol,OC1CCCCC1C1=CCCCC1,1
+2-Cyclohexylcyclohexanol,OC1CCCCC1C1CCCCC1,1
+2-Phenylcyclohexanol,OC1CCCCC1c1ccccc1,1
+1-benzylcyclohexan-1-ol,OC1(Cc2ccccc2)CCCCC1,1
+"beta-(1,2,3,4-Tetrahydro-5-naphthyl) ethanol",OCCc1cccc2c1CCCC2,1
+β-pinene,C=C1CCC2CC1C2(C)C,1
+Caryophyllene,C=C1CC/C=C(\C)CC[C@@H]2[C@@H]1CC2(C)C,1
+(E)-β-farnesene,C=CC(=C)CCC=C(C)CCC=C(C)C,1
+Myrcene,C=CC(=C)CCC=C(C)C,1
+"2,6-dimethyl-4-methylideneheptane",C=C(CC(C)C)CC(C)C,1
+germacrene-D,C=C1/C=C/[C@H](C(C)C)CC/C(C)=C/CC1,1
+"Limonene, (+)- | D-Limonene",C=C(C)[C@H]1CC=C(C)CC1,1
+α-pinene,CC1=CCC2CC1C2(C)C,1
+Pinane,CC1CCC2CC1C2(C)C,1
+4-methylideneheptane,C=C(CCC)CCC,1
+3-methylideneoctane,C=C(CC)CCCCC,1
+dec-1-ene,C=CCCCCCCCC,1
+Valencene,C=C(C)[C@@H]1CCC2=CCC[C@@H](C)[C@]2(C)C1,1
+beta-Myrcene-d6,C=CC(=C)CCC=C(C)C,1
+terpineno-4-ol,CC1=CC[C@](O)(C(C)C)CC1,1
+etilantranilato,COC(=O)c1ccccc1N,1
+"N,n-diethyl-m-toluamide",CCN(CC)C(=O)c1cccc(C)c1,1
+Coniferyl Alcohol,COc1cc(/C=C/CO)ccc1O,1
+6-metil-5-hepten-2-ona,CC(=O)CCC=C(C)C,1
+"1,2-diphenylpropan-2-ol",CC(O)(Cc1ccccc1)c1ccccc1,1
+(-)-trans-Permethrin,CC1(C)[C@@H](C=C(Cl)Cl)[C@@H]1C(=O)OCc1cccc(Oc2ccccc2)c1,1
+α-terpineol,CC1=CC[C@@H](C(C)(C)O)CC1,1
+α-terpinene,CC1=CC=C(C(C)C)CC1,1
+benzyl acetate,CC(=O)OCc1ccccc1,1
+"p ,p '-Dichlorobenzhydryl n-butyl ether",P,0
+N-( n-Butoxyethoxyethoxypropyl)phtalimide,N,0
+"N , N-Di-n-butyltoluenesulfonamide",N,0
+Span 80 (Sorbitan monooleate),N*=PS,0
+Nitromethane,C[N+](=O)[O-],0
+Trimethylene glycol,OCCCO,0
+Propylene glycol,C[C@H](O)CO,0
+n-Butyl alcohol,CCCCO,0
+iso-Butyl alcohol,CC(C)CO,0
+tert-butyl alcohol,CC(C)(C)O,0
+Nitroethane,CC[N+](=O)[O-],0
+"N,N-Dimethyl formamide",CN(C)C=O,0
+Cyclopropyl nitrile,N#CC1CC1,0
+Benzene,c1ccccc1,0
+Cyclohexene,C1=CCCCC1,0
+cyclohexane,C1CCCCC1,0
+gamma-Butyrolactone,O=C1CCCO1,0
+"1,4-Dioxane",C1COCCO1,0
+beta-Methylepichlorohydrin,CC1(CCl)CO1,0
+"1,2-Butanediol",CC[C@H](O)CO,0
+Acetylmethylcarbinol,CC(=O)[C@H](C)O,0
+"2-Butene-1,4-diol",OCC=CCO,0
+"1-Butene-3,4-diol",C=C[C@@H](O)CO,0
+"1,3-Butyleneglycol",C[C@H](O)CCO,0
+n-Amyl alcohol,CCCCCO,0
+Glycerine,OCC(O)CO,0
+Dimethyl sulfite,COS(=O)OC,0
+2-Nitropropane,CC(C)[N+](=O)[O-],0
+N-Methyl propionamide,CCC(=O)NC,0
+N-Ethylacetamide,CCNC(C)=O,0
+Butyraldehyde oxime,CCCC=NO,0
+Acetone cyanohydrin,CC(C)(O)C#N,0
+"Crotonic acid, methyl ester",C/C=C/C(=O)OC,0
+"n-Butyric acid, methyl ester",CCCC(=O)OC,0
+1-Hydroxy-2-methyl-3-butanone,CC(=O)[C@@H](C)CO,0
+"1,4-pentanediol",C[C@H](O)CCCO,0
+beta-iso-Propoxyethanol,CC(C)OCCO,0
+Acetylacetone,CC(=O)CC(C)=O,0
+"2,4-Pentanediol",CC(O)CC(C)O,0
+Pinacolone,CC(=O)C(C)(C)C,0
+Methyl iso-butyl ketone,CC(=O)CC(C)C,0
+Diallyl ether,C=CCOCC=C,0
+Methyl tert-amyl ether,CCC(C)(C)OC,0
+Glycerol monomethyl ether,COC[C@@H](O)CO,0
+"Lactic acid, methyl ester",COC(=O)[C@H](C)O,0
+Diethylene glycol,OCCOCCO,0
+2-Methyl glycerine,COC(CO)CO,0
+Glutaronitrile,N#CCCCC#N,0
+N-(2-hydroxyethyl)acetamide,CC(=O)NCCO,0
+"Cyanoacetic acid, methyl ester",COC(=O)CC#N,0
+1-Nitrobutane,CCCC[N+](=O)[O-],0
+"N,N-Diethylformamide",CCN(C=O)CC,0
+N-iso-Propylacetamide,CC(=O)NC(C)C,0
+N-Beta-Chloroethylacetamide,CC(=O)NCCCl,0
+Valerolactone,O=C1CCCCO1,0
+Furfuryl alcohol,OCc1ccco1,0
+Tetrahydrofurfuryl alcohol,OC[C@H]1CCCO1,0
+cyclohexanone,O=C1CCCCC1,0
+Cyclohexanol,OC1CCCCC1,0
+beta-Hydroxybutyrolactone,O=C1C[C@H](O)CO1,0
+Glycerol formal,OC1COCOC1,0
+o-Dibromobenzene,Brc1ccccc1Br,0
+"1-Methyl-2,3-cyclopentanediol",CC1CCC(O)C1O,0
+"1,3 Cyclohexanedione",O=C1CCCC(=O)C1,0
+Dimethyldioxane,CC1(C)COCCO1,0
+Cyclohexylcarbinol,OCC1CCCCC1,0
+m-Methylcyclohexanone,C[C@H]1CCCC(=O)C1,0
+m-Methylcyclohexanol,CC1CCCC(O)C1,0
+p-Methylcyclohexanol,CC1CCC(O)CC1,0
+o-Methylcyclohexanol,CC1CCCCC1O,0
+Anisole,COc1ccccc1,0
+2-Acetothienone,CC(=O)c1cccs1,0
+4-Formylmorpholine,O=CN1CCOCC1,0
+1-Methyl-2-pyridone,Cn1ccccc1=O,0
+3-Hydroxy-4-hexanone,CCC(=O)[C@@H](O)CC,0
+"Crotonic acid, ethyl ester",C/C=C/C(=O)OCC,0
+"alpha,alpha-Dimethylacetic acid, ethyl ester",CCOC(=O)C(C)C,0
+iso-Caproic acid,CC(C)CCC(=O)O,0
+Diacetone alcohol,CC(=O)CC(C)(C)O,0
+Pinacol,CC(C)(O)C(C)(C)O,0
+"2-Methyl-1,3-pentanediol",CCC(O)C(C)CO,0
+"1,5-Hexanediol",C[C@H](O)CCCCO,0
+delta-Bromovaleric acid,O=C(O)CCCCBr,0
+n-Heptaldehyde,CCCCCCC=O,0
+Methyl n-amyl ketone,CCCCCC(C)=O,0
+Heptanol-2,CCCCCC(C)O,0
+2-Hydroxyvaleric acid,CCC[C@H](O)C(=O)O,0
+"Acetoacetic acid, methyl ester",COC(=O)CC(C)=O,0
+Acetoxyacetone,CC(=O)COC(C)=O,0
+Levulinic acid,CC(=O)CCC(=O)O,0
+"Pyruvic acid, ethyl ester",CCOC(=O)C(C)=O,0
+Adiponitrile,N#CCCCCC#N,0
+"N,N-Dimethyl methoxyacetamide",COCC(=O)N(C)C,0
+N-iso-Propylpropionamide,CCC(=O)NC(C)C,0
+"N,N-Diethylacetamide",CCN(CC)C(C)=O,0
+"1,1,2,3-Tetrachloro-3,3-difluoropropane",FC(F)(Cl)[C@@H](Cl)C(Cl)Cl,0
+"Malonic acid, dimethyl ester",COC(=O)CC(=O)OC,0
+"Glycolic acid, beta-methoxyethyl ester",COCCOC(=O)CO,0
+"Valeric acid, ethyl ester",CCCCC(=O)OCC,0
+"Acetic acid, amyl ester",CCCCCOC(C)=O,0
+"Acetic acid, iso-amyl ester",CC(=O)OCCC(C)C,0
+2-Ethylhexanol,CCCC[C@H](CC)CO,0
+Methyl heptenone,CCCC=CC(=O)CC,0
+Methyl hexyl ketone,CCCCCCC(C)=O,0
+"Butyric acid, beta-hydroxyethyl ester",CCCC(=O)OCCO,0
+"Acetic acid, beta-ethoxyethyl ester",CCOCCOC(C)=O,0
+"Glycolic acid, sec-butyl ester",CC[C@H](C)OC(=O)CO,0
+"Glycolic acid, butyl ester",CCCCOC(=O)CO,0
+"Glycolic acid, iso-butyl ester",CC(C)COC(=O)CO,0
+"Lactic acid, iso-propyl ester",CC(C)OC(=O)[C@H](C)O,0
+"Acetoacetic acid, ethyl ester",CCOC(=O)CC(C)=O,0
+"beta-Methoxypropionic acid, ethyl ester",CCOC(=O)CCOC,0
+"Levulinic acid, methyl ester",COC(=O)CCC(C)=O,0
+beta-Diethylaminopropionitrile,CCN(CC)CCC#N,0
+"2,3-Dimethyl-2-hexenenitrile",CCCC(C)=C(C)C#N,0
+"Methylcyanoacetic acid, ethyl ester",CCOC(=O)[C@H](C)C#N,0
+3-Butoxypropionitrile,CCCCOCCC#N,0
+alpha-Acetoxypropionamide,CC(=O)O[C@@H](C)C(N)=O,0
+N-Hydroxyethyl lactamide,C[C@H](O)C(=O)NCCO,0
+Indan,c1ccc2c(c1)CCC2,0
+Benzoxazole,c1ccc2ocnc2c1,0
+"3,4-Dichloro toluene",Cc1ccc(Cl)c(Cl)c1,0
+4-Bromo-o-xylene,Cc1ccc(Br)cc1C,0
+"2,4-Dimethyl-2,3-epoxy-4-pentanol",CC(C)(O)[C@@H]1OC1(C)C,0
+Salicylaldehyde,O=Cc1ccccc1O,0
+2-Propyl-m-dioxane,CCCC1OCCCO1,0
+m-Methoxycyclohexanol,COC1CCCC(O)C1,0
+Phenylacetaldehyde,O=CCc1ccccc1,0
+m-Tolualdehyde,Cc1cccc(C=O)c1,0
+1-Ethynylcyclohexanol,C#CC1(O)CCCCC1,0
+p-Cresyl methyl ether,COc1ccc(C)cc1,0
+o-Bromoanisole,COc1ccccc1Br,0
+Benzyl cyanide,N#CCc1ccccc1,0
+4-Acetylmorpholine,CC(=O)N1CCOCC1,0
+N-methylcaprolactam,CN1CCCCCC1=O,0
+Glycerol acetone,OCC(O)CO,0
+Limonene,C=C(C)[C@@H]1CC=C(C)CC1,0
+p-Cymene,Cc1ccc(C(C)C)cc1,0
+"2,3-Dimethoxy-1,4-dioxane",COC1OCCOC1OC,0
+Methyl 1-hydroxycyclohexyl ketone,CC(=O)C1(O)CCCCC1,0
+"Formic acid, benzyl ester",O=COCc1ccccc1,0
+"Cyclohexanecarboxylic acid, methyl ester",COC(=O)C1CCCCC1,0
+"Acetic acid, Phenyl ester",CC(=O)Oc1ccccc1,0
+"Acetic acid, cyclohexyl ester",CC(=O)OC1CCCCC1,0
+o-hydroxyacetophenone,CC(=O)c1ccccc1O,0
+Veratrole,COc1ccccc1OC,0
+2-Methyl-2-n-propyl-m-dioxane,CCCC1(C)OCCCO1,0
+"2,6-Dimethyl-1,2,3,6-tetrahydrobenzaldehyde",CC1C=CCC(C)C1C=O,0
+Hydratropic aldehyde,CC(C=O)c1ccccc1,0
+"3,3,5-Trimethylcyclohexanol",CC1CC(O)CC(C)(C)C1,0
+Phenyl acetone,CC(=O)Cc1ccccc1,0
+Benzyl ethyl ether,CCOCc1ccccc1,0
+Allyl phenyl ether,C=CCOc1ccccc1,0
+"3,5-Dimethylanisole",COc1cc(C)cc(C)c1,0
+p-Chloroacetophenone,CC(=O)c1ccc(Cl)cc1,0
+o-Bromophenetole,CCOc1ccccc1Br,0
+p-Bromophenylmethyl carbinol,OCCc1ccc(Br)cc1,0
+beta-Bromophenetole,BrCCOc1ccccc1,0
+4-Chlorophenyl ethyl ether,CCOc1ccc(Cl)cc1,0
+"Acetic acid, furfuryl ester",CC(=O)OCc1ccco1,0
+p-Chlorobenzylcyanide,N#CCc1ccc(Cl)cc1,0
+Myrcene,C=CC(=C)CCC=C(C)C,0
+"3,7-Dimethyl-1,3,6-octatriene",C=CC(C)=CCC=C(C)C,0
+"Acetylglycolic acid, ethyl ester",CCOC(=O)[C@@H](O)C(C)=O,0
+"Lactic acid, methoxyethyl ester",COCCOC(=O)[C@H](C)O,0
+"Succinic acid, dimethyl ester",COC(=O)CCC(=O)OC,0
+Triethylene glycol,OCCOCCOCCO,0
+Butyroin,CCCC(=O)[C@@H](O)CCC,0
+"Valeric acid, n-propyl ester",CCCCC(=O)OCCC,0
+"Crotonic acid, iso-butyl ester",C/C=C/C(=O)OCC(C)C,0
+"n-Butyric acid, n-butyl ester",CCCCOC(=O)CCC,0
+"n-Butyric acid, tert-butyl ester",CCCC(=O)OC(C)(C)C,0
+"Valeric acid, iso-propyl ester",CCCCC(=O)OC(C)C,0
+"Pivalic acid, allyl ester",C=CCOC(=O)C(C)(C)C,0
+3-Methyl-4-hydroxy-2-heptanone,CCCC(O)C(C)C(C)=O,0
+"3-Allyl-2,4-pentanedione",C=CCC(C(C)=O)C(C)=O,0
+"2,3-diethoxy-1,3-butadiene",C=C(OCC)C(=C)OCC,0
+2-Ethyl-3-hydroxyhexanal,CCCC(O)C(C=O)CC,0
+"beta-bromopropionic acid, n-butyl ester",CCCCOC(=O)CCBr,0
+"Chloroacetic acid, iso-amyl ester",CC(C)CCOC(=O)CCl,0
+Di-n-butylcarbinol,CCCCC(O)CCCC,0
+Phorone,CC(C)=CC(=O)C=C(C)C,0
+Di-iso-butyl ketone,CC(C)CC(=O)CC(C)C,0
+Hexamethylacetone,CC(C)(C)C(=O)C(C)(C)C,0
+Di-iso-propyl ethynyl carbinol,C#CC(O)(C(C)C)C(C)C,0
+"Levulinic acid, ethyl ester",CCOC(=O)CCC(C)=O,0
+"beta-n-Propoxypropionic acid, methyl ester",CCCOCCC(=O)OC,0
+"Lactic acid, crotyl ester",CC=CCOC(=O)[C@H](C)O,0
+"Carbonic acid, ethyl methallyl ester",C=C(C)COC(=O)OCC,0
+"beta-Methoxypropionic acid, allyl ester",C=CCOC(=O)CCOC,0
+"Acetoacetic acid, allyl ester",C=CCOC(=O)CC(C)=O,0
+"Methylacetoacetic acid, ethyl ester",CCOC(=O)CC(=O)CC,0
+"1,3-Diethoxy-2-hydroxypropane",CCOCC(O)COCC,0
+1-(2-Chloroethoxy)-2-(2-hydroxyethoxy)ethane,OCCOCCOCCCl,0
+"Acetoacetic acid, beta-chloroethyl ester",CC(=O)CC(=O)OCCCl,0
+2-Acetoxy-2-cyanobutane,CC[C@@](C)(C#N)OC(C)=O,0
+"N-beta-Chloroethylcarbamic acid, beta-chloroethyl ester",O=C(NCCCl)OCCCl,0
+"N-(1,1-Dimethyl-2-hydroxyethyl) hydroxyacetamide",CC(C)(CO)NC(=O)CO,0
+Triethanolamine,OCCN(CCO)CCO,0
+4-Methyl-2-nitro-3-pentanol,CC(C)C(O)C(C)[N+](=O)[O-],0
+Tetrahydronaphthalene,c1ccc2c(c1)CCCC2,0
+Decahydronaphthalene,C1CCC2CCCCC2C1,0
+"1,4-Benzodioxan",c1ccc2c(c1)OCCO2,0
+1-Bromonaphthalene,Brc1cccc2ccccc12,0
+d-beta-Thujone,CC(C)[C@]12CC(=O)[C@@H](C)[C@H]1C2,0
+Fenchone,CC12CCC(C1)C(C)(C)C2=O,0
+Fenchyl alcohol,CC12CCC(C1)C(C)(C)C2O,0
+Eucalyptol,CC1(C)O[C@]2(C)CC[C@H]1CC2,0
+"2,5-Dimethyl-2,3-dihydrobenzofuran",Cc1ccc2c(c1)C[C@H](C)O2,0
+"2,7-DimethylcoumaroneCompound 953",Cc1cc2cccc(C)c2o1,0
+N-Phenylpyrrole,c1ccc(-n2cccc2)cc1,0
+"Methacryloxyacetic acid, methyl ester",C=C(C)C(=O)OCC(=O)OC,0
+"Adipic acid, methyl hydrogen ester",COC(=O)CCCCC(=O)O,0
+"alpha-Propionoxypropionic acid, methyl ester",CCC(=O)O[C@@H](C)C(=O)OC,0
+"Lactic acid, beta-ethoxyethyl ester",CCOCCOC(=O)[C@H](C)O,0
+"Malonic acid, diethyl ester",CCOC(=O)CC(=O)OCC,0
+Acetyl neo-pentylmethyl ketone,CC(=O)C(=O)CCC(C)(C)C,0
+"Allylacetic acid, n-butyl ester",C=CCCC(=O)OCCCC,0
+"Caproic acid, allyl ester",C=CCOC(=O)CCCCC,0
+"Caproic acid, n-propyl ester",CCCCCC(=O)OCCC,0
+"Crotonic acid, n-amyl ester",C/C=C/C(=O)OCCCCC,0
+"n-Butyric acid, n-amyl ester",CCCCCOC(=O)CCC,0
+"Butyric acid, iso-amyl ester",CCCC(=O)OCCC(C)C,0
+"n-Butyric acid, tert-amyl ester",CCCC(=O)OC(C)(C)CC,0
+"Acrylic acid, 4-methyl-4-pentene-2-yl ester",C=CC(=O)O[C@@H](C)CC(=C)C,0
+"Acrylic acid, 4-methyl-2-pentyl ester",C=CC(=O)O[C@@H](C)CC(C)C,0
+"Caprylic acid, methyl ester",CCCCCCCC(=O)OC,0
+"Acetic acid, n-heptyl ester",CCCCCCCOC(C)=O,0
+"Caproic acid, iso-propyl ester",CCCCCC(=O)OC(C)C,0
+"1,9-Nonanediol",OCCCCCCCCCO,0
+"Butyric acid, 3-chloro-2-methylpropyl ester",CCCC(=O)OC[C@H](C)CCl,0
+"Trichloroacetic acid, n-butyl ester",CCCCOC(=O)C(Cl)(Cl)Cl,0
+"Trichloroacetic acid, sec-butyl ester",CC[C@H](C)OC(=O)C(Cl)(Cl)Cl,0
+n-Decyl alcohol,CCCCCCCCCCO,0
+Diamyl ether,CCCCCOCCCCC,0
+Di-iso-amyl ether,CC(C)CCOCCC(C)C,0
+"Carbonic acid, methyl alpha-carbomethoxyethyl ester",COC(=O)O[C@@H](C)C(=O)OC,0
+"beta-Methoxypropionic acid, sec-butyl ester",CC[C@H](C)OC(=O)CCOC,0
+"2-Ethylacetoacetic acid, ethyl ester",CCOC(=O)[C@@H](CC)C(C)=O,0
+"alpha-Propionylpropionic acid, ethyl ester",CCOC(=O)[C@@H](C)C(=O)CC,0
+"Trimethylpyruvic acid, ethyl ester",CCOC(=O)C(=O)C(C)(C)C,0
+"Lactic acid, n-amyl ester",CCCCCOC(=O)[C@H](C)O,0
+"Lactic acid, iso-amyl ester",CC(C)CCOC(=O)[C@H](C)O,0
+"beta-Methoxypropionic acid, n-butyl ester",CCCCOC(=O)CCOC,0
+"beta-Methoxypropionic acid, iso-butyl ester",COCCC(=O)OCC(C)C,0
+"Acetoacetic acid, crotyl ester",CC=CCOC(=O)CC(C)=O,0
+n-Decane nitrile,CCCCCCCCCC#N,0
+3-Methyl-2-propyl-2-hexenenitrile,CCCC(C)=C(C#N)CCC,0
+2-Methyl-3-propyl-2-hexenenitrile,CCCC(CCC)=C(C)C#N,0
+2-iso-Propyl-3-methyl-2-hexenenitrile,CCCC(C)=C(C#N)C(C)C,0
+"iso-Propylidenecyanoacetic acid, ethyl ester",CCOC(=O)C(C#N)=C(C)C,0
+"N,N-Dipropylpropionamide",CCCN(CCC)C(=O)CC,0
+tert-Amylbenzene,CCC(C)(C)c1ccccc1,0
+"alpha,alpha,alpha,4-Tetrachlorotoluene",Clc1ccc(C(Cl)(Cl)Cl)cc1,0
+"alpha,alpha,alpha,2-Tetrachlorotoluene",Clc1ccccc1C(Cl)(Cl)Cl,0
+2-Chloro-p-cymene,Cc1ccc(C(C)C)c(Cl)c1,0
+Beta-Methoxyphenetole,COCCOc1ccccc1,0
+"3-Phenyl-1,2-propanediol",OC[C@@H](O)Cc1ccccc1,0
+"Acrylic acid, cyclohexyl ester",C=CC(=O)OC1CCCCC1,0
+"Propionic acid, phenyl ester",CCC(=O)Oc1ccccc1,0
+"Benzoic acid, ethyl ester",CCOC(=O)c1ccccc1,0
+"Hexahydrobenzoic acid, ethyl ester",CCOC(=O)C1CCCCC1,0
+"Phenylacetic acid, methyl ester",COC(=O)Cc1ccccc1,0
+"Cyclohexylacetic acid, methyl ester",COC(=O)CC1CCCCC1,0
+"Acetic acid, benzyl ester",CC(=O)OCc1ccccc1,0
+"Acetic acid, m-cresyl ester",CC(=O)Oc1cccc(C)c1,0
+"Acetic acid, o-cresyl ester",CC(=O)Oc1ccccc1C,0
+2-Propoxyphenol,CCCOc1ccccc1O,0
+2-n-Propoxycyclohexanol,CCCOC1CCCCC1O,0
+"1-Phenyl-1,3-propanediol",OCC[C@H](O)c1ccccc1,0
+2-Methyl-2-iso-butyl-m-dioxane,CC(C)CC1(C)OCCCO1,0
+"2,2,4,4,6-Pentamethyl-m-dioxane",C[C@H]1CC(C)(C)OC(C)(C)O1,0
+"Chloroacetic acid, cyclohexyl ester",O=C(CCl)OC1CCCCC1,0
+p-iso -Propylbenzaldehyde,CC(C)c1ccc(C=O)cc1,0
+Menthone,CC(C)[C@@H]1CC[C@@H](C)CC1=O,0
+Isopulegol,C=C(C)[C@@H]1CC[C@@H](C)C[C@H]1O,0
+p-Ethylacetophenone,CCc1ccc(C(C)=O)cc1,0
+"2,5-Dimethylacetophenone",CC(=O)c1cc(C)ccc1C,0
+4-phenyl-2-butanol,C[C@H](O)CCc1ccccc1,0
+Allyl benzyl ether,C=CCOCc1ccccc1,0
+n-Propyl benzyl ether,CCCOCc1ccccc1,0
+Dihydroanethole,CC=CC1=CC[C@H](OC)C=C1,0
+Methyl cinnamyl ether,COCC=Cc1ccccc1,0
+2-Methallylcyclohexanone,C=C(C)C[C@H]1CCCCC1=O,0
+2-Methallylcyclohexanol,C=C(C)CC1CCCCC1O,0
+iso-Butyrophenone,CC(C)C(=O)c1ccccc1,0
+Dimethyl benzyl carbinol,CC(C)(O)Cc1ccccc1,0
+alpha-Terpineol,CC1=CC[C@@H](C(C)(C)O)CC1,0
+beta-Chloroethyl benzyl ether,ClCCOCc1ccccc1,0
+p-Allyloxyphenylbromide,C=CCOc1ccc(Br)cc1,0
+"1-Acetylcyclopropane-1-carboxylic acid, ethyl ester",CCOC(=O)C1(C(C)=O)CC1,0
+Vanillin,COc1cc(C=O)ccc1O,0
+beta-Furfuryloxypropionitrile,N#CCCOCc1ccco1,0
+"m-Aminobenzoic acid, methyl ester",COC(=O)c1cccc(N)c1,0
+N-Methylbenzenesulfonamide,CNS(=O)(=O)c1ccccc1,0
+N-Carboethoxymorpholine,CCOC(=O)N1CCOCC1,0
+m-Nitrobenzyl alcohol,O=[N+]([O-])c1cccc(CO)c1,0
+"1,3-Dimethyl-5-tert-butyl benzene",Cc1cc(C)cc(C(C)(C)C)c1,0
+"1,3,5-Triethylbenzene",CCc1cc(CC)cc(CC)c1,0
+gamma-Vinyl-alpha-carbomethoxy-butyrolactone,C=CC1CC(C(=O)OC)C(=O)O1,0
+"2-Carboethoxymethyl-2-methyl-1, 3-dioxolane",CCOC(=O)CC1(C)OCCO1,0
+beta-Ethoxyphenetole,CCOCCOc1ccccc1,0
+"Crotonic acid, cyclohexyl ester",C/C=C/C(=O)OC1CCCCC1,0
+"Butyric acid, phenyl ester",CCCC(=O)Oc1ccccc1,0
+"n-Butyric acid, cyclohexyl ester",CCCC(=O)OC1CCCCC1,0
+"Propionic acid, m-tolyl ester",CCC(=O)Oc1cccc(C)c1,0
+"Propionic acid, o-tolyl ester",CCC(=O)Oc1ccccc1C,0
+"Benzoic acid, allyl ester",C=CCOC(=O)c1ccccc1,0
+"Benzoic acid, propyl ester",CCCOC(=O)c1ccccc1,0
+"o-Toluic acid, ethyl ester",CCOC(=O)c1ccccc1C,0
+"alpha-Phenylpropionic acid, methyl ester",COC(=O)[C@H](C)c1ccccc1,0
+"Acetic acid, 1-ethynylcyclohexyl ester",C#CC1(OC(C)=O)CCCCC1,0
+"Benzoic acid, iso-propyl ester",CC(C)OC(=O)c1ccccc1,0
+3-Butoxy-2-cyclohexene-1-one,CCCCOC1=CC(=O)CCC1,0
+"2-Propenyl-4,4,6-trimethyl-m-dioxane",CC=CC1OC(C)CC(C)(C)O1,0
+Dihydroeugenol,C=CCC1=CC(OC)C(O)C=C1,0
+"1,1-Dimethylol-2,4-dimethyl-cyclohexane",CC1CCC(CO)(CO)C(C)C1,0
+o-n-Propoxybenzaldehyde,CCCOc1ccccc1C=O,0
+Phenyl acetaldehyde dimethyl acetal,COC(Cc1ccccc1)OC,0
+"2-Ethyl-2,4,4, 6-tetramethyl-m-dioxane",CCC1(C)OC(C)CC(C)(C)O1,0
+o-Ethoxyphenethyl alcohol,CCOc1ccccc1CCO,0
+p-iso-Propoxybenzyl alcohol,CC(C)Oc1ccc(CO)cc1,0
+"m-Chlorobenzoic acid, ethyl ester",CCOC(=O)c1cccc(Cl)c1,0
+"2-Bromocyclohexanoic acid, ethyl ester",CCOC(=O)C1CCCCC1Br,0
+2-Methallyl-4-methylcyclohexanone,C=C(C)CC1CC(C)CCC1=O,0
+2-Methallyl-4-methylcyclohexanol,C=C(C)CC1CC(C)CCC1O,0
+Allyl 2-methylbenzyl ether,C=CCOCc1ccccc1C,0
+Butyl p-tolyl ether,CCCCOc1ccc(C)cc1,0
+Amyl phenyl ether,CCCCCOc1ccccc1,0
+Carvacryl methyl ether,COc1cc(C(C)C)ccc1C,0
+iso-Propyl benzyl ketone,CC(C)C(=O)Cc1ccccc1,0
+Methallyl benzyl ether,C=C(C)COCc1ccccc1,0
+iso-Butyl benzyl ether,CC(C)COCc1ccccc1,0
+p-Butoxyphenylbromide,CCCCOc1ccc(Br)cc1,0
+p-sec-Butoxyphenylbromide,CC[C@H](C)Oc1ccc(Br)cc1,0
+"Methacrylic acid, tetrahydrofurfuryl ester",C=C(C)C(=O)OC[C@H]1CCCO1,0
+"Salicylic acid, ethyl ester",CCOC(=O)c1ccccc1O,0
+o-Ethoxybenzoic acid,CCOc1ccccc1C(=O)O,0
+"beta-Methyl-beta-propyl-glycidic acid, ethyl ester",CCOC(=O)[C@@]1(C(C)(C)C)CO1,0
+(1-Cyclohexenyl)allyl- acetonitrile,N#CCCC=CC1=CCCCC1,0
+(2-Allylcyclohexylidene)acetonitrile,C=CC[C@H]1CCCCC1=CC#N,0
+"2,4,6-Trimethyl-1,2,5,6-tetrahydrobenzaldehyde oxime",CC1=CC(C)C(C=NO)C(C)C1,0
+"2,6-Dimethyl-4-butylmorpholine",CCCCN1CC(C)OC(C)C1,0
+1-Phenylcyclohexene,C1=C(c2ccccc2)CCCC1,0
+Dicyclohexyl,C1CCC(C2CCCCC2)CC1,0
+Safrole,C=CCc1ccc2c(c1)OCO2,0
+Dihydrosafrole,C=CCC1=CC=C2OCO[C@H]2C1,0
+Decamethylene bromide,BrCCCCCCCCCCBr,0
+Undecyl chloride,CCCCCCCCCCCCl,0
+"Fumaric acid, diethyl ester",CCOC(=O)/C=C/C(=O)OCC,0
+"Succinic acid, diethyl ester",CCOC(=O)CCC(=O)OCC,0
+"Methylenemalonic acid, diethyl ester",C=C(C(=O)OCC)C(=O)OCC,0
+"Acetoxyacetic acid, sec-butyl ester",CC[C@H](C)OC(=O)COC(C)=O,0
+"alpha-Acetoxypropionic acid, iso-propyl ester",CC(=O)O[C@@H](C)C(=O)OC(C)C,0
+"Oxalic acid, di-iso-propyl ester",CC(C)OC(=O)C(=O)OC(C)C,0
+"Malonic acid, ethyl propyl ester",CCCOC(=O)CC(=O)OCC,0
+"Lactic acid, beta-chloroethoxyethyl ester",C[C@H](O)C(=O)OCCOCCCl,0
+"Caproic acid, n-butyl ester",CCCCCC(=O)OCCCC,0
+"Valeric acid, amyl ester",CCCCCOC(=O)CCCC,0
+"2-Heptynoic acid, propargyl ester",C#CCOC(=O)C#CCCCC,0
+"Acrylic acid, 2-heptyl ester",C=CC(=O)O[C@@H](C)CCCCC,0
+"alpha-Ethylvaleric acid, allyl ester",C=CCOC(=O)[C@@H](CC)CCC,0
+"2-Nonenoic acid, methyl ester",CCCCCCC=CC(=O)OC,0
+"Acetic acid, octyl ester",CCCCCCCCOC(C)=O,0
+"Acetic acid, 2-ethylhexyl ester",CCCC[C@H](CC)COC(C)=O,0
+"Acetic acid, sec-octyl ester",CCCCCC[C@H](C)OC(C)=O,0
+"n-Butyric acid, sec-hexyl ester",CCCC[C@H](C)OC(=O)CCC,0
+"Pivalic acid, neo-pentyl ester",CC(C)(C)COC(=O)C(C)(C)C,0
+"2,7-Dimethyloctane-3-ol-5-one",CC(C)CC(=O)C[C@H](O)C(C)C,0
+"3,7-Dimethyl-1,7-octanediol",C[C@H](CCO)CCCC(C)(C)O,0
+Undecylenaldehyde,C=CCCCCCCCCC=O,0
+n-Undecyl alcohol,CCCCCCCCCCCO,0
+Methyl nonyl ketone,CCCCCCCCCC(C)=O,0
+"Lactyllactic acid, methyl ester",COC(=O)C(C)(O)C(=O)C(C)O,0
+"Methoxysuccinic acid, dimethyl ester",COC(=O)C[C@H](OC)C(=O)OC,0
+"2-Propylacetoacetic acid, ethyl ester",CCC[C@@H](C(C)=O)C(=O)OCC,0

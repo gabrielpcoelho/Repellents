@@ -1,6 +1,6 @@
 # Repellent_ML
 
-Projeto para curadoria, análise exploratória e comparação de descritores moleculares de repelentes e inseticidas, utilizando notebooks Jupyter e funções auxiliares em Python.
+Projeto para curadoria, análise exploratória e comparação de descritores moleculares de repelentes e inseticidas, utilizando notebooks Jupyter com fluxo explícito etapa por etapa.
 
 ## Estrutura do projeto
 
@@ -19,5 +19,4 @@ Repellent_ML/
 │   ├── sdf_outputs/
 │   └── tables/
 └── Python_Scripts/
-    ├── functions/
     └── notebooks/

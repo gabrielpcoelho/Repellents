@@ -1,4 +1,0 @@
-Molecule Name,Activity,InChI-Key,PUBCHEM_CID,Molecular Formula,Smiles,ID,SMILES,ROMol,SMILES_no_stereo
-"N,N-Diethylformamide",Inactive,SUAKHGWARZSWIH-UHFFFAOYSA-N,12051,C5H11NO,CCN(CC)C=O,"N,N-Diethylformamide",CCN(C=O)CC,<rdkit.Chem.rdchem.Mol object at 0x76b309ade030>,CCN(C=O)CC
-N-Beta-Chloroethylacetamide,Inactive,HSKNJSHFPPHTAQ-UHFFFAOYSA-N,81815,C4H8NOCl,CC(NCCCl)=O,N-Beta-Chloroethylacetamide,CC(=O)NCCCl,<rdkit.Chem.rdchem.Mol object at 0x76b309ade260>,CC(=O)NCCCl
-p-Cymene,Inactive,HFPZCAJZSCWRBC-UHFFFAOYSA-N,7463,C10H14,CC(C)c1ccc(C)cc1,p-Cymene,Cc1ccc(C(C)C)cc1,<rdkit.Chem.rdchem.Mol object at 0x76b309b0c120>,Cc1ccc(C(C)C)cc1

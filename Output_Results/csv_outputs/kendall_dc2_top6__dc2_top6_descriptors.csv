@@ -1,0 +1,7 @@
+position,descriptor,selection_mode,remove_high_correlation_for_dc2,source_notebook
+1,HeavyAtomCount,kendall_raw,False,03_kendall_analyses.ipynb
+2,MolMR,kendall_raw,False,03_kendall_analyses.ipynb
+3,Chi_mean,kendall_raw,False,03_kendall_analyses.ipynb
+4,NumValenceElectrons,kendall_raw,False,03_kendall_analyses.ipynb
+5,Ipc,kendall_raw,False,03_kendall_analyses.ipynb
+6,LabuteASA,kendall_raw,False,03_kendall_analyses.ipynb
